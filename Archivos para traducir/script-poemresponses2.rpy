@@ -532,7 +532,7 @@ translate spanish ch22_m_end_6417a080:
 translate spanish ch22_m_end_a151287c:
 
     # m "When that happens, don't forget to save your game!"
-    m "Cuando te pase esp, ¡recuerda guardar la partida!"
+    m "Cuando te pase eso, ¡recuerda guardar la partida!"
 
 # game/script-poemresponses2.rpy:218
 translate spanish ch22_m_end_f12b95e5:
