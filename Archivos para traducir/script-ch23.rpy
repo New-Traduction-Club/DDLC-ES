@@ -400,7 +400,7 @@ translate spanish ch23_main_3754a60b:
 translate spanish ch23_main_6f1da170:
 
     # y "We were all talking yesterday, and..."
-    y "Hemos estado hablando sobre lo de ayer y..."
+    y "Ayer estuvimos hablando y..."
 
 # game/script-ch23.rpy:172
 translate spanish ch23_main_93c7a69f:

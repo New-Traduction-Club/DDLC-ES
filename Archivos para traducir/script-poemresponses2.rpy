@@ -214,7 +214,7 @@ translate spanish ch22_n_end_a24ab514:
 translate spanish ch22_n_end_0a24a428:
 
     # n "Who cares what someone likes, as long as they're not hurting anyone, and it makes them happy?"
-    n "¿Qué más da lo que le guste a una persona mientras no le haga daño a nadie y sean felices?"
+    n "¿Qué más da lo que le guste a una persona mientras no le haga daño a nadie y sea feliz?"
 
 # game/script-poemresponses2.rpy:72
 translate spanish ch22_n_end_89f0d418:
@@ -874,7 +874,7 @@ translate spanish ch22_n_med_shared_7783e711:
 translate spanish ch22_n_med_shared_8968fb51:
 
     # n 1q "{i}(Wait, maybe that was a compliment...?){/i}"
-    n 1q "(Espera, igual era un cumplido...)"
+    n 1q "(Espera, igual era un cumplido...?)"
 
 # game/script-poemresponses2.rpy:326
 translate spanish ch22_n_med_shared_190b81c1:
@@ -1510,7 +1510,7 @@ translate spanish ch22_y_good_9c78e0ce:
 translate spanish ch22_y_good_shared_9b7b3447:
 
     # y 2v "Just yesterday, I was telling you the kind of techniques worth practicing..."
-    y 2v "Aún te decía ayer mismo el tipo de técnicas que merece la pena practicar..."
+    y 2v "Ayer mismo te estaba diciendo el tipo de técnicas que merece la pena practicar..."
 
 # game/script-poemresponses2.rpy:491
 translate spanish ch22_y_good_shared_73030027:
@@ -1702,7 +1702,7 @@ translate spanish ch23_y_good_bfae9e5d:
 translate spanish ch23_y_good_ce50b5a1:
 
     # y "I love everything about it."
-    y "Me encanta todo sobre él."
+    y "Me encanta todo de él."
 
 # game/script-poemresponses2.rpy:537
 translate spanish ch23_y_good_5298a60d:

@@ -82,7 +82,7 @@ translate spanish ch21_main_8ef8abd3:
 translate spanish ch21_main_e8cad960:
 
     # m "Natsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
-    m "Natsuki, guardas tus mangas en el club. No eres quien para ponerte bravucona."
+    m "Natsuki, guardas tus mangas en el club. No eres quién para ponerte bravucona."
 
 # game/script-ch21.rpy:29
 translate spanish ch21_main_28526ae4:
@@ -574,7 +574,7 @@ translate spanish ch21_end_ebd6a743:
 translate spanish ch21_end_a87c36dd:
 
     # n "If I was looking for suggestions, I would have asked someone who actually liked it."
-    n "Si quisiera sugerencias, se las pediría a alguien que le hubiese gustado."
+    n "Si quisiera sugerencias, se las pediría a alguien a quien le hubiese gustado."
 
 # game/script-ch21.rpy:158
 translate spanish ch21_end_4466dbb0:
@@ -712,7 +712,7 @@ translate spanish ch21_end_ee52e8e3:
 translate spanish ch21_end_6d2144a0:
 
     # n "Are you that full of yourself?"
-    n "¿Tan creído te lo tienes?"
+    n "¿Tan creída te lo tienes?"
 
 # game/script-ch21.rpy:197
 translate spanish ch21_end_c1eb1e36:
@@ -730,7 +730,7 @@ translate spanish ch21_end_bfadd2bc:
 translate spanish ch21_end_8d1dcf35:
 
     # y "If I was full of myself..."
-    y "Si me lo tuviese tan creído..."
+    y "Si me lo tuviese tan creída..."
 
 # game/script-ch21.rpy:200
 translate spanish ch21_end_5e4e458d:

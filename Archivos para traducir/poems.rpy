@@ -5,7 +5,7 @@ init python:
     title = "El fantasma bajo la luz.",
     text = """\
 Los rizos de mi cabello se iluminan bajo el ámbar que resplandece,
-bañando.
+Bañándome.
 Debe ser este el que permanece.
 El último farol que el tiempo no logró derribar,
 el único que aún no cambian por el frío azul verdemar.
@@ -20,7 +20,7 @@ Parpadeo con él."""
     text = """\
 Sucedió en plena noche mientras cortaba pan para un tentempié culpable.
 Mi atención fue capturada por el ruido de un mapache fuera de mi ventana.
-Esa fue, creo, la primera vez que noté mis extrañas inclinaciones como un humano poco ordinario.
+Esa fue, creo, la primera vez que noté mis extrañas inclinaciones como una humana poco ordinaria.
 Le di al mapache un trozo de pan, mi subconsciente plenamente consciente de las consecuencias.
 Bien sabía que un mapache alimentado siempre volverá por más.
 
@@ -300,7 +300,7 @@ aprenderás a amarte de nuevo."""
     author = "natsuki",
     title = "Por ti.",
     text = """\
-El mañana será más brillante si estás junto a mí,
+El mañana será más brillante si estoy cerca,
 pero cuando hoy es oscuro, solo puedo mirar hacia abajo aquí.
 Mi mirada va un poco más adelante
 porque tú me miras a mí.
@@ -457,7 +457,7 @@ Mira, la dirección en la que se expande el yeso.
 ¿Un vecino ruidoso? ¿Un novio enfadado? Nunca lo sabré. Yo no estaba en casa.
 Miro dentro, buscando una pista.
 ¡No! No puedo ver. Me tambaleo, ciega, como una película expuesta al sol.
-Pero ya es demasiado tarde. Mis retinas,
+Pero ya es demasiado tarde. Mis retinas
 ya están marcadas con una copia permanente de la imagen sin sentido.
 Es solo un pequeño agujero. No era tan brillante.
 Era demasiado profundo.
@@ -699,7 +699,7 @@ El mundo a mi alrededor ha comenzado a disiparse, mostrando un profundo vacío n
 
 Artefactos blancos destellan frente a mis ojos.
 
-La falta de oxígeno empieza a llegar a mis pulmones.
+La falta de oxígeno empieza a afectarme a los pulmones.
 
 Entro en pánico.
 

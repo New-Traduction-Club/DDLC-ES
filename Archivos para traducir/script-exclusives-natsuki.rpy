@@ -124,7 +124,7 @@ translate spanish natsuki_exclusive_1_9262900f:
 translate spanish natsuki_exclusive_1_e06f14e6:
 
     # "Curious, I pull it out of the stack."
-    "me llama la curiosidad, así que lo saco."
+    "Me llama la curiosidad, así que lo saco."
 
 # game/script-exclusives-natsuki.rpy:29
 translate spanish natsuki_exclusive_1_02dc322f:
@@ -2134,7 +2134,7 @@ translate spanish natsuki_exclusive_2_ch3_ca0c4e4c:
 translate spanish natsuki_exclusive_2_ch3_cc2c02c3:
 
     # "Natsuki looks like she just realized something, but she'll lose her balance if she moves."
-    "Parece que Natsuki se acaba de percatar de algo, pero perderá el equilibrio a un mínimo que se mueva."
+    "Parece que Natsuki se acaba de percatar de algo, pero perderá el equilibrio en cuanto se mueva."
 
 # game/script-exclusives-natsuki.rpy:436
 translate spanish natsuki_exclusive_2_ch3_0877fb18:

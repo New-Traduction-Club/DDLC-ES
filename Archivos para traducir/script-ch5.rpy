@@ -862,7 +862,7 @@ translate spanish ch5_main_fafa7f27:
 translate spanish ch5_main_40330930:
 
     # "And gave her what I know she wanted out of our relationship..."
-    "De darle justo lo que, en el fondo, sabía que quería de lo nuestro..."
+    "De haberle dado justo lo que, en el fondo, sabía que quería de lo nuestro..."
 
 # game/script-ch5.rpy:338
 translate spanish ch5_main_b500c19c:

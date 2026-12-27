@@ -3010,7 +3010,7 @@ translate spanish ch30_12_33953eb5:
 translate spanish ch30_12_e1eef06e:
 
     # m "And of course, we all kill billions of microorganisms daily without even giving it thought."
-    m "Ah, y también erradicamos millones de microorganismos a diario sin darles mayor importancia."
+    m "Ah, y también erradicamos miles de millones de microorganismos a diario sin darles mayor importancia."
 
 # game/script-ch30.rpy:1126
 translate spanish ch30_12_6091aa72:
@@ -3310,7 +3310,7 @@ translate spanish ch30_14_4f22bd0a:
 translate spanish ch30_14_aebeb826:
 
     # m "But it's also really embarrassing, you know! cyBpbiB0aGUgZmlyc3QgcGxhY2U/IFdoYXQgcHVycG9zZSBjb3Vs"
-    m "Pero es que también me da vergüenza, ¿¡sabes!? cyBpbiB0aGUgZmlyc3QgcGxhY2U/IFdoYXQgcHVycG9zZSBjb3Vs"
+    m "Pero es que también me da vergüenza, ¡¿sabes?! cyBpbiB0aGUgZmlyc3QgcGxhY2U/IFdoYXQgcHVycG9zZSBjb3Vs"
 
 # game/script-ch30.rpy:1182
 translate spanish ch30_14_f03f00a5:
@@ -4156,7 +4156,7 @@ translate spanish ch30_25_88d86456:
 translate spanish ch30_25_de2647f4:
 
     # m "I was just spacing out and I started talking for some reason..."
-    m "Estaba en Babia y he empezado a hablar sin darme cuenta..."
+    m "Estaba en babia y he empezado a hablar sin darme cuenta..."
 
 # game/script-ch30.rpy:1356
 translate spanish ch30_25_f613b628:
@@ -5770,7 +5770,7 @@ translate spanish ch30_44_990f270f:
 translate spanish ch30_44_531175c3:
 
     # m "But being able to trick others into thinking you have it all together..."
-    m "Pero ser capaz de hacer creer a los demás de que lo tienes todo bajo control..."
+    m "Pero ser capaz de hacer creer a los demás que lo tienes todo bajo control..."
 
 # game/script-ch30.rpy:1679
 translate spanish ch30_44_f36e78f1:
@@ -5920,7 +5920,7 @@ translate spanish ch30_46_e722acc3:
 translate spanish ch30_46_a4e2f1b6:
 
     # m "And once emotions enter the picture, it's almost guaranteed that both people will be left sour."
-    m "Cuando entran al juego las emociones, es casi seguro que ambos interlocutores se quedarán con mal sabor de boca."
+    m "Cuando entran en juego las emociones, es casi seguro que ambos interlocutores se quedarán con mal sabor de boca."
 
 # game/script-ch30.rpy:1710
 translate spanish ch30_46_1eb1583d:
@@ -6088,7 +6088,7 @@ translate spanish ch30_47_17097e5e:
 translate spanish ch30_47_236b2bf4:
 
     # m "If it's really impacting your life, then you should take it seriously."
-    m "Ahora bien, si afecta en tu día a día, tómatelo en serio."
+    m "Ahora bien, si afecta a tu día a día, tómatelo en serio."
 
 # game/script-ch30.rpy:1741
 translate spanish ch30_47_73215cf9:
@@ -6352,7 +6352,7 @@ translate spanish ch30_52_0a7f8e0d:
 translate spanish ch30_52_37537a33:
 
     # m "It's someone who tries to hide their feelings by being mean and fussy, or trying to act tough."
-    m "Es alguien que intenta ocultar sus sentimientos siendo borde y tiquismiquis o dándoselas de duro."
+    m "Es alguien que intenta ocultar sus sentimientos siendo borde y tiquismiquis o dándoselas de dura."
 
 # game/script-ch30.rpy:1800
 translate spanish ch30_52_5cfcbf43:

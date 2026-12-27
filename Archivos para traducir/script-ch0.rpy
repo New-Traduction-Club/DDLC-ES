@@ -928,7 +928,7 @@ translate spanish ch0_main_8aa3724b:
 translate spanish ch0_main_0b0590da:
 
     # n 5s "...Made them for you or anything."
-    n 5s "Los hubiera hecho para ti o algo."
+    n 5s "los hubiera hecho para ti o algo."
 
 # game/script-ch0.rpy:261
 translate spanish ch0_main_cbdb9568:
@@ -1090,7 +1090,7 @@ translate spanish ch0_main_fd3149d6:
 translate spanish ch0_main_ce2d7c11:
 
     # m 1b "We'll make sure you feel right at home, okay?"
-    m 1b "Te haremos sentirte como en casa, ¿vale?"
+    m 1b "Te haremos sentir como en casa, ¿vale?"
 
 # game/script-ch0.rpy:297
 translate spanish ch0_main_c706e39a:
@@ -1600,7 +1600,7 @@ translate spanish ch0_main_edb6ed7f:
 translate spanish ch0_main_9d7b9bad:
 
     # n "You wouldn't...like them..."
-    n "No... No os gustarían."
+    n "No... no os gustarían."
 
 # game/script-ch0.rpy:439
 translate spanish ch0_main_35a5aeea:
@@ -2032,7 +2032,7 @@ translate spanish ch0_main_fa99dc55:
 translate spanish ch0_main_f8ee4cf6:
 
     # "Yuri,"
-    "Yuri"
+    "Yuri,"
 
 # game/script-ch0.rpy:576
 translate spanish ch0_main_b3c6e50b:

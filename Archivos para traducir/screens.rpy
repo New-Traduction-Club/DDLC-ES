@@ -79,8 +79,8 @@ translate spanish strings:
     new "Hecho con {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n[renpy.license!t]"
 
     # game/screens.rpy:898
-    old "{#file_time}%A, %d de %B de %Y, %H:%M"
-    new "{#file_time}%A, %B %d %Y, %H:%M"
+    old "{#file_time}%A, %B %d %Y, %H:%M"
+    new "{#file_time}%A, %d de %B de %Y, %H:%M"
 
     # game/screens.rpy:898
     old "empty slot"
@@ -124,7 +124,7 @@ translate spanish strings:
 
     # game/screens.rpy:1121
     old "Only do this if you know what you're doing"
-    new "Continúa si sabes lo que estás haciendo"
+    new "Hazlo solo si sabes lo que estás haciendo"
 
     # game/screens.rpy:1122
     old "Delete Her"

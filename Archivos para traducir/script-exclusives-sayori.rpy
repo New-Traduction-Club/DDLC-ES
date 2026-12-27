@@ -136,7 +136,7 @@ translate spanish sayori_exclusive_1_64881939:
 translate spanish sayori_exclusive_1_51184aa2:
 
     # s 1a "And after they come, we can do the thing to speak to their creative minds."
-    s 1a "Cuando ya estén aquí, podremos dar rienda suelta a nuestras mentes creativas."
+    s 1a "Cuando ya estén aquí, podremos apelar a sus mentes creativas."
 
 # game/script-exclusives-sayori.rpy:37
 translate spanish sayori_exclusive_1_14278efc:
@@ -886,7 +886,7 @@ translate spanish sayori_exclusive_1_f1a38fad:
 translate spanish sayori_exclusive_1_16f5bea5:
 
     # "Sayori puts her arms out and twirls around."
-    "Sayori extiende los brazos y se revuelve."
+    "Sayori extiende los brazos y da una vuelta."
 
 # game/script-exclusives-sayori.rpy:200
 translate spanish sayori_exclusive_1_83fa40f8:
@@ -2536,7 +2536,7 @@ translate spanish sayori_exclusive_2_6234334a:
 translate spanish sayori_exclusive_2_20dbe677:
 
     # m "Are you ready to share your poems?"
-    m "¿Estáis todas listas para compartir vuestros poemas?"
+    m "¿Estáis todos listos para compartir vuestros poemas?"
 
 # game/script-exclusives-sayori.rpy:573
 translate spanish sayori_exclusive_2_728dbcca:

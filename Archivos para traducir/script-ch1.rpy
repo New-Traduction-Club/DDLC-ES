@@ -88,7 +88,7 @@ translate spanish ch1_main_8ef8abd3:
 translate spanish ch1_main_e8cad960:
 
     # m "Natsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
-    m "Natsuki, que guardas tus mangas en el club. No eres quien para ponerte bravucona."
+    m "Natsuki, que guardas tus mangas en el club. No eres quién para ponerte bravucona."
 
 # game/script-ch1.rpy:29
 translate spanish ch1_main_28526ae4:
@@ -754,7 +754,7 @@ translate spanish ch1_end_ebd6a743:
 translate spanish ch1_end_a87c36dd:
 
     # n "If I was looking for suggestions, I would have asked someone who actually liked it."
-    n "Si quisiera sugerencias, se las pediría a alguien que le hubiese gustado."
+    n "Si quisiera sugerencias, se las pediría a alguien a quien le hubiese gustado."
 
 # game/script-ch1.rpy:225
 translate spanish ch1_end_4466dbb0:
@@ -1852,7 +1852,7 @@ translate spanish ch1_end_natsuki_0a668bd6:
 translate spanish ch1_end_natsuki_09bd72e2:
 
     # m 4b "Everyone's read each other's poems, right?"
-    m 4b "Que cada cual lea los poemas de sus compis, ¿vale?"
+    m 4b "Todas habéis leído los poemas de las demás, ¿verdad?"
 
 # game/script-ch1.rpy:523
 translate spanish ch1_end_natsuki_bef0b23b:
@@ -2584,7 +2584,7 @@ translate spanish ch1_end_sayori_23912704:
 translate spanish ch1_end_sayori_52ec56bd:
 
     # y "It's your immaturity that's made her upset in the first place!"
-    y "¡Eres tú la que ha agobiado con tu inmadurez!"
+    y "¡Eres tú la que la ha agobiado con tu inmadurez!"
 
 # game/script-ch1.rpy:719
 translate spanish ch1_end_sayori_42241b7e:

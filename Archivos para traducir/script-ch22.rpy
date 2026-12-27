@@ -1132,7 +1132,7 @@ translate spanish ch22_end_bf40fa9f:
 translate spanish ch22_end_bf57beec:
 
     # m 3e "To inspire them to find the same feelings that brought you here in the first place?"
-    m 3e "¿Inspirarlos para que sientan las mismas emociones que os trajeron aquí?"
+    m 3e "¿Inspirarlos para que sientan las mismas emociones que te trajeron aquí?"
 
 # game/script-ch22.rpy:403
 translate spanish ch22_end_583b5cf7:
@@ -1648,7 +1648,7 @@ translate spanish ch22_end_53ec556b:
 translate spanish ch22_end_2a40ece1:
 
     # y "Nobody would cry if she killed herself."
-    y "Nadie iba a llorar por ella si se suicidase."
+    y "Nadie lloraría por ella si se suicidara."
 
 # game/script-ch22.rpy:550
 translate spanish ch22_end_8d0f2d2e:

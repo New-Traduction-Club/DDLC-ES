@@ -1684,7 +1684,7 @@ translate spanish ch20_main2_6944e055:
 translate spanish ch20_main2_00553df6:
 
     # "Meanwhile, the girls continue to chit-chat as Yuri cleans up the tea set."
-    "En cambio, las chicas siguen charlando mientras Yuri recoge el juego de té."
+    "Mientras tanto, las chicas siguen charlando mientras Yuri recoge el juego de té."
 
 # game/script-ch20.rpy:460
 translate spanish ch20_main2_19cf7098:
@@ -1732,7 +1732,7 @@ translate spanish ch20_main2_fa99dc55:
 translate spanish ch20_main2_f8ee4cf6:
 
     # "Yuri,"
-    "Yuri"
+    "Yuri,"
 
 # game/script-ch20.rpy:476
 translate spanish ch20_main2_b3c6e50b:

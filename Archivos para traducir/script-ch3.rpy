@@ -784,7 +784,7 @@ translate spanish ch3_main_28bcbf2a:
 translate spanish ch3_main_69bc17e9:
 
     # "I know Sayori told me not to worry about her, and to have fun with everyone else..."
-    "Sé que Sayori me ha dicho que no me preocupe por ella y que me divirtiera con las demás."
+    "Sé que Sayori me ha dicho que no me preocupe por ella y que me divierta con las demás."
 
 # game/script-ch3.rpy:182
 translate spanish ch3_main_4890308f:
@@ -1222,7 +1222,7 @@ translate spanish ch3_start_yuri_a3dfe221:
 translate spanish ch3_start_yuri_e34fd7aa:
 
     # y "I...didn't mean to bother you or anything..."
-    y "No... No pretendía molestar..."
+    y "No... no pretendía molestar..."
 
 # game/script-ch3.rpy:293
 translate spanish ch3_start_yuri_adb501d9:
@@ -2308,7 +2308,7 @@ translate spanish ch3_end_728dcbc5_1:
 translate spanish ch3_end_cb62efbe:
 
     # y "I...suppose I wouldn't mind a bit of help..."
-    y "No... No me vendría mal algo de ayuda."
+    y "No... no me vendría mal algo de ayuda."
 
 # game/script-ch3.rpy:566
 translate spanish ch3_end_64cf539e:
@@ -3496,7 +3496,7 @@ translate spanish ch3_end_natsuki_2f22555e:
 translate spanish ch3_end_natsuki_0d6ba8de:
 
     # n 2q "You'd better not make it weird or anything!"
-    n 2q "Más te vale no hacer nada raro ¿eh?"
+    n 2q "¡Más te vale no hacer nada raro, ¿eh?!"
 
 # game/script-ch3.rpy:937
 translate spanish ch3_end_natsuki_12de3eea:

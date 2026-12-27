@@ -394,7 +394,7 @@ translate spanish yuri_exclusive_1_68acbfaa:
 translate spanish yuri_exclusive_1_2d6e3c72:
 
     # y 3v "I'm...I'm rambling, aren't I...?"
-    y 3v "Estoy... Estoy divagando, ¿verdad?"
+    y 3v "Estoy... estoy divagando, ¿verdad?"
 
 # game/script-exclusives-yuri.rpy:72
 translate spanish yuri_exclusive_1_5dac5c99:

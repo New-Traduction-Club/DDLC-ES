@@ -256,7 +256,7 @@ translate spanish yuri_exclusive2_1_ch22_1cb43c2f:
 translate spanish yuri_exclusive2_1_ch22_554d83a6:
 
     # y "And the people trapped there have this trait that turns them into killing machines that lust for blood."
-    y "La gente atrapada recibe un tratamiento que los convierte en máquinas de matar sedientas de sangre."
+    y "La gente atrapada tiene un rasgo que los convierte en máquinas de matar sedientas de sangre."
 
 # game/script-exclusives2-yuri.rpy:50
 translate spanish yuri_exclusive2_1_ch22_461c88e8:
@@ -2098,7 +2098,7 @@ translate spanish yuri_exclusive2_2_ch22_d9a2ecee:
 translate spanish yuri_exclusive2_2_ch22_ad740ef3:
 
     # "As if in sync, we assume the same reading position as last time, each holding one half of the book."
-    "Como si estuviésemos sincronizados, adoptamos la misma posición de lectura de la última vez, en la que cada uno cogemos una mitad del libro."
+    "Como si estuviésemos sincronizados, adoptamos la misma posición de lectura de la última vez, en la que cada uno coge una mitad del libro."
 
 # game/script-exclusives2-yuri.rpy:463
 translate spanish yuri_exclusive2_2_ch22_308596e5:

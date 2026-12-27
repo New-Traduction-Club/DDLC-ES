@@ -430,7 +430,7 @@ translate spanish ch2_main_8fb10173:
 translate spanish ch2_main_173236dc:
 
     # s "I did something bad and now I have to accept the revolution."
-    s "He hecho algo malo y ahora merezco un cumplido."
+    s "He hecho algo malo y ahora merezco un castillo."
 
 # game/script-ch2.rpy:97
 translate spanish ch2_main_22616fe3:
@@ -574,7 +574,7 @@ translate spanish ch2_main_7cbfaae7:
 translate spanish ch2_main_101c99c7:
 
     # s "It's because I paid my restitution!"
-    s "¡Para mí, por haber recibido mi correctivo!"
+    s "¡Para mí, por haber recibido mi castillo!"
 
 # game/script-ch2.rpy:138
 translate spanish ch2_main_416ef8d0:
@@ -2074,7 +2074,7 @@ translate spanish ch2_end_4214e775:
 translate spanish ch2_end_d5227e10:
 
     # y "It...It's called...{i}Afterimage of a Crimson Eye{/i}."
-    y "Se... Se llama {i}Espejismo de un ojo carmesí{/i}."
+    y "Se... se llama {i}Espejismo de un ojo carmesí{/i}."
 
 # game/script-ch2.rpy:583
 translate spanish ch2_end_5fa70849:

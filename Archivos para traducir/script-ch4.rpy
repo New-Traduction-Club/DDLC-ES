@@ -4144,7 +4144,7 @@ translate spanish ch4_exclusive_yuri_e00058c5:
 translate spanish ch4_exclusive_yuri_f5ca2c9a:
 
     # y "I did some shopping on the way here, so I happen to have these in my bag."
-    y "he hecho algunas compras por el camino, por eso llevo todo esto en la bolsa."
+    y "He hecho algunas compras por el camino, por eso llevo todo esto en la bolsa."
 
 # game/script-ch4.rpy:784
 translate spanish ch4_exclusive_yuri_765dad15:
@@ -6544,7 +6544,7 @@ translate spanish ch4_end_c4296c1b:
 translate spanish ch4_end_94ef81d5:
 
     # s 4bw "Why does it feel like my heart is splitting in half?"
-    s 4bw "¿Por qué siento como si el corazón se me ha partido por la mitad?"
+    s 4bw "¿Por qué siento como si el corazón se me hubiera partido por la mitad?"
 
 # game/script-ch4.rpy:1240
 translate spanish ch4_end_62fe0236:

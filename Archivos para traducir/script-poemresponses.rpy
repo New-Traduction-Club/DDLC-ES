@@ -419,7 +419,7 @@ translate spanish ch2_y_end_9be13222:
 translate spanish ch2_y_end_098fe1b5:
 
     # mc "Yeah, if I take it at face value, then I can't even figure out what it's supposed to mean..."
-    mc "Sí, pero este me lo tomo al pie de la letra, soy incapaz de visualizar su supuesto significado oculto..."
+    mc "Sí, pero si este me lo tomo al pie de la letra, soy incapaz de visualizar su supuesto significado oculto..."
 
 # game/script-poemresponses.rpy:199
 translate spanish ch2_y_end_5bb3878c:
@@ -959,7 +959,7 @@ translate spanish ch3_y_end_special_66a66311:
 translate spanish ch3_y_end_special_d969f247:
 
     # mc "That's fine."
-    mc "Eso sí."
+    mc "No pasa nada."
 
 # game/script-poemresponses.rpy:307
 translate spanish ch3_y_end_special_693b3366:
@@ -1307,7 +1307,7 @@ translate spanish ch1_n_end_2e7cfcfe:
 translate spanish ch1_n_end_cbc76093:
 
     # mc "I guess more went into it than I realized."
-    mc "Supongo que le he transmitido más emociones de las que pretendía."
+    mc "Supongo que tenía más fondo del que me había dado cuenta."
 
 # game/script-poemresponses.rpy:372
 translate spanish ch1_n_end_3e80a161:
@@ -1457,7 +1457,7 @@ translate spanish ch2_n_end_a24ab514:
 translate spanish ch2_n_end_0a24a428:
 
     # n "Who cares what someone likes, as long as they're not hurting anyone, and it makes them happy?"
-    n "¿Qué más da lo que le guste a una persona mientras no le haga daño a nadie y sean felices?"
+    n "¿Qué más da lo que le guste a una persona mientras no le haga daño a nadie y sea feliz?"
 
 # game/script-poemresponses.rpy:401
 translate spanish ch2_n_end_89f0d418:
@@ -2789,7 +2789,7 @@ translate spanish ch2_m_end_2d129b79:
 translate spanish ch2_m_end_634d9df7:
 
     # m "A poem can be as abstract as a physical expression of a feeling."
-    m "Un poema puede ser tan abstracto como una expresión física o un sentimiento."
+    m "Un poema puede ser tan abstracto como una expresión física de un sentimiento."
 
 # game/script-poemresponses.rpy:661
 translate spanish ch2_m_end_d784117b:
@@ -2837,7 +2837,7 @@ translate spanish ch2_m_end_3727408b:
 translate spanish ch2_m_end_303c0b3c:
 
     # m "...or when something unexpected may happen!"
-    m "¡... o cuándo podría pasar algo interesante!"
+    m "¡O cuándo podría pasar algo interesante!"
 
 # game/script-poemresponses.rpy:669
 translate spanish ch2_m_end_9f5e28af:
@@ -4013,7 +4013,7 @@ translate spanish ch2_n_good_2f7bee69:
 translate spanish ch2_n_good_8c4104aa:
 
     # n "You won't always manage to write poems this cute. I mean--!"
-    n "Nunca conseguirás escribir poemas tan cuquis como los míos. ¡¡Quiero decir...!!"
+    n "No siempre conseguirás escribir poemas tan cuquis como los míos. ¡¡Quiero decir...!!"
 
 # game/script-poemresponses.rpy:949
 translate spanish ch2_n_good_c0bba8b4:
@@ -4451,7 +4451,7 @@ translate spanish ch2_n_good_sharedwithch3_a4b785d3:
 translate spanish ch2_n_good_sharedwithch3_4cb5cfc0:
 
     # "Neither of us had noticed her reenter the classroom."
-    "Ninguno nos habíamos dado cuenta de que había vuelto a entrar en el aula."
+    "Ninguno de nosotros se había dado cuenta de que había vuelto a entrar en el aula."
 
 # game/script-poemresponses.rpy:1036
 translate spanish ch2_n_good_sharedwithch3_f58f57e5:
@@ -9329,7 +9329,7 @@ translate spanish ch2_y_good_shared_43a35ba2:
 translate spanish ch2_y_good_shared_a92cdcaf:
 
     # mc "Are you saying you've never shared your writing before?"
-    mc "¿Insinúas que nunca habías compartido estos consejos con nadie?"
+    mc "¿Insinúas que nunca habías compartido lo que escribes con nadie?"
 
 # game/script-poemresponses.rpy:2020
 translate spanish ch2_y_good_shared_c588c8d6:
@@ -9527,13 +9527,13 @@ translate spanish ch3_y_bad12_shared_7b08ec51:
 translate spanish ch3_y_bad12_shared_fc57f812:
 
     # y 2i "But I can't help but feel a little bit foolish."
-    y 2i "Pero no puedo evitar sentirme engañada..."
+    y 2i "Pero no puedo evitar sentirme un poco tonta..."
 
 # game/script-poemresponses.rpy:2064
 translate spanish ch3_y_bad12_shared_abf37378:
 
     # mc "Eh? What for?"
-    mc "¿Cómo que engañada?"
+    mc "¿Cómo que tonta?"
 
 # game/script-poemresponses.rpy:2065
 translate spanish ch3_y_bad12_shared_fc0dc6fb:
@@ -9707,7 +9707,7 @@ translate spanish ch3_y_bad12_shared_815e7060:
 translate spanish ch3_y_bad12_shared_e9932589:
 
     # y "Being disliked."
-    y "Ser un rechazo social."
+    y "A que me rechacen."
 
 # game/script-poemresponses.rpy:2094
 translate spanish ch3_y_bad12_shared_d90390e4:
@@ -9893,7 +9893,7 @@ translate spanish ch3_y_shared_45973046:
 translate spanish ch3_y_shared_a2a517f3:
 
     # y "Why me...?"
-    y "¿Por qué dices...?"
+    y "¿Por qué yo...?"
 
 # game/script-poemresponses.rpy:2129
 translate spanish ch3_y_shared_8379c136:
@@ -11153,7 +11153,7 @@ translate spanish ch1_m_start_59efb257:
 translate spanish ch1_m_start_1c27ea40:
 
     # mc "You sound pretty confident for someone who claims to not be very good."
-    mc "Pareces muy segura de ti misma para alguien que no dice ser muy buena..."
+    mc "Pareces muy segura de ti misma para alguien que dice no ser muy buena..."
 
 # game/script-poemresponses.rpy:2369
 translate spanish ch1_m_start_e7765480:
