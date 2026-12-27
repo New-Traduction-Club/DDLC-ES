@@ -118,7 +118,7 @@ translate spanish ch0_main_4fe8273d:
 translate spanish ch0_main_f870d325:
 
     # "We cross the street together and make our way to school."
-    "Cruzamos la calle y nos dirigimos al instituto."
+    "Cruzamos la calle y llegamos al instituto."
 
 # game/script-ch0.rpy:36
 translate spanish ch0_main_6fc63fca:
@@ -172,7 +172,7 @@ translate spanish ch0_main_dc11d283:
 translate spanish ch0_main_92f7a5c6:
 
     # mc "Did I...?"
-    mc "¿En serio...?"
+    mc "¿En serio?..."
 
 # game/script-ch0.rpy:47
 translate spanish ch0_main_2317207b:
@@ -190,7 +190,7 @@ translate spanish ch0_main_988d7054:
 translate spanish ch0_main_06a80352:
 
     # s 4j "Uh-huh!"
-    s 4j "¡Ajá!"
+    s 4j "¡Eh!"
 
 # game/script-ch0.rpy:50
 translate spanish ch0_main_b2ade169:
@@ -316,7 +316,7 @@ translate spanish ch0_main_fb713b14:
 translate spanish ch0_main_e47a0e88:
 
     # mc "Sayori...?"
-    mc "¿Sayori...?"
+    mc "¿Sayori?..."
 
 # game/script-ch0.rpy:78
 translate spanish ch0_main_6020da7f:
@@ -502,7 +502,7 @@ translate spanish ch0_main_d005514b:
 translate spanish ch0_main_cb634d94:
 
     # "I dejectedly follow Sayori across the school and upstairs - a section of the school I rarely visit, being generally used for third-year classes and activities."
-    "Resignado, la sigo por el instituto y subimos unas escaleras que dan a una parte en la que apenas he estado."
+    "Tímidamente, la sigo por el instituto y subimos unas escaleras que dan a una parte en la que apenas he estado."
 
 # game/script-ch0.rpy:118
 translate spanish ch0_main_01a899d9:
@@ -922,13 +922,13 @@ translate spanish ch0_main_feae3ba6:
 translate spanish ch0_main_8aa3724b:
 
     # "{i}(Haven't I heard this somewhere before...?){/i}"
-    "{i}(¿No he oído esto antes...?){/i}"
+    "{i}(¿No he oído esto antes?...){/i}"
 
 # game/script-ch0.rpy:260
 translate spanish ch0_main_0b0590da:
 
     # n 5s "...Made them for you or anything."
-    n 5s "los hubiera hecho para ti o algo."
+    n 5s "Los hubiera hecho para ti o algo."
 
 # game/script-ch0.rpy:261
 translate spanish ch0_main_cbdb9568:
@@ -1090,7 +1090,7 @@ translate spanish ch0_main_fd3149d6:
 translate spanish ch0_main_ce2d7c11:
 
     # m 1b "We'll make sure you feel right at home, okay?"
-    m 1b "Te haremos sentir como en casa, ¿vale?"
+    m 1b "Te haremos sentirte como en casa, ¿vale?"
 
 # game/script-ch0.rpy:297
 translate spanish ch0_main_c706e39a:
@@ -1546,7 +1546,7 @@ translate spanish ch0_main_da28403a:
 translate spanish ch0_main_c429c3fc:
 
     # "Sayori sidles up behind Natsuki and puts her hands on her shoulders."
-    "Sayori se acerca sigilosamente por detrás de Natsuki y le pone las manos en los hombros."
+    "Sayori se escabulle detrás de Natsuki y le pone las manos en los hombros."
 
 # game/script-ch0.rpy:427
 translate spanish ch0_main_6ccf1bfd:
@@ -1600,7 +1600,7 @@ translate spanish ch0_main_edb6ed7f:
 translate spanish ch0_main_9d7b9bad:
 
     # n "You wouldn't...like them..."
-    n "No... no os gustarían."
+    n "No... No os gustarían."
 
 # game/script-ch0.rpy:439
 translate spanish ch0_main_35a5aeea:
@@ -1978,7 +1978,7 @@ translate spanish ch0_main_6944e055:
 translate spanish ch0_main_a90aebad:
 
     # "Meanwhile, the girls continue to chit-chat as Yuri and Natsuki clean up their food."
-    "Mientras tanto, las chicas siguen charlando alegremente mientras Yuri y Natsuki recogen la comida."
+    "En cambio, las chicas siguen charlando alegremente mientras Yuri y Natsuki recogen la comida."
 
 # game/script-ch0.rpy:559
 translate spanish ch0_main_9957133c:
@@ -2032,7 +2032,7 @@ translate spanish ch0_main_fa99dc55:
 translate spanish ch0_main_f8ee4cf6:
 
     # "Yuri,"
-    "Yuri,"
+    "Yuri"
 
 # game/script-ch0.rpy:576
 translate spanish ch0_main_b3c6e50b:
@@ -2086,7 +2086,7 @@ translate spanish ch0_kill_e1554201_1:
 translate spanish ch0_kill_2a5a342b:
 
     # s "W-What..."
-    s "¿C-Cómo...?"
+    s "¿C-Cómo?..."
 
 # game/script-ch0.rpy:596
 translate spanish ch0_kill_ecefd2ea:
@@ -2104,7 +2104,7 @@ translate spanish ch0_kill_c846785b:
 translate spanish ch0_kill_266d53d4:
 
     # s "What is this...?"
-    s "¿Qué es esto...?"
+    s "¿Qué es esto?..."
 
 # game/script-ch0.rpy:599
 translate spanish ch0_kill_ff8bb5a8:

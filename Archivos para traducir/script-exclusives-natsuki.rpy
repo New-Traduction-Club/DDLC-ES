@@ -172,7 +172,7 @@ translate spanish natsuki_exclusive_1_e9a28cdf:
 translate spanish natsuki_exclusive_1_6c14e515:
 
     # mc "Parfait Girls...?"
-    mc "¿Parfait Girls...?"
+    mc "¿Parfait Girls?..."
 
 # game/script-exclusives-natsuki.rpy:37
 translate spanish natsuki_exclusive_1_611bb932:
@@ -274,7 +274,7 @@ translate spanish natsuki_exclusive_1_e3a67a99:
 translate spanish natsuki_exclusive_1_d546682a:
 
     # "It's...exceedingly \"moe\"."
-    "El nivel de 'moe' se sale de la escala..."
+    "El nivel de \"moe\" se sale de la escala..."
 
 # game/script-exclusives-natsuki.rpy:54
 translate spanish natsuki_exclusive_1_2530be57:
@@ -442,7 +442,7 @@ translate spanish natsuki_exclusive_1_124c99bd:
 translate spanish natsuki_exclusive_1_8114a09f:
 
     # mc "Uh..."
-    mc "¿Eh?"
+    mc "¿Uh?"
 
 # game/script-exclusives-natsuki.rpy:88
 translate spanish natsuki_exclusive_1_7073f2ea:
@@ -772,7 +772,7 @@ translate spanish natsuki_exclusive_1_f92b8b31:
 translate spanish natsuki_exclusive_1_8d52f3b6:
 
     # n "Well...!"
-    n "¡Bueno...!"
+    n "¡Bueno!..."
 
 # game/script-exclusives-natsuki.rpy:148
 translate spanish natsuki_exclusive_1_0d8d3782:
@@ -1024,7 +1024,7 @@ translate spanish natsuki_exclusive_1_bb2cf764:
 translate spanish natsuki_exclusive_1_8e4ceee1:
 
     # n "...So?"
-    n "¿Y...?"
+    n "¿Y?..."
 
 # game/script-exclusives-natsuki.rpy:197
 translate spanish natsuki_exclusive_1_ee7d9dbd:
@@ -2092,7 +2092,7 @@ translate spanish natsuki_exclusive_2_ch3_457543fb:
 translate spanish natsuki_exclusive_2_ch3_6b542e54:
 
     # mc "Alright...!"
-    mc "¡Vale...!"
+    mc "¡Vale!..."
 
 # game/script-exclusives-natsuki.rpy:428
 translate spanish natsuki_exclusive_2_ch3_89b431d5:
@@ -2122,13 +2122,13 @@ translate spanish natsuki_exclusive_2_ch3_3ed33abc:
 translate spanish natsuki_exclusive_2_ch3_2c026fa9:
 
     # n "Why are you all the way back--"
-    n "Pero ¿qué narices haces ahí abajo...?"
+    n "Pero ¿qué narices haces ahí abajo?..."
 
 # game/script-exclusives-natsuki.rpy:434
 translate spanish natsuki_exclusive_2_ch3_ca0c4e4c:
 
     # n "E-Eh...?"
-    n "¿E-Eh...?"
+    n "¿E-Eh?..."
 
 # game/script-exclusives-natsuki.rpy:435
 translate spanish natsuki_exclusive_2_ch3_cc2c02c3:
@@ -2278,7 +2278,7 @@ translate spanish natsuki_exclusive_2_ch3_8da20773:
 translate spanish natsuki_exclusive_2_ch3_87b7efd6:
 
     # "{i}Crash!{/i}"
-    "¡Cataplof!"
+    "¡Crash!"
 
 # game/script-exclusives-natsuki.rpy:479
 translate spanish natsuki_exclusive_2_ch3_455fbcf4:
@@ -2326,7 +2326,7 @@ translate spanish natsuki_exclusive_2_ch3_b5ed8c6d:
 translate spanish natsuki_exclusive_2_ch3_83787087:
 
     # mc "Ghk--!"
-    mc "¡Urg...!"
+    mc "¡Urg!..."
 
 # game/script-exclusives-natsuki.rpy:491
 translate spanish natsuki_exclusive_2_ch3_5241b631:
@@ -2350,7 +2350,7 @@ translate spanish natsuki_exclusive_2_ch3_05c0eef4:
 translate spanish natsuki_exclusive_2_ch3_7199f3ed:
 
     # n 1o "G-Guuuuu...!!"
-    n 1o "¡¡¡G-Guuu...!!!"
+    n 1o "¡¡¡G-Guuu!!!..."
 
 # game/script-exclusives-natsuki.rpy:495
 translate spanish natsuki_exclusive_2_ch3_65035b80:
@@ -2464,7 +2464,7 @@ translate spanish natsuki_exclusive_2_ch3_4e67f8c4:
 translate spanish natsuki_exclusive_2_ch3_3dfecb20:
 
     # mc "I didn't--!"
-    mc "¡Que te digo que no...!"
+    mc "¡Que te digo que no!..."
 
 # game/script-exclusives-natsuki.rpy:523
 translate spanish natsuki_exclusive_2_ch3_66aa93cb:
@@ -2500,13 +2500,13 @@ translate spanish natsuki_exclusive_2_ch3_c11b19ef:
 translate spanish natsuki_exclusive_2_ch3_983f95be:
 
     # n 1p "Oh no...!"
-    n 1p "¡Oh, no...!"
+    n 1p "¡Oh, no!..."
 
 # game/script-exclusives-natsuki.rpy:533
 translate spanish natsuki_exclusive_2_ch3_0a6a99cd:
 
     # n "My...my..."
-    n "Mi... mi..."
+    n "Mi... Mi..."
 
 # game/script-exclusives-natsuki.rpy:535
 translate spanish natsuki_exclusive_2_ch3_fb2e5377_1:
@@ -2560,7 +2560,7 @@ translate spanish natsuki_exclusive_2_ch3_0aea4ae7:
 translate spanish natsuki_exclusive_2_ch3_1bc976a2:
 
     # n "{i}*Sob*{/i}"
-    n "Snif..."
+    n "Sniff..."
 
 # game/script-exclusives-natsuki.rpy:548
 translate spanish natsuki_exclusive_2_ch3_d2046703:

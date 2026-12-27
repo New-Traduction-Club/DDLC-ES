@@ -82,7 +82,7 @@ translate spanish ch22_y_end_71a86863:
 translate spanish ch22_y_end_8097fed9:
 
     # y 4c "...Can we pretend this conversation never happened?"
-    y 4c "¿Podemos fingir que esta conversación no ha existido nunca...?"
+    y 4c "¿Podemos fingir que esta conversación no ha existido nunca?..."
 
 # game/script-poemresponses2.rpy:21
 translate spanish ch22_y_end_124753ac:
@@ -112,7 +112,7 @@ translate spanish ch23_y_end_95004e48:
 translate spanish ch23_y_end_c2fc4ff1:
 
     # y 1y6 "More importantly, I've endowed it with my scent."
-    y 1y6 "Además, lo he impregnado de mi olor."
+    y 1y6 "Además, lo he rociado con mis fluidos."
 
 # game/script-poemresponses2.rpy:34
 translate spanish ch23_y_end_128e58b1:
@@ -244,7 +244,7 @@ translate spanish ch22_n_end_7c4ea5ec:
 translate spanish ch22_n_end_922b64f7:
 
     # "{i}(...What did I do?){/i}"
-    "(¿Y yo qué he hecho...?)"
+    "(¿Y yo qué he hecho?...)"
 
 # game/script-poemresponses2.rpy:77
 translate spanish ch22_n_end_f725c129:
@@ -544,7 +544,7 @@ translate spanish ch22_m_end_f12b95e5:
 translate spanish ch22_m_end_a9bffe18:
 
     # m 3i "...Who am I talking to?"
-    m 3i "¿Con quién hablo...?"
+    m 3i "¿Con quién hablo?..."
 
 # game/script-poemresponses2.rpy:220
 translate spanish ch22_m_end_4cd84cd1:
@@ -718,7 +718,7 @@ translate spanish ch22_n_bad_74244aa4:
 translate spanish ch22_n_bad_d7b8459d:
 
     # mc "Eh? Really?"
-    mc "¿Eh? ¿En serio?"
+    mc "¿Uh? ¿En serio?"
 
 # game/script-poemresponses2.rpy:290
 translate spanish ch22_n_bad_5956e212:
@@ -874,7 +874,7 @@ translate spanish ch22_n_med_shared_7783e711:
 translate spanish ch22_n_med_shared_8968fb51:
 
     # n 1q "{i}(Wait, maybe that was a compliment...?){/i}"
-    n 1q "(Espera, igual era un cumplido...?)"
+    n 1q "(Espera, igual era un cumplido...)"
 
 # game/script-poemresponses2.rpy:326
 translate spanish ch22_n_med_shared_190b81c1:
@@ -1510,7 +1510,7 @@ translate spanish ch22_y_good_9c78e0ce:
 translate spanish ch22_y_good_shared_9b7b3447:
 
     # y 2v "Just yesterday, I was telling you the kind of techniques worth practicing..."
-    y 2v "Ayer mismo te estaba diciendo el tipo de técnicas que merece la pena practicar..."
+    y 2v "Aún te decía ayer mismo el tipo de técnicas que merece la pena practicar..."
 
 # game/script-poemresponses2.rpy:491
 translate spanish ch22_y_good_shared_73030027:
@@ -2176,7 +2176,7 @@ translate spanish m2_natsuki_1_7c4c4591:
 translate spanish m2_natsuki_1_72610a7c:
 
     # mc "Really...?"
-    mc "¿En serio...?"
+    mc "¿En serio?..."
 
 # game/script-poemresponses2.rpy:655
 translate spanish m2_natsuki_1_0e8e49b9:
@@ -2302,7 +2302,7 @@ translate spanish m2_yuri_1_8702c778:
 translate spanish m2_yuri_1_51d5365e:
 
     # m "I was going 'Ooh' in my head while reading it."
-    m "No dejaba de decir '¡Hala!' en mi cabeza mientras lo leía."
+    m "No dejaba de decir '¡Uala!' en mi cabeza mientras lo leía."
 
 # game/script-poemresponses2.rpy:680
 translate spanish m2_yuri_1_68322c07:
@@ -2398,7 +2398,7 @@ translate spanish m2_yuri_1_4b711bfe:
 translate spanish m2_yuri_1_b80a49f1:
 
     # m 2j "She must be really starved for social interaction, so don't blame her for coming on a little strongly."
-    m 2j "Debe de estar con unas ganas de socializar terribles, así que no la culpes por venirse un poco arriba de más."
+    m 2j "Debe de estar con unas ganas de socializar terribles, así que no la culpo por venirse un poco arriba de más."
 
 # game/script-poemresponses2.rpy:696
 translate spanish m2_yuri_1_a4104638:
@@ -2494,7 +2494,7 @@ translate spanish m2_yuri_1_f0ffd929:
 translate spanish m2_yuri_1_0b61bbc2:
 
     # y "I suppose I should go get my poem now."
-    y "Supongo que debería ir a por mi poema."
+    y "Supongo que ahora toca leer mi poema."
 
 # game/script-poemresponses2.rpy:728
 translate spanish m2_yuri_2_089aaea9:

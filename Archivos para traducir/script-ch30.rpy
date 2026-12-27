@@ -64,7 +64,7 @@ translate spanish ch30_noskip_76776199:
 translate spanish ch30_noskip_6cc4bf6f:
 
     # m "Now, where was I...?"
-    m "Vale, ¿por dónde iba...?"
+    m "Vale, ¿por dónde iba?..."
 
 # game/script-ch30.rpy:175
 translate spanish ch30_main_e612037c:
@@ -82,7 +82,7 @@ translate spanish ch30_main_afac6db9:
 translate spanish ch30_main_6b270196:
 
     # m "...Is it working?"
-    m "¿Funciona...?"
+    m "... ¿Funciona?"
 
 # game/script-ch30.rpy:191
 translate spanish ch30_main_db66daac:
@@ -826,7 +826,7 @@ translate spanish ch30_postpoem_3e825380:
 translate spanish ch30_postpoem_5f8f12f0:
 
     # m "But, you know..."
-    m "Pero ¿sabes qué...?"
+    m "Pero ¿sabes qué?..."
 
 # game/script-ch30.rpy:367
 translate spanish ch30_postpoem_81270b72:
@@ -928,7 +928,7 @@ translate spanish ch30_postpoem_b8745c94:
 translate spanish ch30_postpoem_5aeffd49:
 
     # m "I have so many things to talk about!"
-    m "¡Quiero hablar de tantas cosas...!"
+    m "¡Quiero hablar de tantas cosas!..."
 
 # game/script-ch30.rpy:385
 translate spanish ch30_postpoem_32ab177c:
@@ -1528,7 +1528,7 @@ translate spanish ch30_end_2_679444c8:
 translate spanish ch30_autoload_6cc4bf6f:
 
     # m "Now, where was I...?"
-    m "Bien, ¿por dónde iba...?"
+    m "Bien, ¿por dónde iba?..."
 
 # game/script-ch30.rpy:786
 translate spanish ch30_reload_0_e612037c:
@@ -1540,7 +1540,7 @@ translate spanish ch30_reload_0_e612037c:
 translate spanish ch30_reload_0_7af34aca:
 
     # m "...What just happened?"
-    m "¿Qué ha pasado...?"
+    m "... ¿Qué ha pasado?"
 
 # game/script-ch30.rpy:788
 translate spanish ch30_reload_0_cb047595:
@@ -1558,13 +1558,13 @@ translate spanish ch30_reload_0_35c00035:
 translate spanish ch30_reload_0_dda0b106:
 
     # m "I guess that was wishful thinking."
-    m "No era más que una ilusión, supongo."
+    m "No era más que una ilusión, supongo"
 
 # game/script-ch30.rpy:791
 translate spanish ch30_reload_0_1db2422f:
 
     # m "[player], I don't know if you would have any idea..."
-    m "[player], ¿alguna idea...?"
+    m "[player], ¿alguna idea?..."
 
 # game/script-ch30.rpy:792
 translate spanish ch30_reload_0_af07f474:
@@ -3010,7 +3010,7 @@ translate spanish ch30_12_33953eb5:
 translate spanish ch30_12_e1eef06e:
 
     # m "And of course, we all kill billions of microorganisms daily without even giving it thought."
-    m "Ah, y también erradicamos miles de millones de microorganismos a diario sin darles mayor importancia."
+    m "Ah, y también erradicamos millones de microorganismos a diario sin darles mayor importancia."
 
 # game/script-ch30.rpy:1126
 translate spanish ch30_12_6091aa72:
@@ -3310,7 +3310,7 @@ translate spanish ch30_14_4f22bd0a:
 translate spanish ch30_14_aebeb826:
 
     # m "But it's also really embarrassing, you know! cyBpbiB0aGUgZmlyc3QgcGxhY2U/IFdoYXQgcHVycG9zZSBjb3Vs"
-    m "Pero es que también me da vergüenza, ¡¿sabes?! cyBpbiB0aGUgZmlyc3QgcGxhY2U/IFdoYXQgcHVycG9zZSBjb3Vs"
+    m "Pero es que también me da vergüenza, ¿¡sabes!? cyBpbiB0aGUgZmlyc3QgcGxhY2U/IFdoYXQgcHVycG9zZSBjb3Vs"
 
 # game/script-ch30.rpy:1182
 translate spanish ch30_14_f03f00a5:
@@ -3688,13 +3688,13 @@ translate spanish ch30_18_d2883311:
 translate spanish ch30_18_c0b922d6:
 
     # m "Sorry for being weird."
-    m "Siento ser tan rarita."
+    m "Siento ser tan rarita,"
 
 # game/script-ch30.rpy:1260
 translate spanish ch30_19_c5602319:
 
     # m "You know..."
-    m "¿Sabes...?"
+    m "¿Sabes?..."
 
 # game/script-ch30.rpy:1261
 translate spanish ch30_19_0f4eff60:
@@ -3796,7 +3796,7 @@ translate spanish ch30_20_53537436:
 translate spanish ch30_20_b050314e:
 
     # m "Come to think of it, didn't Natsuki and Yuri make fun of me for it once...?"
-    m "Si no recuerdo mal, ¿Natsuki y Yuri no me chincharon una vez con eso...?"
+    m "Si no recuerdo mal, ¿Natsuki y Yuri no me chincharon una vez con eso?..."
 
 # game/script-ch30.rpy:1281
 translate spanish ch30_20_f8de502e:
@@ -3976,7 +3976,7 @@ translate spanish ch30_22_17e6fb27:
 translate spanish ch30_22_15633ed6:
 
     # m "...You wouldn't like me more if I was like that, right?"
-    m "No... no te gustaría más de esa forma, ¿verdad?"
+    m "... No te gustaría más de esa forma, ¿verdad?"
 
 # game/script-ch30.rpy:1317
 translate spanish ch30_22_31856990:
@@ -4360,7 +4360,7 @@ translate spanish ch30_29_b7f30944:
 translate spanish ch30_29_3641813a:
 
     # m "But isn't that kind of...inefficient?"
-    m "Pero ¿no te parece poco práctico...?"
+    m "Pero ¿no te parece poco práctico?..."
 
 # game/script-ch30.rpy:1399
 translate spanish ch30_29_3f462a91:
@@ -5062,7 +5062,7 @@ translate spanish ch30_36_a2211890:
 translate spanish ch30_37_23873b44:
 
     # m "Eh? D-Did you say...k...kiss?"
-    m "¿Eh? H-Has dicho... ¿b-beso...?"
+    m "¿Eh? H-Has dicho... ¿b-beso?..."
 
 # game/script-ch30.rpy:1540
 translate spanish ch30_37_bbf90a63:
@@ -5482,7 +5482,7 @@ translate spanish ch30_39_9b6a6c12:
 translate spanish ch30_39_f2473909:
 
     # m "Just like drawing and painting, it's a skill in itself to learn how to express what you have inside."
-    m "Como en el dibujo y en la pintura, aprender a expresar lo que tienes en mente es una habilidad en sí misma."
+    m "Como en el dibujo y en la escritura, aprender a expresar lo que tienes en mente es una habilidad en sí misma."
 
 # game/script-ch30.rpy:1616
 translate spanish ch30_39_cf4b2ca4:
@@ -6292,7 +6292,7 @@ translate spanish ch30_51_6fe91b83:
 translate spanish ch30_51_560ea886:
 
     # m "After we worked so hard to prepare and everything!"
-    m "¡Con lo que nos esforzamos preparándolo...!"
+    m "¡Con lo que nos esforzamos preparándolo!..."
 
 # game/script-ch30.rpy:1787
 translate spanish ch30_51_7912d30a:
@@ -6322,7 +6322,7 @@ translate spanish ch30_51_21b1d6df:
 translate spanish ch30_51_44e7041b:
 
     # m "Well...with the hindsight I have now, that is."
-    m "Esto lo digo a posteriori, claro."
+    m "Esto lo digo a posteriori, claro"
 
 # game/script-ch30.rpy:1792
 translate spanish ch30_51_9de5695f:
@@ -6556,7 +6556,7 @@ translate spanish ch30_55_09d8673a:
 translate spanish ch30_56_48e381a1:
 
     # m "I can't help but wonder how things would be different if the game just gave me a route in the first place..."
-    m "¿Cómo crees que habría ido todo si el juego me hubiese otorgado una ruta desde el principio...?"
+    m "¿Cómo crees que habría ido todo si el juego me hubiese otorgado una ruta desde el principio?..."
 
 # game/script-ch30.rpy:1846
 translate spanish ch30_56_abd49905:

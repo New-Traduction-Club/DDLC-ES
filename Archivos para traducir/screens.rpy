@@ -4,7 +4,7 @@ translate spanish strings:
 
     # game/screens.rpy:405
     old "History"
-    new "Historial"
+    new "Historia"
 
     # game/screens.rpy:406
     old "Skip"
@@ -80,7 +80,7 @@ translate spanish strings:
 
     # game/screens.rpy:898
     old "{#file_time}%A, %B %d %Y, %H:%M"
-    new "{#file_time}%A, %d de %B de %Y, %H:%M"
+    new "{#file_time}%A, %B %d %Y, %H:%M"
 
     # game/screens.rpy:898
     old "empty slot"
@@ -100,7 +100,7 @@ translate spanish strings:
 
     # game/screens.rpy:1108
     old "Rollback Side"
-    new "Lado de retroceso"
+    new "Retroceder"
 
     # game/screens.rpy:1109
     old "Disable"
@@ -124,7 +124,7 @@ translate spanish strings:
 
     # game/screens.rpy:1121
     old "Only do this if you know what you're doing"
-    new "Hazlo solo si sabes lo que estás haciendo"
+    new "Continúa si sabes lo que estás haciendo"
 
     # game/screens.rpy:1122
     old "Delete Her"
@@ -136,7 +136,7 @@ translate spanish strings:
 
     # game/screens.rpy:1143
     old "Auto-Forward Time"
-    new "Tiempo de avance automático"
+    new "Saltos de tiempo automáticos"
 
     # game/screens.rpy:1155
     old "Music Volume"
@@ -164,7 +164,7 @@ translate spanish strings:
 
     # game/screens.rpy:1432
     old "The dialogue history is empty."
-    new "El historial de diálogo está vacío."
+    new "La historia está vacía."
 
     # game/screens.rpy:1702
     old "OK"

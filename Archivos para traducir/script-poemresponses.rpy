@@ -299,7 +299,7 @@ translate spanish ch1_y_end_728dcbc5:
 translate spanish ch1_y_end_5543dae0:
 
     # y 2s "You know..."
-    y 2s "¿Sabes...?"
+    y 2s "¿Sabes?..."
 
 # game/script-poemresponses.rpy:174
 translate spanish ch1_y_end_4647487b:
@@ -545,7 +545,7 @@ translate spanish ch2_y_end_73d8e99f:
 translate spanish ch2_y_end_f8af02c3:
 
     # y "But I suppose that's my fault for judging, isn't it...?"
-    y "Aunque es mi culpa por juzgarla así, ¿no...?"
+    y "Aunque es mi culpa por juzgarla así, ¿no?..."
 
 # game/script-poemresponses.rpy:221
 translate spanish ch2_y_end_6d016ac3:
@@ -959,7 +959,7 @@ translate spanish ch3_y_end_special_66a66311:
 translate spanish ch3_y_end_special_d969f247:
 
     # mc "That's fine."
-    mc "No pasa nada."
+    mc "Eso sí."
 
 # game/script-poemresponses.rpy:307
 translate spanish ch3_y_end_special_693b3366:
@@ -1217,7 +1217,7 @@ translate spanish ch1_n_end_5ac436cf:
 translate spanish ch1_n_end_a0fd7848:
 
     # n "Because!"
-    n "¡Porque sí!"
+    n "¡Porque no!"
 
 # game/script-poemresponses.rpy:357
 translate spanish ch1_n_end_1c679434:
@@ -1307,7 +1307,7 @@ translate spanish ch1_n_end_2e7cfcfe:
 translate spanish ch1_n_end_cbc76093:
 
     # mc "I guess more went into it than I realized."
-    mc "Supongo que tenía más fondo del que me había dado cuenta."
+    mc "Supongo que le he transmitido más emociones de las que pretendía."
 
 # game/script-poemresponses.rpy:372
 translate spanish ch1_n_end_3e80a161:
@@ -1619,7 +1619,7 @@ translate spanish ch2_n_end_e4b24602:
 translate spanish ch2_n_end_cb52b8b3:
 
     # n 4h "You know..."
-    n 4h "¿Sabes...?"
+    n 4h "¿Sabes?..."
 
 # game/script-poemresponses.rpy:431
 translate spanish ch2_n_end_1b4d30d3:
@@ -2423,7 +2423,7 @@ translate spanish ch2_s_end_23f147a9:
 translate spanish ch2_s_end_1e5c8711:
 
     # s 1b "Creepy...?"
-    s 1b "¿Mal rollo...?"
+    s 1b "¿Mal rollo?..."
 
 # game/script-poemresponses.rpy:589
 translate spanish ch2_s_end_0a69f140:
@@ -2789,7 +2789,7 @@ translate spanish ch2_m_end_2d129b79:
 translate spanish ch2_m_end_634d9df7:
 
     # m "A poem can be as abstract as a physical expression of a feeling."
-    m "Un poema puede ser tan abstracto como una expresión física de un sentimiento."
+    m "Un poema puede ser tan abstracto como una expresión física o un sentimiento."
 
 # game/script-poemresponses.rpy:661
 translate spanish ch2_m_end_d784117b:
@@ -2837,7 +2837,7 @@ translate spanish ch2_m_end_3727408b:
 translate spanish ch2_m_end_303c0b3c:
 
     # m "...or when something unexpected may happen!"
-    m "¡O cuándo podría pasar algo interesante!"
+    m "¡... o cuándo podría pasar algo interesante!"
 
 # game/script-poemresponses.rpy:669
 translate spanish ch2_m_end_9f5e28af:
@@ -2873,7 +2873,7 @@ translate spanish ch2_m_end_d33852a1:
 translate spanish ch3_m_end_0d2947fd:
 
     # m 1a "You know..."
-    m 1a "¿Sabes...?"
+    m 1a "¿Sabes?..."
 
 # game/script-poemresponses.rpy:678
 translate spanish ch3_m_end_736ddbc7:
@@ -3335,7 +3335,7 @@ translate spanish ch1_n_good_c9ee794e:
 translate spanish ch1_n_good_bffa2ce6:
 
     # n 4x "Uuuu...!"
-    n 4x "¡Uuuh...!"
+    n 4x "¡Uuuh!..."
 
 # game/script-poemresponses.rpy:803
 translate spanish ch1_n_good_0bebb6aa:
@@ -3743,7 +3743,7 @@ translate spanish ch2_n_med_shared_91c0abf5:
 translate spanish ch2_n_med_shared_0d6714e9:
 
     # mc "Eh? You think so?"
-    mc "¿Eh? ¿Tú crees?"
+    mc "¿Uh? ¿Tú crees?"
 
 # game/script-poemresponses.rpy:891
 translate spanish ch2_n_med_shared_a7474c85:
@@ -4013,7 +4013,7 @@ translate spanish ch2_n_good_2f7bee69:
 translate spanish ch2_n_good_8c4104aa:
 
     # n "You won't always manage to write poems this cute. I mean--!"
-    n "No siempre conseguirás escribir poemas tan cuquis como los míos. ¡¡Quiero decir...!!"
+    n "Nunca conseguirás escribir poemas tan cuquis como los míos. ¡¡Quiero decir...!!"
 
 # game/script-poemresponses.rpy:949
 translate spanish ch2_n_good_c0bba8b4:
@@ -5177,7 +5177,7 @@ translate spanish ch3_n_good_e41cbb41:
 translate spanish ch3_n_good_1b4713a6:
 
     # n "...Right?"
-    n "¿Verdad...?"
+    n "... ¿Verdad?"
 
 # game/script-poemresponses.rpy:1222
 translate spanish ch3_n_good_2b35b6fe:
@@ -5417,7 +5417,7 @@ translate spanish ch3_n_good_2328b9d8:
 translate spanish ch3_n_good_e4481ad0:
 
     # mc "Because."
-    mc "Porque..."
+    mc "Ya lo verás."
 
 # game/script-poemresponses.rpy:1262
 translate spanish ch3_n_good_e6cfa97c:
@@ -6365,7 +6365,7 @@ translate spanish ch2_s_shared_ac87057c:
 translate spanish ch2_s_shared_f261931a:
 
     # s "What's the word I'm looking for..."
-    s "¿Cuál era la palabra que estoy buscando...?"
+    s "¿Cuál era la palabra que estoy buscando?..."
 
 # game/script-poemresponses.rpy:1447
 translate spanish ch2_s_shared_49cef6d9:
@@ -7217,7 +7217,7 @@ translate spanish ch2_s_good_ebdc9bb3:
 translate spanish ch2_s_good_69fb21f6:
 
     # mc "Huh? Why?"
-    mc "¿Eh? ¿Por qué?"
+    mc "¿Uh? ¿Por qué?"
 
 # game/script-poemresponses.rpy:1609
 translate spanish ch2_s_good_a98f476a:
@@ -7355,7 +7355,7 @@ translate spanish ch2_s_good_588d9120:
 translate spanish ch2_s_good_bd41d9d6:
 
     # "Sayori clutches the desk beside her to support herself, knees shaking."
-    "A Sayori le tiemblan las rodillas y se agarra al pupitre que tiene al lado para apoyarse."
+    "A Sayori le tiemblan las rodillas y se agacha al pupitre que tiene al lado para apoyarse."
 
 # game/script-poemresponses.rpy:1633
 translate spanish ch2_s_good_1e3877e5:
@@ -7583,7 +7583,7 @@ translate spanish ch3_s_bad_d0f5a386:
 translate spanish ch3_s_bad_f7b2ed6b:
 
     # s "I'm just a little tired today."
-    s "Es solo que hoy estoy un poco cansada."
+    s "Es solo que hoy estoy un poco aburrida."
 
 # game/script-poemresponses.rpy:1677
 translate spanish ch3_s_bad_7b2365c3:
@@ -7643,7 +7643,7 @@ translate spanish ch3_s_bad_b3d216a1:
 translate spanish ch3_s_bad_e47a0e88:
 
     # mc "Sayori...?"
-    mc "¿Sayori...?"
+    mc "¿Sayori?..."
 
 # game/script-poemresponses.rpy:1687
 translate spanish ch3_s_bad_951b4bf7:
@@ -7685,7 +7685,7 @@ translate spanish ch3_s_good_41eaeea5:
 translate spanish ch3_s_good_eece8b48:
 
     # mc "Er-- Thanks."
-    mc "Eh... Gracias."
+    mc "Er... Gracias."
 
 # game/script-poemresponses.rpy:1704
 translate spanish ch3_s_good_8936817a:
@@ -7715,7 +7715,7 @@ translate spanish ch3_s_good_86bcc222:
 translate spanish ch3_s_good_f8816a49:
 
     # s 4m "E-Eh??"
-    s 4m "¿E-Eh...?"
+    s 4m "¿E-Eh?..."
 
 # game/script-poemresponses.rpy:1709
 translate spanish ch3_s_good_6b7d410a:
@@ -8159,7 +8159,7 @@ translate spanish ch1_y_bad_bfcd5846:
 translate spanish ch1_y_bad_424bb874:
 
     # mc "Er, yeah..."
-    mc "Eh... Pues sí..."
+    mc "Er... Pues sí..."
 
 # game/script-poemresponses.rpy:1789
 translate spanish ch1_y_bad_fccb9547:
@@ -8435,7 +8435,7 @@ translate spanish ch1_y_good_1ce9c404:
 translate spanish ch1_y_good_976d4012:
 
     # y 2n "D-Did I say that out loud...?"
-    y 2n "¿H-He dicho eso en alto...?"
+    y 2n "¿H-He dicho eso en alto?..."
 
 # game/script-poemresponses.rpy:1842
 translate spanish ch1_y_good_bf362c99:
@@ -8531,7 +8531,7 @@ translate spanish ch1_y_good_cfb79c7c:
 translate spanish ch1_y_good_72610a7c:
 
     # mc "Really...?"
-    mc "¿En serio...?"
+    mc "¿En serio?..."
 
 # game/script-poemresponses.rpy:1859
 translate spanish ch1_y_good_79eb53c0:
@@ -8549,7 +8549,7 @@ translate spanish ch1_y_good_6e3de235:
 translate spanish ch1_y_good_d670fa93:
 
     # y 1e "Huh...?"
-    y 1e "¿Eh?"
+    y 1e "¿Uh?"
 
 # game/script-poemresponses.rpy:1862
 translate spanish ch1_y_good_18154cf1:
@@ -8903,7 +8903,7 @@ translate spanish ch2_y_bad_877dc66e:
 translate spanish ch2_y_bad_30ff2bc1:
 
     # y 4b "...Not for anyone else."
-    y 4b "y no para los demás."
+    y 4b "... y no para los demás."
 
 # game/script-poemresponses.rpy:1931
 translate spanish ch2_y_bad_42db5513:
@@ -9329,7 +9329,7 @@ translate spanish ch2_y_good_shared_43a35ba2:
 translate spanish ch2_y_good_shared_a92cdcaf:
 
     # mc "Are you saying you've never shared your writing before?"
-    mc "¿Insinúas que nunca habías compartido lo que escribes con nadie?"
+    mc "¿Insinúas que nunca habías compartido estos consejos con nadie?"
 
 # game/script-poemresponses.rpy:2020
 translate spanish ch2_y_good_shared_c588c8d6:
@@ -9527,13 +9527,13 @@ translate spanish ch3_y_bad12_shared_7b08ec51:
 translate spanish ch3_y_bad12_shared_fc57f812:
 
     # y 2i "But I can't help but feel a little bit foolish."
-    y 2i "Pero no puedo evitar sentirme un poco tonta..."
+    y 2i "Pero no puedo evitar sentirme engañada..."
 
 # game/script-poemresponses.rpy:2064
 translate spanish ch3_y_bad12_shared_abf37378:
 
     # mc "Eh? What for?"
-    mc "¿Cómo que tonta?"
+    mc "¿Cómo que engañada?"
 
 # game/script-poemresponses.rpy:2065
 translate spanish ch3_y_bad12_shared_fc0dc6fb:
@@ -9707,7 +9707,7 @@ translate spanish ch3_y_bad12_shared_815e7060:
 translate spanish ch3_y_bad12_shared_e9932589:
 
     # y "Being disliked."
-    y "A que me rechacen."
+    y "Ser un rechazo social."
 
 # game/script-poemresponses.rpy:2094
 translate spanish ch3_y_bad12_shared_d90390e4:
@@ -9893,7 +9893,7 @@ translate spanish ch3_y_shared_45973046:
 translate spanish ch3_y_shared_a2a517f3:
 
     # y "Why me...?"
-    y "¿Por qué yo...?"
+    y "¿Por qué dices...?"
 
 # game/script-poemresponses.rpy:2129
 translate spanish ch3_y_shared_8379c136:
@@ -10445,7 +10445,7 @@ translate spanish ch3_y_good_shared_eb40cd87:
 translate spanish ch3_y_good_shared_9a32aa71:
 
     # y "Did you know that?"
-    y "¿Lo sabías?"
+    y "¿Qué te parece?"
 
 # game/script-poemresponses.rpy:2241
 translate spanish ch3_y_good_shared_44c18a88:
@@ -10877,7 +10877,7 @@ translate spanish ch3_y_good_shared_6a32a29f:
 translate spanish ch3_y_good_shared_a4994e95:
 
     # y 3u "I-Is that so...?"
-    y 3u "¿D-De verdad...?"
+    y 3u "¿D-De verdad?..."
 
 # game/script-poemresponses.rpy:2315
 translate spanish ch3_y_good_shared_46707697:
@@ -11153,7 +11153,7 @@ translate spanish ch1_m_start_59efb257:
 translate spanish ch1_m_start_1c27ea40:
 
     # mc "You sound pretty confident for someone who claims to not be very good."
-    mc "Pareces muy segura de ti misma para alguien que dice no ser muy buena..."
+    mc "Pareces muy segura de ti misma para alguien que no dice ser muy buena..."
 
 # game/script-poemresponses.rpy:2369
 translate spanish ch1_m_start_e7765480:
@@ -11411,7 +11411,7 @@ translate spanish ch3_m_start_e612037c:
 translate spanish ch3_m_start_89ab468e:
 
     # m 1a "Anyway...!"
-    m 1a "¡En fin...!"
+    m 1a "¡En fin!..."
 
 # game/script-poemresponses.rpy:2433
 translate spanish ch3_m_start_5361963f:
@@ -11441,7 +11441,7 @@ translate spanish m_natsuki_1_7c4c4591:
 translate spanish m_natsuki_1_72610a7c:
 
     # mc "Really...?"
-    mc "¿En serio...?"
+    mc "¿En serio?..."
 
 # game/script-poemresponses.rpy:2443
 translate spanish m_natsuki_1_0e8e49b9:
@@ -11747,7 +11747,7 @@ translate spanish m_yuri_1_8702c778:
 translate spanish m_yuri_1_51d5365e:
 
     # m "I was going 'Ooh' in my head while reading it."
-    m "No dejaba de decir '¡Hala!' en mi cabeza mientras lo leía."
+    m "No dejaba de decir '¡Uala!' en mi cabeza mientras lo leía."
 
 # game/script-poemresponses.rpy:2500
 translate spanish m_yuri_1_68322c07:
@@ -12293,7 +12293,7 @@ translate spanish m_yuri_2_4ec89289:
 translate spanish m_yuri_2_4b933e75:
 
     # m 1n "Oh, well I know...!"
-    m 1n "Ah, ¡no, claro...!"
+    m 1n "Ah, ¡no, claro!..."
 
 # game/script-poemresponses.rpy:2600
 translate spanish m_yuri_2_ef56858b:
@@ -12353,13 +12353,13 @@ translate spanish m_natsuki_3_dbb63ac1:
 translate spanish m_natsuki_3_db355bce:
 
     # mc "Y-You know how Natsuki is...!"
-    mc "¡Y-Ya sabes cómo es Natsuki...!"
+    mc "¡Y-Ya sabes cómo es Natsuki!..."
 
 # game/script-poemresponses.rpy:2613
 translate spanish m_natsuki_3_3a9c0991:
 
     # mc "If I don't indulge her, she'll end up hating me."
-    mc "Si no la consiento, ¡me acaba odiando!"
+    mc "Si no la consientes, ¡te acaba odiando!"
 
 # game/script-poemresponses.rpy:2614
 translate spanish m_natsuki_3_63a66e72:
@@ -12395,7 +12395,7 @@ translate spanish m_natsuki_3_bcc18b9f:
 translate spanish m_natsuki_3_82346b47:
 
     # mc "Is that so..."
-    mc "¿Tú crees...?"
+    mc "¿Tú crees?..."
 
 # game/script-poemresponses.rpy:2620
 translate spanish m_natsuki_3_d9ba18c7:
@@ -12785,7 +12785,7 @@ translate spanish m_yuri_3_909d6afc:
 translate spanish m_yuri_3_22db7fde:
 
     # mc "Besides, the novel isn't too bad either, you know..."
-    mc "Además, esa novela no está tan mal, ¿sabes...?"
+    mc "Además, esa novela no está tan mal, ¿sabes?..."
 
 # game/script-poemresponses.rpy:2691
 translate spanish m_yuri_3_c9922848:

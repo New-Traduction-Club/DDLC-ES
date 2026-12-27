@@ -82,13 +82,13 @@ translate spanish ch20_main2_aded22ad:
 translate spanish ch20_main2_a92199a4:
 
     # m "...[player]?"
-    m "¿[player]...?"
+    m "... ¿[player]?"
 
 # game/script-ch20.rpy:45
 translate spanish ch20_main2_9a60ad41:
 
     # mc "...Monika?"
-    mc "¿Monika...?"
+    mc "... ¿Monika?"
 
 # game/script-ch20.rpy:47
 translate spanish ch20_main2_0fbdca71:
@@ -250,7 +250,7 @@ translate spanish ch20_main2_3faf8904:
 translate spanish ch20_main2_a8fe5f7e:
 
     # mc "Literature...?"
-    mc "¿De literatura...?"
+    mc "¿De literatura?..."
 
 # game/script-ch20.rpy:82
 translate spanish ch20_main2_584e99e4:
@@ -346,7 +346,7 @@ translate spanish ch20_main2_bbd414b4:
 translate spanish ch20_main2_ef8942cb:
 
     # "...Did Monika say \"she\"?"
-    "¿Monika acaba de decir 'ella'...?"
+    "... ¿Monika acaba de decir 'ella'?"
 
 # game/script-ch20.rpy:98
 translate spanish ch20_main2_11bedf1c:
@@ -502,7 +502,7 @@ translate spanish ch20_main2_444e7092:
 translate spanish ch20_main2_d52d2254:
 
     # y "A...a guest?"
-    y "Un... ¿un invitado?"
+    y "Un... ¿Un invitado?"
 
 # game/script-ch20.rpy:143
 translate spanish ch20_main2_cc7dab55:
@@ -1204,7 +1204,7 @@ translate spanish ch20_main2_edb6ed7f:
 translate spanish ch20_main2_9d7b9bad:
 
     # n "You wouldn't...like them..."
-    n "No... no os gustarían."
+    n "No... No os gustarían."
 
 # game/script-ch20.rpy:331
 translate spanish ch20_main2_35a5aeea:
@@ -1684,7 +1684,7 @@ translate spanish ch20_main2_6944e055:
 translate spanish ch20_main2_00553df6:
 
     # "Meanwhile, the girls continue to chit-chat as Yuri cleans up the tea set."
-    "Mientras tanto, las chicas siguen charlando mientras Yuri recoge el juego de té."
+    "En cambio, las chicas siguen charlando mientras Yuri recoge el juego de té."
 
 # game/script-ch20.rpy:460
 translate spanish ch20_main2_19cf7098:
@@ -1732,7 +1732,7 @@ translate spanish ch20_main2_fa99dc55:
 translate spanish ch20_main2_f8ee4cf6:
 
     # "Yuri,"
-    "Yuri,"
+    "Yuri"
 
 # game/script-ch20.rpy:476
 translate spanish ch20_main2_b3c6e50b:

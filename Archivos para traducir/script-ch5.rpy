@@ -370,7 +370,7 @@ translate spanish ch5_main_d58b0f7f:
 translate spanish ch5_main_4ad8684c:
 
     # mc "What's this...?"
-    mc "¿Y esto...?"
+    mc "¿Y esto?..."
 
 # game/script-ch5.rpy:160
 translate spanish ch5_main_781439d4:
@@ -400,7 +400,7 @@ translate spanish ch5_main_f9d65918:
 translate spanish ch5_main_ce9ffd82:
 
     # "What is this...?"
-    "¿Qué es esto...?"
+    "¿Qué es esto?..."
 
 # game/script-ch5.rpy:166
 translate spanish ch5_main_f8df116d:
@@ -754,7 +754,7 @@ translate spanish ch5_main_d7afa724:
 translate spanish ch5_main_b65618dd:
 
     # "Why would she do this...?"
-    "¿Por qué haría algo así...?"
+    "¿Por qué haría algo así?..."
 
 # game/script-ch5.rpy:316
 translate spanish ch5_main_914b926a:
@@ -862,7 +862,7 @@ translate spanish ch5_main_fafa7f27:
 translate spanish ch5_main_40330930:
 
     # "And gave her what I know she wanted out of our relationship..."
-    "De haberle dado justo lo que, en el fondo, sabía que quería de lo nuestro..."
+    "De darle justo lo que, en el fondo, sabía que quería de lo nuestro..."
 
 # game/script-ch5.rpy:338
 translate spanish ch5_main_b500c19c:

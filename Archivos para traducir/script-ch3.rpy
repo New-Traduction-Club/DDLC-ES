@@ -286,7 +286,7 @@ translate spanish ch3_main_34620dff:
 translate spanish ch3_main_d19b9137:
 
     # s 1n "Eh--?"
-    s 1n "¿Eh?"
+    s 1n "¿Uh?"
 
 # game/script-ch3.rpy:93
 translate spanish ch3_main_290df0ce:
@@ -514,7 +514,7 @@ translate spanish ch3_main_41a46d4e:
 translate spanish ch3_main_7806befb:
 
     # mc "...Sorry, I know it's not your problem!"
-    mc "Eh... disculpa, ¡sé que no es problema tuyo!"
+    mc "... Disculpa, ¡sé que no es problema tuyo!"
 
 # game/script-ch3.rpy:135
 translate spanish ch3_main_e84794f0:
@@ -580,7 +580,7 @@ translate spanish ch3_main_d06144a2:
 translate spanish ch3_main_af2414ed:
 
     # mc "Person of interest...?"
-    mc "¿La persona que le interesa...?"
+    mc "¿La persona que le interesa?..."
 
 # game/script-ch3.rpy:146
 translate spanish ch3_main_721d4483:
@@ -598,7 +598,7 @@ translate spanish ch3_main_a8802558:
 translate spanish ch3_main_55dcaef8:
 
     # mc "Me...?"
-    mc "¿En mí...?"
+    mc "¿En mí?..."
 
 # game/script-ch3.rpy:149
 translate spanish ch3_main_f21ed1cb:
@@ -946,7 +946,7 @@ translate spanish ch3_start_natsuki_39a60b69:
 translate spanish ch3_start_natsuki_3d513601:
 
     # n 1p "S-Sayori...?"
-    n 1p "¿E-En Sayori...?"
+    n 1p "¿E-En Sayori?..."
 
 # game/script-ch3.rpy:234
 translate spanish ch3_start_natsuki_cddb30dc:
@@ -1120,7 +1120,7 @@ translate spanish ch3_start_natsuki_f9d65918:
 translate spanish ch3_start_natsuki_6e3a63d0:
 
     # mc "Don't get the wrong idea or anything...!"
-    mc "¡No te equivoques...!"
+    mc "¡No te equivoques!..."
 
 # game/script-ch3.rpy:264
 translate spanish ch3_start_natsuki_d7b4cc75:
@@ -1222,7 +1222,7 @@ translate spanish ch3_start_yuri_a3dfe221:
 translate spanish ch3_start_yuri_e34fd7aa:
 
     # y "I...didn't mean to bother you or anything..."
-    y "No... no pretendía molestar..."
+    y "No... No pretendía molestar..."
 
 # game/script-ch3.rpy:293
 translate spanish ch3_start_yuri_adb501d9:
@@ -1246,7 +1246,7 @@ translate spanish ch3_start_yuri_5fc73f2b:
 translate spanish ch3_start_yuri_f936a2cb:
 
     # mc "Alone with my thoughts...?"
-    mc "¿A solas con mis pensamientos...?"
+    mc "¿A solas con mis pensamientos?..."
 
 # game/script-ch3.rpy:297
 translate spanish ch3_start_yuri_de9a347a:
@@ -1282,7 +1282,7 @@ translate spanish ch3_start_yuri_191b9255:
 translate spanish ch3_start_yuri_d9991a92:
 
     # y "I didn't do anything creepy like that...!"
-    y "¡Jamás se me ocurriría hacer algo tan siniestro...!"
+    y "¡Jamás se me ocurriría hacer algo tan siniestro!..."
 
 # game/script-ch3.rpy:303
 translate spanish ch3_start_yuri_ff234481:
@@ -1336,7 +1336,7 @@ translate spanish ch3_start_yuri_2c386bc7:
 translate spanish ch3_start_yuri_0f4247ac:
 
     # y 2t "Sayori...?"
-    y 2t "¿Sayori...?"
+    y 2t "¿Sayori?..."
 
 # game/script-ch3.rpy:312
 translate spanish ch3_start_yuri_1a7b9fae:
@@ -1924,7 +1924,7 @@ translate spanish ch3_end_02ca53a6:
 translate spanish ch3_end_9b806679:
 
     # mc "Ah--no!"
-    mc "¿Qué...? ¡No!"
+    mc "¿Qué?... ¡No!"
 
 # game/script-ch3.rpy:463
 translate spanish ch3_end_6c0b543e:
@@ -1972,7 +1972,7 @@ translate spanish ch3_end_9681b087:
 translate spanish ch3_end_3c0d093e:
 
     # mc "What did she say...?"
-    mc "¿Y qué te ha dicho...?"
+    mc "¿Y qué te ha dicho?..."
 
 # game/script-ch3.rpy:477
 translate spanish ch3_end_f71b2aa3:
@@ -2176,7 +2176,7 @@ translate spanish ch3_end_c7cb7c95:
 translate spanish ch3_end_1dec6dd6:
 
     # y "Atmosphere...?"
-    y "¿Para crear ambiente...?"
+    y "¿Para crear ambiente?..."
 
 # game/script-ch3.rpy:535
 translate spanish ch3_end_f34c48c6:
@@ -2296,7 +2296,7 @@ translate spanish ch3_end_790c6cbc:
 translate spanish ch3_end_fa8ddbb9:
 
     # "How on Earth are they going to respond to a suggestion like that...?"
-    "¿Cómo narices van a responder a algo así?"
+    "¿Qué narices se supone que debo decir?"
 
 # game/script-ch3.rpy:562
 translate spanish ch3_end_728dcbc5_1:
@@ -2308,7 +2308,7 @@ translate spanish ch3_end_728dcbc5_1:
 translate spanish ch3_end_cb62efbe:
 
     # y "I...suppose I wouldn't mind a bit of help..."
-    y "No... no me vendría mal algo de ayuda."
+    y "No... No me vendría mal algo de ayuda."
 
 # game/script-ch3.rpy:566
 translate spanish ch3_end_64cf539e:
@@ -2674,7 +2674,7 @@ translate spanish ch3_end_sayori_7136c946:
 translate spanish ch3_end_sayori_6cb4c996:
 
     # mc "If it's going to be anyone, then I prefer helping Sayori."
-    mc "Si tengo que ayudar a alguien, prefiero a Sayori."
+    mc "Si tengo que ayudar a alguien, hubiese preferido a Sayori."
 
 # game/script-ch3.rpy:673
 translate spanish ch3_end_sayori_b9e57242:
@@ -3052,7 +3052,7 @@ translate spanish ch3_end_natsuki_2b35b6fe:
 translate spanish ch3_end_natsuki_fab0e3be:
 
     # m 1n "That's...good..."
-    m 1n "Eh... ¿Genial...?"
+    m 1n "Eh... ¿Genial?..."
 
 # game/script-ch3.rpy:822
 translate spanish ch3_end_natsuki_0eca6f62:
@@ -3136,7 +3136,7 @@ translate spanish ch3_end_natsuki_87e6cdc1:
 translate spanish ch3_end_natsuki_5be9dd62:
 
     # m 2d "...Yuri?"
-    m 2d "¿Yuri...?"
+    m 2d "... ¿Yuri?"
 
 # game/script-ch3.rpy:848
 translate spanish ch3_end_natsuki_2d301cc4:
@@ -3232,7 +3232,7 @@ translate spanish ch3_end_natsuki_10625f38:
 translate spanish ch3_end_natsuki_1f6447c7:
 
     # "Natsuki goes over and puts her hands down on Yuri's shoulders."
-    "Natsuki se acerca y pone las manos en los hombros de Yuri."
+    "Natsuki empieza a pensar algo y pone las manos en los hombros de Yuri."
 
 # game/script-ch3.rpy:873
 translate spanish ch3_end_natsuki_70537bc0:
@@ -3352,7 +3352,7 @@ translate spanish ch3_end_natsuki_0af7d7c6:
 translate spanish ch3_end_natsuki_f6652a81:
 
     # "Even if it didn't work perfectly, I can tell that she tried to say something Sayori would say at a time like this."
-    "Aunque no le haya salido perfecto, se nota que ha intentado decir algo que diría Sayori en un momento como este."
+    "Le ha salido el tiro por la culata, pero eso es algo que habría dicho Sayori en un momento como este."
 
 # game/script-ch3.rpy:898
 translate spanish ch3_end_natsuki_c95f033e:
@@ -3496,7 +3496,7 @@ translate spanish ch3_end_natsuki_2f22555e:
 translate spanish ch3_end_natsuki_0d6ba8de:
 
     # n 2q "You'd better not make it weird or anything!"
-    n 2q "¡Más te vale no hacer nada raro, ¿eh?!"
+    n 2q "Más te vale no hacer nada raro ¿eh?"
 
 # game/script-ch3.rpy:937
 translate spanish ch3_end_natsuki_12de3eea:
@@ -3772,7 +3772,7 @@ translate spanish ch3_end_yuri_749a08a8:
 translate spanish ch3_end_yuri_42ff488e:
 
     # y 2n "M-Me...?"
-    y 2n "¿A-A mí...?"
+    y 2n "¿A-A mí?..."
 
 # game/script-ch3.rpy:990
 translate spanish ch3_end_yuri_cf30115f:
@@ -3982,7 +3982,7 @@ translate spanish ch3_end_yuri_53a1b496:
 translate spanish ch3_end_yuri_07b50ad2:
 
     # y 3n "N-no--!"
-    y 3n "¡N-No...!"
+    y 3n "¡N-No!..."
 
 # game/script-ch3.rpy:1055
 translate spanish ch3_end_yuri_80300763:
@@ -4132,7 +4132,7 @@ translate spanish ch3_end_yuri_a4253212:
 translate spanish ch3_end_yuri_f6652a81:
 
     # "Even if it didn't work perfectly, I can tell that she tried to say something Sayori would say at a time like this."
-    "Aunque no le haya salido perfecto, se nota que ha intentado decir algo que diría Sayori en un momento como este."
+    "Le ha salido el tiro por la culata, pero eso es algo que habría dicho Sayori en un momento como este."
 
 # game/script-ch3.rpy:1088
 translate spanish ch3_end_yuri_c95f033e:
@@ -4378,7 +4378,7 @@ translate spanish ch3_end_yuri_3dfd3780:
 translate spanish ch3_end_yuri_b05831e9:
 
     # "I decide not to press Yuri for a reason."
-    "Decido no insistirle para que me lo explique."
+    "Por algún motivo, decido no insistirle."
 
 # game/script-ch3.rpy:1147
 translate spanish ch3_end_yuri_aff2603d:
@@ -4420,7 +4420,7 @@ translate spanish ch3_end_yuri_54114af3:
 translate spanish ch3_end_yuri_5973a68a:
 
     # mc "Wait...!"
-    mc "¡Un momento...!"
+    mc "¡Un momento!..."
 
 # game/script-ch3.rpy:1154
 translate spanish ch3_end_yuri_247501df:

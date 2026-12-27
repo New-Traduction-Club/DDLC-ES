@@ -64,7 +64,7 @@ translate spanish ch40_main_8543d31a:
 translate spanish ch40_main_f76e9b54:
 
     # s 1c "You know..."
-    s 1c "¿Sabes...?"
+    s 1c "¿Sabes?..."
 
 # game/script-ch40.rpy:47
 translate spanish ch40_main_aa2880a0:
@@ -82,7 +82,7 @@ translate spanish ch40_main_9536b810:
 translate spanish ch40_main_846c723f:
 
     # s "Uh-huh!"
-    s "¡Ajá!"
+    s "¡Eh!"
 
 # game/script-ch40.rpy:50
 translate spanish ch40_main_f6da251f:
@@ -328,7 +328,7 @@ translate spanish ch40_main_999eef35:
 translate spanish ch40_main_a9e9fbb4:
 
     # mc "Hello...?"
-    mc "¿Hola...?"
+    mc "¿Hola?..."
 
 # game/script-ch40.rpy:109
 translate spanish ch40_main_2c8e7b36:
@@ -340,13 +340,13 @@ translate spanish ch40_main_2c8e7b36:
 translate spanish ch40_main_63c29fe1:
 
     # s "[player]...?!"
-    s "¿¡[player]...?!"
+    s "¿¡[player]?!..."
 
 # game/script-ch40.rpy:111
 translate spanish ch40_main_671df9a9:
 
     # s 1c "W-What are you doing here?"
-    s 1c "¿Q-Qué estás haciendo aquí...?"
+    s 1c "¿Q-Qué estás haciendo aquí?..."
 
 # game/script-ch40.rpy:112
 translate spanish ch40_main_5fd37868:
@@ -454,7 +454,7 @@ translate spanish ch40_main_6f22151c:
 translate spanish ch40_main_9d02db25:
 
     # s 1n "W-Working...?"
-    s 1n "¿D-De participar...?"
+    s 1n "¿D-De participar?..."
 
 # game/script-ch40.rpy:141
 translate spanish ch40_main_97245026:
@@ -496,7 +496,7 @@ translate spanish ch40_main_bb3f3385:
 translate spanish ch40_main_164396a4:
 
     # s 1n "...No way."
-    s 1n "No... no puede ser."
+    s 1n "... No puede ser."
 
 # game/script-ch40.rpy:150
 translate spanish ch40_main_3240d993:
@@ -1006,7 +1006,7 @@ translate spanish ch40_main_d18e2de0:
 translate spanish ch40_main_d4e8eb89:
 
     # mc "Manga?"
-    mc "¿El manga...?"
+    mc "¿El manga?..."
 
 # game/script-ch40.rpy:289
 translate spanish ch40_main_b30e0e15:
@@ -1156,7 +1156,7 @@ translate spanish ch40_main_4fe8273d_1:
 translate spanish ch40_main_98db7ced:
 
     # n 2c "Guess that means I should try picking up a novel or something, huh...?"
-    n 2c "Entonces, ¿se supone que debo escoger una novela...?"
+    n 2c "Entonces, ¿se supone que debo escoger una novela?..."
 
 # game/script-ch40.rpy:330
 translate spanish ch40_main_84455872:
@@ -1186,7 +1186,7 @@ translate spanish ch40_main_742d1a6e:
 translate spanish ch40_main_c60975f5:
 
     # y "I...I have to read manga...?"
-    y "¿T-Tengo que leer manga...?"
+    y "¿T-Tengo que leer manga?..."
 
 # game/script-ch40.rpy:343
 translate spanish ch40_main_528cea06:
@@ -1216,7 +1216,7 @@ translate spanish ch40_main_10ec8670:
 translate spanish ch40_main_6b3d7607:
 
     # y 2t "Hurtful...?"
-    y 2t "¿Ofensiva...?"
+    y 2t "¿Ofensiva?..."
 
 # game/script-ch40.rpy:350
 translate spanish ch40_main_1d69ce4c:
@@ -1246,13 +1246,13 @@ translate spanish ch40_main_f9401190:
 translate spanish ch40_main_b6d84637:
 
     # y "If...if you're into it, then I'm sure it's a worthy form of literature."
-    y "Si... si a ti te gusta, entonces, estoy segura de que el manga es una forma de literatura muy digna."
+    y "Si... Si a ti te gusta, entonces, estoy segura de que el manga es una forma de literatura muy digna."
 
 # game/script-ch40.rpy:357
 translate spanish ch40_main_0459f517:
 
     # n 5q "...Are you just saying that?"
-    n 5q "¿Lo dices por decir...?"
+    n 5q "... ¿Te estás riendo de mí?"
 
 # game/script-ch40.rpy:360
 translate spanish ch40_main_bfadd2bc:
@@ -1318,7 +1318,7 @@ translate spanish ch40_main_770907e9:
 translate spanish ch40_main_feeba340:
 
     # n 1q "Just...just you?"
-    n 1q "Tú... ¿tú sola?"
+    n 1q "Tú... ¿Tú sola?"
 
 # game/script-ch40.rpy:379
 translate spanish ch40_main_4181bb38:
@@ -1438,7 +1438,7 @@ translate spanish ch40_main_a2b5460f:
 translate spanish ch40_main_cfbafaa0:
 
     # mc "You think so...?"
-    mc "¿Tú crees...?"
+    mc "¿Tú crees?..."
 
 # game/script-ch40.rpy:419
 translate spanish ch40_main_04c5e626:
@@ -1660,7 +1660,7 @@ translate spanish ch40_clearnormal_c209040d:
 translate spanish ch40_clearnormal_98e66791:
 
     # s "W-What's happening...?"
-    s "¿Qué está pasando...?"
+    s "¿Qué está pasando?..."
 
 # game/script-ch40.rpy:522
 translate spanish ch40_clearnormal_e5a493e9:

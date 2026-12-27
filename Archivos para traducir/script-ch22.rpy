@@ -244,7 +244,7 @@ translate spanish ch22_main_06802ae4:
 translate spanish ch22_main_5c47e8a7:
 
     # y "Ah--!"
-    y "¡Ah...!"
+    y "¡Ah!..."
 
 # game/script-ch22.rpy:67
 translate spanish ch22_main_85f25453:
@@ -478,7 +478,7 @@ translate spanish ch22_main_1caf766b:
 translate spanish ch22_main_6ea23bdd:
 
     # mc "Hey...!"
-    mc "¡Oye...!"
+    mc "¡Oye!..."
 
 # game/script-ch22.rpy:147
 translate spanish ch22_main_558239d6:
@@ -586,7 +586,7 @@ translate spanish ch22_main_7fc94381:
 translate spanish ch22_main_6080836e:
 
     # y 1e "Piano...?"
-    y 1e "¿El piano...?"
+    y 1e "¿El piano?..."
 
 # game/script-ch22.rpy:181
 translate spanish ch22_main_a64357f6:
@@ -1132,7 +1132,7 @@ translate spanish ch22_end_bf40fa9f:
 translate spanish ch22_end_bf57beec:
 
     # m 3e "To inspire them to find the same feelings that brought you here in the first place?"
-    m 3e "¿Inspirarlos para que sientan las mismas emociones que te trajeron aquí?"
+    m 3e "¿Inspirarlos para que sientan las mismas emociones que os trajeron aquí?"
 
 # game/script-ch22.rpy:403
 translate spanish ch22_end_583b5cf7:
@@ -1258,7 +1258,7 @@ translate spanish ch22_end_f3c681f9:
 translate spanish ch22_end_c037bc52:
 
     # m 1m "That's...not true at all."
-    m 1m "No... no es cierto."
+    m 1m "No... No es cierto."
 
 # game/script-ch22.rpy:430
 translate spanish ch22_end_571a481b:
@@ -1270,7 +1270,7 @@ translate spanish ch22_end_571a481b:
 translate spanish ch22_end_1df58135:
 
     # m 2p "...Right?"
-    m 2p "¿Verdad...?"
+    m 2p "... ¿Verdad?"
 
 # game/script-ch22.rpy:434
 translate spanish ch22_end_0dbaabdd:
@@ -1474,7 +1474,7 @@ translate spanish ch22_end_bc8c3dba:
 translate spanish ch22_end_2077196f:
 
     # n "There aren't...there aren't many other places like that for me..."
-    n "No... no tengo muchos sitios donde pueda sentirme de esta forma."
+    n "No... No tengo muchos sitios donde pueda sentirme de esta forma."
 
 # game/script-ch22.rpy:483
 translate spanish ch22_end_cbc7c5f9:
@@ -1816,7 +1816,7 @@ translate spanish ch22_end_dd97e600:
 translate spanish ch22_end_d9ed8713:
 
     # y "...Me too."
-    y "Yo... yo también."
+    y "... Yo también."
 
 # game/script-ch22.rpy:595
 translate spanish ch22_end_479c6697:

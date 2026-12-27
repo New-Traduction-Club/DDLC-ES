@@ -66,7 +66,7 @@ translate spanish strings:
 
     # game/splash.rpy:567
     old "Hint: You can use the \"Skip\" button to\nfast-forward through text you've already read."
-    new "Consejo: puedes usar el botón \"Omitir\" para adelantar el texto que ya has leído."
+    new "Puedes usar el botón \"Omitir\" para adelantar el texto que ya has leído."
 
 # TODO: Translation updated at 2025-03-30 13:43
 

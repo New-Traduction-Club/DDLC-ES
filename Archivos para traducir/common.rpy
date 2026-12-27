@@ -156,7 +156,7 @@ translate spanish strings:
 
     # renpy/common/00action_file.rpy:258
     old "%b %d, %H:%M"
-    new "%d %b, %H:%M"
+    new "%b %d, %H:%M"
 
     # renpy/common/00action_file.rpy:395
     old "Save slot %s: [text]"
@@ -180,7 +180,7 @@ translate spanish strings:
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
-    new "Página de guardado [text]"
+    new "Nombre del archivo [text]"
 
     # renpy/common/00action_file.rpy:675
     old "Page {}"
@@ -200,7 +200,7 @@ translate spanish strings:
 
     # renpy/common/00action_file.rpy:888
     old "Previous file page."
-    new "Página anterior."
+    new "Página anterior"
 
     # renpy/common/00action_file.rpy:949
     old "Quick save complete."
@@ -388,7 +388,7 @@ translate spanish strings:
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "Esta partida se creó en otro dispositivo. Los archivos de guardado creados con mala intención pueden dañar tu ordenador. ¿Confías en el creador de esta partida y en cualquiera que haya podido modificar el archivo?"
+    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir sí si eres el único usuario del dispositivo. ¿Confías en el creador de la partida y en todos los que pudieron haber cambiado el archivo?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
@@ -404,7 +404,7 @@ translate spanish strings:
 
     # renpy/common/00library.rpy:251
     old "Skip Mode"
-    new "Modo de omisión"
+    new "Modo de skip"
 
     # renpy/common/00library.rpy:338
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
@@ -908,9 +908,9 @@ translate spanish strings:
 
     # renpy/common/_errorhandling.rpym:774
     old "Quits the game."
-    new "Sale del juego."
+    new "Quita el juego."
 
     # renpy/common/_errorhandling.rpym:796
     old "Parsing the script failed."
-    new "Error al analizar el script."
+    new "La compilación del script falló."
 

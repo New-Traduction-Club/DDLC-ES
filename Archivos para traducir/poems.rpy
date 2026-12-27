@@ -5,7 +5,7 @@ init python:
     title = "El fantasma bajo la luz.",
     text = """\
 Los rizos de mi cabello se iluminan bajo el ámbar que resplandece,
-Bañándome.
+bañando.
 Debe ser este el que permanece.
 El último farol que el tiempo no logró derribar,
 el único que aún no cambian por el frío azul verdemar.
@@ -300,7 +300,7 @@ aprenderás a amarte de nuevo."""
     author = "natsuki",
     title = "Por ti.",
     text = """\
-El mañana será más brillante si estoy cerca,
+El mañana será más brillante si estás junto a mí,
 pero cuando hoy es oscuro, solo puedo mirar hacia abajo aquí.
 Mi mirada va un poco más adelante
 porque tú me miras a mí.
@@ -699,7 +699,7 @@ El mundo a mi alrededor ha comenzado a disiparse, mostrando un profundo vacío n
 
 Artefactos blancos destellan frente a mis ojos.
 
-La falta de oxígeno empieza a afectarme a los pulmones.
+La falta de oxígeno empieza a llegar a mis pulmones.
 
 Entro en pánico.
 

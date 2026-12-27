@@ -640,7 +640,7 @@ translate spanish ch4_main_b9a43929:
 translate spanish ch4_main_54937bac:
 
     # s 1bb "Did you know that?"
-    s 1bb "¿Lo sabías?"
+    s 1bb "¿Qué te parece?"
 
 # game/script-ch4.rpy:128
 translate spanish ch4_main_bc5feba5:
@@ -1246,7 +1246,7 @@ translate spanish ch4_main_16e388fe:
 translate spanish ch4_main_9b224a34:
 
     # s "...And that's really scary, too."
-    s "Eh... y eso también me asusta."
+    s "... Y eso también me asusta."
 
 # game/script-ch4.rpy:233
 translate spanish ch4_main_6e1bca9b:
@@ -1492,7 +1492,7 @@ translate spanish ch4_main_33401e76:
 translate spanish ch4_main_3818a70d:
 
     # "I think Sayori is right."
-    "Supongo que Sayori tiene razón."
+    "Supongo que Sayori está bien."
 
 # game/script-ch4.rpy:275
 translate spanish ch4_main_f04e1698:
@@ -1516,7 +1516,7 @@ translate spanish ch4_exclusive_natsuki_1d4aa47f:
 translate spanish ch4_exclusive_natsuki_537efde1:
 
     # "Before I know it, she texts me to let me know she's outside the front door."
-    "Antes de darme cuenta, me envía un mensaje diciendo que ya ha llegado."
+    "En cuanto me doy cuenta, me envía un mensaje diciendo que ya ha llegado."
 
 # game/script-ch4.rpy:288
 translate spanish ch4_exclusive_natsuki_e64a4a7f:
@@ -1540,7 +1540,7 @@ translate spanish ch4_exclusive_natsuki_0d2ad34f:
 translate spanish ch4_exclusive_natsuki_2c051c27:
 
     # mc "...Hey."
-    mc "Eh... hola."
+    mc "... Hola."
 
 # game/script-ch4.rpy:293
 translate spanish ch4_exclusive_natsuki_6494ab20:
@@ -1684,7 +1684,7 @@ translate spanish ch4_exclusive_natsuki_c58540b7:
 translate spanish ch4_exclusive_natsuki_414dcba8:
 
     # mc "This is ridiculously heavy--!"
-    mc "¡Pesa una barbaridad...!"
+    mc "¡Pesa una barbaridad!..."
 
 # game/script-ch4.rpy:320
 translate spanish ch4_exclusive_natsuki_12060962:
@@ -1804,7 +1804,7 @@ translate spanish ch4_exclusive_natsuki_a28869be:
 translate spanish ch4_exclusive_natsuki_b547b135:
 
     # n 5bw "...Jeez, never mind!"
-    n 5bw "Bah, ¡paso!"
+    n 5bw "... Bah, ¡paso!"
 
 # game/script-ch4.rpy:340
 translate spanish ch4_exclusive_natsuki_3721c19e:
@@ -1966,7 +1966,7 @@ translate spanish ch4_exclusive_natsuki_bb2cf764:
 translate spanish ch4_exclusive_natsuki_b19dc633:
 
     # n 5bx "...Gross."
-    n 5bx "Puaj... asqueroso."
+    n 5bx "... Asqueroso."
 
 # game/script-ch4.rpy:367
 translate spanish ch4_exclusive_natsuki_699878f6:
@@ -2404,13 +2404,13 @@ translate spanish ch4_exclusive_natsuki_6a273d3e:
 translate spanish ch4_exclusive_natsuki_557e43e2:
 
     # mc "Ah--!"
-    mc "¡Ah...!"
+    mc "¡Ah!..."
 
 # game/script-ch4.rpy:444
 translate spanish ch4_exclusive_natsuki_90b98a6a:
 
     # "The force of Natsuki pulling me causes me to stumble, making her stumble in turn."
-    "Natsuki tira de mí con tanta fuerza que hace que los dos nos tambaleemos."
+    "Natsuki me empuja con tanta fuerza que hace que los dos nos tambaleemos."
 
 # game/script-ch4.rpy:445
 translate spanish ch4_exclusive_natsuki_1638dc54:
@@ -2440,7 +2440,7 @@ translate spanish ch4_exclusive_natsuki_ae8818cc:
 translate spanish ch4_exclusive_natsuki_3a27a866:
 
     # n 1bw "Nnn--"
-    n 1bw "¡Nnn...!"
+    n 1bw "¡Nnn!..."
 
 # game/script-ch4.rpy:450
 translate spanish ch4_exclusive_natsuki_f3de6fd1:
@@ -2584,7 +2584,7 @@ translate spanish ch4_exclusive_natsuki_560f9eb4:
 translate spanish ch4_exclusive_natsuki_c3b64b42:
 
     # n "A-Ah--"
-    n "¡E-Eh...!"
+    n "¡E-Eh!..."
 
 # game/script-ch4.rpy:485
 translate spanish ch4_exclusive_natsuki_c6648740:
@@ -2614,7 +2614,7 @@ translate spanish ch4_exclusive_natsuki_e32c6238:
 translate spanish ch4_exclusive_natsuki_909d55b8:
 
     # n "You know that...right?"
-    n "Eres consciente, ¿no...?"
+    n "Eres consciente, ¿no?..."
 
 # game/script-ch4.rpy:491
 translate spanish ch4_exclusive_natsuki_2b35b6fe_1:
@@ -2656,7 +2656,7 @@ translate spanish ch4_exclusive_natsuki_c95039fc:
 translate spanish ch4_exclusive_natsuki_950e2463:
 
     # "Why am I starting to feel dizzy...?"
-    "¿Por qué estoy empezando a marearme...?"
+    "¿Por qué estoy empezando a marearme?..."
 
 # game/script-ch4.rpy:498
 translate spanish ch4_exclusive_natsuki_5422c19b:
@@ -3094,7 +3094,7 @@ translate spanish ch4_exclusive_natsuki_2e14ea6e:
 translate spanish ch4_exclusive_natsuki_ff581b84:
 
     # n 1bm "Uu... I wish I could have one now!"
-    n 1bm "Eh... ¡Me encantaría comerme uno!"
+    n 1bm "Uh... ¡Me encantaría comerme uno!"
 
 # game/script-ch4.rpy:580
 translate spanish ch4_exclusive_natsuki_d403f6fb:
@@ -3514,7 +3514,7 @@ translate spanish ch4_exclusive_natsuki_8043eaf5:
 translate spanish ch4_exclusive_natsuki_2d899e99:
 
     # "What is happening...?"
-    "¿Qué está pasando...?"
+    "¿Qué está pasando?..."
 
 # game/script-ch4.rpy:658
 translate spanish ch4_exclusive_natsuki_ed944824:
@@ -3574,7 +3574,7 @@ translate spanish ch4_exclusive_natsuki_072fe968:
 translate spanish ch4_exclusive_natsuki_48d5b9aa:
 
     # mc "Sayori--!"
-    mc "¡Sayori...!"
+    mc "¡Sayori!..."
 
 # game/script-ch4.rpy:671
 translate spanish ch4_exclusive_natsuki_5f437551:
@@ -3676,7 +3676,7 @@ translate spanish ch4_exclusive_yuri_1a7f6292:
 translate spanish ch4_exclusive_yuri_638dc2fd:
 
     # mc "Yuri--?"
-    mc "¿Yuri...?"
+    mc "¿Yuri?..."
 
 # game/script-ch4.rpy:702
 translate spanish ch4_exclusive_yuri_728dcbc5:
@@ -3724,7 +3724,7 @@ translate spanish ch4_exclusive_yuri_52db6abd:
 translate spanish ch4_exclusive_yuri_c0ef2670:
 
     # mc "You always could have texted me."
-    mc "Podías haberme enviado un mensaje."
+    mc "Haberme enviado un mensaje."
 
 # game/script-ch4.rpy:710
 translate spanish ch4_exclusive_yuri_b7a0fdec:
@@ -3874,7 +3874,7 @@ translate spanish ch4_exclusive_yuri_ae619108:
 translate spanish ch4_exclusive_yuri_5fe76988:
 
     # mc "Wait, don't look in there--!"
-    mc "Quieta, ¡no mires ahí...!"
+    mc "Quieta, ¡no mires ahí!..."
 
 # game/script-ch4.rpy:738
 translate spanish ch4_exclusive_yuri_0a264a44:
@@ -3892,7 +3892,7 @@ translate spanish ch4_exclusive_yuri_443b546a:
 translate spanish ch4_exclusive_yuri_6e90d30a:
 
     # y "I'm sorry...!"
-    y "¡Lo siento...!"
+    y "¡Lo siento!..."
 
 # game/script-ch4.rpy:741
 translate spanish ch4_exclusive_yuri_051e7f8d:
@@ -3964,13 +3964,13 @@ translate spanish ch4_exclusive_yuri_75298410:
 translate spanish ch4_exclusive_yuri_e0f89db0:
 
     # mc "Atmospheric enhancements...?"
-    mc "¿Elementos para dar ambiente...?"
+    mc "¿Elementos para dar ambiente?..."
 
 # game/script-ch4.rpy:754
 translate spanish ch4_exclusive_yuri_cbc5e4ad:
 
     # y 1ba "You know..."
-    y 1ba "¿Sabes...?"
+    y 1ba "¿Sabes?..."
 
 # game/script-ch4.rpy:755
 translate spanish ch4_exclusive_yuri_7e1e8777:
@@ -4042,7 +4042,7 @@ translate spanish ch4_exclusive_yuri_ab7d9b46:
 translate spanish ch4_exclusive_yuri_b2f21f7b:
 
     # y 2bt "Intense...?"
-    y 2bt "¿Intensa, dices...?"
+    y 2bt "¿Intensa, dices?..."
 
 # game/script-ch4.rpy:767
 translate spanish ch4_exclusive_yuri_cbaeb1a4:
@@ -4072,7 +4072,7 @@ translate spanish ch4_exclusive_yuri_0137eca8:
 translate spanish ch4_exclusive_yuri_f6874ccc:
 
     # y 3bu "I-Is that so...?"
-    y 3bu "¿D-De verdad...?"
+    y 3bu "¿D-De verdad?..."
 
 # game/script-ch4.rpy:772
 translate spanish ch4_exclusive_yuri_af3e9355:
@@ -4102,7 +4102,7 @@ translate spanish ch4_exclusive_yuri_b7d344a1:
 translate spanish ch4_exclusive_yuri_bf43dc27:
 
     # y 3bl "Relax..."
-    y 3bl "¿Relajarme...?"
+    y 3bl "¿Relajarme?..."
 
 # game/script-ch4.rpy:777
 translate spanish ch4_exclusive_yuri_d1d227e2:
@@ -4120,7 +4120,7 @@ translate spanish ch4_exclusive_yuri_6d7bbfcd:
 translate spanish ch4_exclusive_yuri_66eaf3e1:
 
     # mc "Oh yeah? Like what?"
-    mc "¿Ah, sí? ¿Como qué?"
+    mc "¿Ah, sí? ¿Cómo qué?"
 
 # game/script-ch4.rpy:780
 translate spanish ch4_exclusive_yuri_4d80474c:
@@ -4630,7 +4630,7 @@ translate spanish ch4_exclusive_yuri_585a09bb:
 translate spanish ch4_exclusive_yuri_1035f297:
 
     # y 4bb "Uu, what am I saying...?"
-    y 4bb "Ay, ¿qué estoy diciendo...?"
+    y 4bb "Ay, ¿qué estoy diciendo?..."
 
 # game/script-ch4.rpy:868
 translate spanish ch4_exclusive_yuri_5053aa7a:
@@ -4750,7 +4750,7 @@ translate spanish ch4_exclusive_yuri_b6c65002:
 translate spanish ch4_exclusive_yuri_f8a85726:
 
     # mc "Ow--!"
-    mc "¡Au...!"
+    mc "¡Au!..."
 
 # game/script-ch4.rpy:888
 translate spanish ch4_exclusive_yuri_656b9d8c:
@@ -4906,7 +4906,7 @@ translate spanish ch4_exclusive_yuri_e43dbe5a:
 translate spanish ch4_exclusive_yuri_d68cfcd5:
 
     # y "How could I do something like that??"
-    y "¡¿Cómo se me ocurre...?!"
+    y "¡¿Cómo se me ocurre?!..."
 
 # game/script-ch4.rpy:914
 translate spanish ch4_exclusive_yuri_684804a5:
@@ -4930,7 +4930,7 @@ translate spanish ch4_exclusive_yuri_5545b90b:
 translate spanish ch4_exclusive_yuri_c4cc71cf:
 
     # "But I guess she was just trying to help, right...?"
-    "Pero supongo que solo intentaba ayudar, ¿no...?"
+    "Pero supongo que solo intentaba ayudar, ¿no?..."
 
 # game/script-ch4.rpy:918
 translate spanish ch4_exclusive_yuri_0b0e5f5b:
@@ -4960,7 +4960,7 @@ translate spanish ch4_exclusive_yuri_93d8fc18:
 translate spanish ch4_exclusive_yuri_3d3ac541:
 
     # mc "Alright, you know what..."
-    mc "Muy bien, ¿sabes qué...?"
+    mc "Muy bien, ¿sabes qué?..."
 
 # game/script-ch4.rpy:923
 translate spanish ch4_exclusive_yuri_1d9a660b:
@@ -5272,7 +5272,7 @@ translate spanish ch4_exclusive_yuri_b83ad773:
 translate spanish ch4_exclusive_yuri_efc7b6df:
 
     # "I come in to see Yuri quickly unrolling her sleeve, pulling it back over her arm."
-    "Cuando llego a la habitación, pillo a Yuri bajándose la manga."
+    "Cuando llego a la habitación, pillo a Yuri remangándose."
 
 # game/script-ch4.rpy:982
 translate spanish ch4_exclusive_yuri_ef5f85f4:
@@ -5668,7 +5668,7 @@ translate spanish ch4_exclusive_yuri_c2b67b46:
 translate spanish ch4_exclusive_yuri_ee083efd:
 
     # "I pat down Yuri's face and neck with the towel."
-    "Empiezo a darle toquecitos en la cara y el cuello con la toalla."
+    "Empiezo a acariciarle la cara y el cuello con la toalla."
 
 # game/script-ch4.rpy:1057
 translate spanish ch4_exclusive_yuri_29a199f7:
@@ -5776,7 +5776,7 @@ translate spanish ch4_exclusive_yuri_6deb9809:
 translate spanish ch4_exclusive_yuri_2d899e99:
 
     # "What is happening...?"
-    "¿Qué está pasando...?"
+    "¿Qué está pasando?..."
 
 # game/script-ch4.rpy:1078
 translate spanish ch4_exclusive_yuri_45949426:
@@ -6124,7 +6124,7 @@ translate spanish ch4_exclusive_yuri_d6c08456:
 translate spanish ch4_exclusive_yuri_86ced03c:
 
     # y "I shouldn't be disappointed...or anything."
-    y "No debería sentirme decepcionada ni nada..."
+    y "No te sientas decepcionado ni nada..."
 
 # game/script-ch4.rpy:1140
 translate spanish ch4_exclusive_yuri_8208851f:
@@ -6298,7 +6298,7 @@ translate spanish ch4_exclusive_yuri_078f3436:
 translate spanish ch4_exclusive_yuri_d42c29c3:
 
     # y "S-Sayori--?"
-    y "¿S-Sayori...?"
+    y "¿S-Sayori?..."
 
 # game/script-ch4.rpy:1177
 translate spanish ch4_exclusive_yuri_af40f385:
@@ -6322,7 +6322,7 @@ translate spanish ch4_exclusive_yuri_072fe968:
 translate spanish ch4_exclusive_yuri_48d5b9aa:
 
     # mc "Sayori--!"
-    mc "¡Sayori...!"
+    mc "¡Sayori!..."
 
 # game/script-ch4.rpy:1183
 translate spanish ch4_exclusive_yuri_5f437551:
@@ -6484,7 +6484,7 @@ translate spanish ch4_end_3d996037:
 translate spanish ch4_end_f8ac1185:
 
     # s "You know..."
-    s "¿Sabes...?"
+    s "¿Sabes?..."
 
 # game/script-ch4.rpy:1230
 translate spanish ch4_end_e9eaa5d7:
@@ -6526,7 +6526,7 @@ translate spanish ch4_end_d97a01d7:
 translate spanish ch4_end_bedd3333:
 
     # s 4bv "That's all that matters to me--!"
-    s 4bv "¡Eso es lo único que me importa...!"
+    s 4bv "¡Eso es lo único que me importa!..."
 
 # game/script-ch4.rpy:1237
 translate spanish ch4_end_cfa94369:
@@ -6544,7 +6544,7 @@ translate spanish ch4_end_c4296c1b:
 translate spanish ch4_end_94ef81d5:
 
     # s 4bw "Why does it feel like my heart is splitting in half?"
-    s 4bw "¿Por qué siento como si el corazón se me hubiera partido por la mitad?"
+    s 4bw "¿Por qué siento como que el corazón se me ha partido por la mitad?"
 
 # game/script-ch4.rpy:1240
 translate spanish ch4_end_62fe0236:
@@ -6604,7 +6604,7 @@ translate spanish ch4_end_427d4d4f:
 translate spanish ch4_end_bddde58a:
 
     # mc "Monika...?"
-    mc "¿Monika...?"
+    mc "¿Monika?..."
 
 # game/script-ch4.rpy:1250
 translate spanish ch4_end_c7aa397f:
@@ -6718,7 +6718,7 @@ translate spanish ch4_end_6c58de13:
 translate spanish ch4_end_e47a0e88:
 
     # mc "Sayori...?"
-    mc "¿Sayori...?"
+    mc "¿Sayori?..."
 
 # game/script-ch4.rpy:1269
 translate spanish ch4_end_4ef04544:
@@ -6802,7 +6802,7 @@ translate spanish ch4_end_0bd652ae:
 translate spanish ch4_end_d2730f55:
 
     # mc "Even if you don't understand all of your own feelings..."
-    mc "Incluso si no entiendes del todo cómo te sientes...,"
+    mc "Incluso si no entiendo del todo cómo te sientes...,"
 
 # game/script-ch4.rpy:1283
 translate spanish ch4_end_da690006:
@@ -6832,7 +6832,7 @@ translate spanish ch4_end_yes_83078e78:
 translate spanish ch4_end_yes_f9bfb0cf:
 
     # s 1bv "Eh--?"
-    s 1bv "¿Eh?"
+    s 1bv "¿Uh?"
 
 # game/script-ch4.rpy:1304
 translate spanish ch4_end_yes_3f6fa605:
@@ -6976,13 +6976,13 @@ translate spanish ch4_end_yes_e67a2c76:
 translate spanish ch4_end_yes_266d53d4:
 
     # s "What is this...?"
-    s "¿Qué es esto...?"
+    s "¿Qué es esto?..."
 
 # game/script-ch4.rpy:1331
 translate spanish ch4_end_yes_e47a0e88:
 
     # mc "Sayori...?"
-    mc "¿Sayori...?"
+    mc "¿Sayori?..."
 
 # game/script-ch4.rpy:1332
 translate spanish ch4_end_yes_109fac18:
@@ -7000,7 +7000,7 @@ translate spanish ch4_end_yes_811b499c:
 translate spanish ch4_end_yes_803e98ac:
 
     # s "But why...?"
-    s "Pero ¿por qué...?"
+    s "Pero ¿por qué?..."
 
 # game/script-ch4.rpy:1335
 translate spanish ch4_end_yes_3a2816bf:
@@ -7384,7 +7384,7 @@ translate spanish ch4_end_no_61c2e6b9:
 translate spanish ch4_end_no_e2ef34df:
 
     # s "This is just my punishment...remember?"
-    s "Es mi castigo, ¿recuerdas...?"
+    s "Es mi castigo, ¿recuerdas?..."
 
 # game/script-ch4.rpy:1408
 translate spanish ch4_end_no_8d07612f:

@@ -68,5 +68,5 @@ translate spanish strings:
 
     # game/credits.rpy:732
     old "Error: Script file is missing or corrupt.\nPlease reinstall the game."
-    new "Error: Falta el archivo del script o está dañado.\nPor favor, reinstala el juego."
+    new "Error: El script se ha eliminado o está corrupto.\nPor favor, reinstala el juego."
 

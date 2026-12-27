@@ -304,7 +304,7 @@ translate spanish ch2_main_5c35ac2a:
 translate spanish ch2_main_67fc7c0a:
 
     # y "I wasn't listening or anything--!"
-    y "¡No estaba espiando ni nada...!"
+    y "¡No estaba espiando ni nada!..."
 
 # game/script-ch2.rpy:64
 translate spanish ch2_main_b010dc9d:
@@ -364,7 +364,7 @@ translate spanish ch2_main_2b35b6fe:
 translate spanish ch2_main_0300c725:
 
     # y 3n "Ah--!"
-    y 3n "¡Ah...!"
+    y 3n "¡Ah!..."
 
 # game/script-ch2.rpy:78
 translate spanish ch2_main_64718e50:
@@ -430,7 +430,7 @@ translate spanish ch2_main_8fb10173:
 translate spanish ch2_main_173236dc:
 
     # s "I did something bad and now I have to accept the revolution."
-    s "He hecho algo malo y ahora merezco un castillo."
+    s "He hecho algo malo y ahora merezco un cumplido."
 
 # game/script-ch2.rpy:97
 translate spanish ch2_main_22616fe3:
@@ -520,7 +520,7 @@ translate spanish ch2_main_24628db4:
 translate spanish ch2_main_a4d9382c:
 
     # s 4p "Kyaa--!"
-    s 4p "¡Ayaaa...!"
+    s 4p "¡Ayaaa!..."
 
 # game/script-ch2.rpy:128
 translate spanish ch2_main_638a293a:
@@ -574,7 +574,7 @@ translate spanish ch2_main_7cbfaae7:
 translate spanish ch2_main_101c99c7:
 
     # s "It's because I paid my restitution!"
-    s "¡Para mí, por haber recibido mi castillo!"
+    s "¡Para mí, por haber recibido mi correctivo!"
 
 # game/script-ch2.rpy:138
 translate spanish ch2_main_416ef8d0:
@@ -658,7 +658,7 @@ translate spanish ch2_main_e63552cd:
 translate spanish ch2_main_3ade65de:
 
     # s 4o "Mmf--!"
-    s 4o "¡Ñom...!"
+    s 4o "¡Ñom!..."
 
 # game/script-ch2.rpy:161
 translate spanish ch2_main_5c98a428:
@@ -844,7 +844,7 @@ translate spanish ch2_main_e72cdf66:
 translate spanish ch2_main_078274a3:
 
     # n 4q "Ugh..."
-    n 4q "Uf..."
+    n 4q "Urg..."
 
 # game/script-ch2.rpy:211
 translate spanish ch2_main_0bb33328:
@@ -1006,7 +1006,7 @@ translate spanish ch2_main_101fd332:
 translate spanish ch2_main_ab4b8464:
 
     # m 1l "B-Boyfriend...?"
-    m 1l "¿N-Novio...?"
+    m 1l "¿N-Novio?..."
 
 # game/script-ch2.rpy:264
 translate spanish ch2_main_aee8a417:
@@ -1078,7 +1078,7 @@ translate spanish ch2_main_7fc94381:
 translate spanish ch2_main_80775dcb:
 
     # y "Piano...?"
-    y "¿El piano...?"
+    y "¿El piano?..."
 
 # game/script-ch2.rpy:284
 translate spanish ch2_main_a64357f6:
@@ -1300,7 +1300,7 @@ translate spanish ch2_end_e5e5ca00:
 translate spanish ch2_end_2dd4b404:
 
     # n "Ugh. Do we really have to do something for the festival?"
-    n "Argh. ¿En serio tenemos que hacer algo para el festival?"
+    n "Arg. ¿En serio tenemos que hacer algo para el festival?"
 
 # game/script-ch2.rpy:362
 translate spanish ch2_end_a8b0c466:
@@ -1858,13 +1858,13 @@ translate spanish ch2_end_bde7d3c8:
 translate spanish ch2_end_3335a5b9:
 
     # y "Monika...!"
-    y "¡Monika...!"
+    y "¡Monika!..."
 
 # game/script-ch2.rpy:515
 translate spanish ch2_end_c09adfaa:
 
     # y "This is too sudden...!"
-    y "¡Esto es demasiado precipitado...!"
+    y "¡Esto es demasiado precipitado!..."
 
 # game/script-ch2.rpy:518
 translate spanish ch2_end_34f824e1:
@@ -2074,7 +2074,7 @@ translate spanish ch2_end_4214e775:
 translate spanish ch2_end_d5227e10:
 
     # y "It...It's called...{i}Afterimage of a Crimson Eye{/i}."
-    y "Se... se llama {i}Espejismo de un ojo carmesí{/i}."
+    y "Se... Se llama {i}Espejismo de un ojo carmesí{/i}."
 
 # game/script-ch2.rpy:583
 translate spanish ch2_end_5fa70849:
@@ -3052,7 +3052,7 @@ translate spanish ch2_end_e1554201:
 translate spanish ch2_end_5ac60e15:
 
     # s 1n "...Sorry! I was spacing out!"
-    s 1n "Ay... ¡lo siento! ¡Me había quedado ensimismada!"
+    s 1n "... ¡Ay, lo siento! ¡Me había quedado ensimismada!"
 
 # game/script-ch2.rpy:846
 translate spanish ch2_end_7301b25e:
