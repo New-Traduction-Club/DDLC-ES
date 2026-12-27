@@ -82,13 +82,13 @@ translate spanish ch20_main2_aded22ad:
 translate spanish ch20_main2_a92199a4:
 
     # m "...[player]?"
-    m "... ¿[player]?"
+    m "¿[player]...?"
 
 # game/script-ch20.rpy:45
 translate spanish ch20_main2_9a60ad41:
 
     # mc "...Monika?"
-    mc "... ¿Monika?"
+    mc "¿Monika...?"
 
 # game/script-ch20.rpy:47
 translate spanish ch20_main2_0fbdca71:
@@ -250,7 +250,7 @@ translate spanish ch20_main2_3faf8904:
 translate spanish ch20_main2_a8fe5f7e:
 
     # mc "Literature...?"
-    mc "¿De literatura?..."
+    mc "¿De literatura...?"
 
 # game/script-ch20.rpy:82
 translate spanish ch20_main2_584e99e4:
@@ -346,7 +346,7 @@ translate spanish ch20_main2_bbd414b4:
 translate spanish ch20_main2_ef8942cb:
 
     # "...Did Monika say \"she\"?"
-    "... ¿Monika acaba de decir 'ella'?"
+    "¿Monika acaba de decir 'ella'...?"
 
 # game/script-ch20.rpy:98
 translate spanish ch20_main2_11bedf1c:
@@ -502,7 +502,7 @@ translate spanish ch20_main2_444e7092:
 translate spanish ch20_main2_d52d2254:
 
     # y "A...a guest?"
-    y "Un... ¿Un invitado?"
+    y "Un... ¿un invitado?"
 
 # game/script-ch20.rpy:143
 translate spanish ch20_main2_cc7dab55:
@@ -1204,7 +1204,7 @@ translate spanish ch20_main2_edb6ed7f:
 translate spanish ch20_main2_9d7b9bad:
 
     # n "You wouldn't...like them..."
-    n "No... No os gustarían."
+    n "No... no os gustarían."
 
 # game/script-ch20.rpy:331
 translate spanish ch20_main2_35a5aeea:
@@ -1234,7 +1234,7 @@ translate spanish ch20_main2_e06ca773:
 translate spanish ch20_main2_d2b7c428:
 
     # y "You must be willing to open up to your readers, exposing your vulnerabilities and showing even the deepest reaches of your heart."
-    y "Debes de estar dispuesto a abrirte a tus lectores, exponer tus debilidades y mostrar los rincones más profundos de tu corazón."
+    y "Debes estar dispuesto a abrirte a tus lectores, exponer tus debilidades y mostrar los rincones más profundos de tu corazón."
 
 # game/script-ch20.rpy:339
 translate spanish ch20_main2_d526bbf0:

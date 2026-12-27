@@ -214,7 +214,7 @@ translate spanish ch23_main_f6674ca2:
 translate spanish ch23_main_2e753773:
 
     # y "Starting this club, and still trying to make time for piano..."
-    y "Acabas de fundar este club y, aún así, sacas tiempo para el piano."
+    y "Acabas de fundar este club y, aun así, sacas tiempo para el piano."
 
 # game/script-ch23.rpy:109
 translate spanish ch23_main_d085cf7d:
@@ -256,7 +256,7 @@ translate spanish ch23_main_bb2cf764:
 translate spanish ch23_main_18e5bacb:
 
     # y 2v "Is it really that bad...?"
-    y 2v "¿Tan malo es?..."
+    y 2v "¿Tan malo es...?"
 
 # game/script-ch23.rpy:125
 translate spanish ch23_main_3cc8808d:
@@ -526,7 +526,7 @@ translate spanish ch23_main_5b5b4f34:
 translate spanish ch23_main_0dc50158:
 
     # n "I'm a pro, you know!"
-    n "¡Soy una profesional, ¿sabéis?!"
+    n "¡Soy una profesional, que lo sepáis!"
 
 # game/script-ch23.rpy:199
 translate spanish ch23_main_6991fd65:
@@ -550,7 +550,7 @@ translate spanish ch23_main_bc78cc3f:
 translate spanish ch23_main_c3e4602b:
 
     # n 2k "...Monika?"
-    n 2k "... ¿Monika?"
+    n 2k "¿Monika...?"
 
 # game/script-ch23.rpy:209
 translate spanish ch23_main_4db600d5:
@@ -682,7 +682,7 @@ translate spanish ch23_end_90de9c4d:
 translate spanish ch23_end_0993759e:
 
     # m "It's time to figure out the festival preparations."
-    m "Ya va siendo hora de que empecemos a preparar el festival!"
+    m "¡Ya va siendo hora de que empecemos a preparar el festival!"
 
 # game/script-ch23.rpy:268
 translate spanish ch23_end_772ec4c7:
@@ -802,7 +802,7 @@ translate spanish ch23_end_222e42cb:
 translate spanish ch23_end_a17b13bf:
 
     # y 2h "Monika..."
-    y 2h "Oye Monika..."
+    y 2h "Oye, Monika..."
 
 # game/script-ch23.rpy:308
 translate spanish ch23_end_c0d26207:
@@ -910,7 +910,7 @@ translate spanish ch23_end_2d1ca9bc:
 translate spanish ch23_end_2fcdee48:
 
     # y "Not only is your work already most suitable for one person..."
-    y "Puedes hacer tu tranajo sola perfectamente."
+    y "Puedes hacer tu trabajo sola perfectamente."
 
 # game/script-ch23.rpy:344
 translate spanish ch23_end_916ef5f0:
@@ -976,7 +976,7 @@ translate spanish ch23_end_83974bd9:
 translate spanish ch23_end_53e2984b:
 
     # m 1p "I'm not...abusing my power."
-    m 1p "No... No estoy abusando de mi poder."
+    m 1p "No... no estoy abusando de mi poder."
 
 # game/script-ch23.rpy:369
 translate spanish ch23_end_5c462463:
@@ -1468,7 +1468,7 @@ translate spanish ch23_end_ce414874:
 translate spanish yuri_kill_1_4d4c9c12:
 
     # y "...Ahahaha."
-    y "... Ja, ja, ja, ja."
+    y "Ja... ja, ja, ja, ja."
 
 # game/script-ch23.rpy:573
 translate spanish yuri_kill_1_3d40b880:

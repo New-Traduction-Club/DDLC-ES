@@ -4,7 +4,7 @@
 translate spanish splashscreen_f490803a:
 
     # "Deleting save data...{nw}"
-    "Borrando datos de guardado..."
+    "Borrando datos de guardado...{nw}"
 
 # game/splash.rpy:321
 translate spanish splashscreen_365de68f:

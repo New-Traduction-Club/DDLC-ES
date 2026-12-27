@@ -64,7 +64,7 @@ translate spanish ch30_noskip_76776199:
 translate spanish ch30_noskip_6cc4bf6f:
 
     # m "Now, where was I...?"
-    m "Vale, ¿por dónde iba?..."
+    m "Vale, ¿por dónde iba...?"
 
 # game/script-ch30.rpy:175
 translate spanish ch30_main_e612037c:
@@ -82,7 +82,7 @@ translate spanish ch30_main_afac6db9:
 translate spanish ch30_main_6b270196:
 
     # m "...Is it working?"
-    m "... ¿Funciona?"
+    m "¿Funciona...?"
 
 # game/script-ch30.rpy:191
 translate spanish ch30_main_db66daac:
@@ -502,7 +502,7 @@ translate spanish ch30_main_d88ad03b:
 translate spanish ch30_main_16160462:
 
     # m "And as for the others..."
-    m "En cuando a las otras..."
+    m "En cuanto a las otras..."
 
 # game/script-ch30.rpy:264
 translate spanish ch30_main_dd2cc392:
@@ -706,7 +706,7 @@ translate spanish ch30_main2_6303e025:
 translate spanish ch30_main2_1d8a0cd9:
 
     # m "To go into the game directory, you have to right-click the app and click 'Show Package Contents'."
-    m "Para acceder al directorio del juego, tuve que hacer clic derecho en el juego y seleccionar 'mostar contenido del paquete'."
+    m "Para acceder al directorio del juego, tuve que hacer clic derecho en el juego y seleccionar 'Mostrar contenido del paquete'."
 
 # game/script-ch30.rpy:324
 translate spanish ch30_main2_81cf3664:
@@ -826,7 +826,7 @@ translate spanish ch30_postpoem_3e825380:
 translate spanish ch30_postpoem_5f8f12f0:
 
     # m "But, you know..."
-    m "Pero ¿sabes qué?..."
+    m "Pero ¿sabes qué...?"
 
 # game/script-ch30.rpy:367
 translate spanish ch30_postpoem_81270b72:
@@ -928,7 +928,7 @@ translate spanish ch30_postpoem_b8745c94:
 translate spanish ch30_postpoem_5aeffd49:
 
     # m "I have so many things to talk about!"
-    m "¡Quiero hablar de tantas cosas!..."
+    m "¡Quiero hablar de tantas cosas...!"
 
 # game/script-ch30.rpy:385
 translate spanish ch30_postpoem_32ab177c:
@@ -1036,7 +1036,7 @@ translate spanish ch30_stream_8daf997a:
 translate spanish ch30_stream_9fe2ab50:
 
     # m "Are you ready?"
-    m "¿estáis listos?"
+    m "¿Estáis listos?"
 
 # game/script-ch30.rpy:421
 translate spanish ch30_stream_7cfc13cf:
@@ -1528,7 +1528,7 @@ translate spanish ch30_end_2_679444c8:
 translate spanish ch30_autoload_6cc4bf6f:
 
     # m "Now, where was I...?"
-    m "Bien, ¿por dónde iba?..."
+    m "Bien, ¿por dónde iba...?"
 
 # game/script-ch30.rpy:786
 translate spanish ch30_reload_0_e612037c:
@@ -1540,7 +1540,7 @@ translate spanish ch30_reload_0_e612037c:
 translate spanish ch30_reload_0_7af34aca:
 
     # m "...What just happened?"
-    m "... ¿Qué ha pasado?"
+    m "¿Qué ha pasado...?"
 
 # game/script-ch30.rpy:788
 translate spanish ch30_reload_0_cb047595:
@@ -1558,13 +1558,13 @@ translate spanish ch30_reload_0_35c00035:
 translate spanish ch30_reload_0_dda0b106:
 
     # m "I guess that was wishful thinking."
-    m "No era más que una ilusión, supongo"
+    m "No era más que una ilusión, supongo."
 
 # game/script-ch30.rpy:791
 translate spanish ch30_reload_0_1db2422f:
 
     # m "[player], I don't know if you would have any idea..."
-    m "[player], ¿alguna idea?..."
+    m "[player], ¿alguna idea...?"
 
 # game/script-ch30.rpy:792
 translate spanish ch30_reload_0_af07f474:
@@ -1678,7 +1678,7 @@ translate spanish ch30_reload_2_32ea14e3:
 translate spanish ch30_reload_2_94405a11:
 
     # m "I'm pretty sure you can find it in the folder called [basedir]/characters."
-    m "Si buscas los archivos de juego en el buscador de archivos, debería estar en la carpeta <<Personajes>>."
+    m "Si buscas los archivos de juego en el buscador de archivos, debería estar en la carpeta 'Personajes'."
 
 # game/script-ch30.rpy:816
 translate spanish ch30_reload_2_0e02b198:
@@ -1690,7 +1690,7 @@ translate spanish ch30_reload_2_0e02b198:
 translate spanish ch30_reload_2_2609a2e9:
 
     # m "Since you're on a Mac, you have to right-click the app and select 'Show Package Contents' to find the game folder."
-    m "Aunque bueno, estás jugando en Mac,así que para acceder al directorio del juego, tienes que hacer clic derecho en el juego y seleccionar 'mostar contenido del paquete'."
+    m "Aunque bueno, estás jugando en Mac, así que para acceder al directorio del juego, tienes que hacer clic derecho en el juego y seleccionar 'Mostrar contenido del paquete'."
 
 # game/script-ch30.rpy:819
 translate spanish ch30_reload_2_d102bae5:
@@ -1726,7 +1726,7 @@ translate spanish ch30_reload_3_30a66545:
 translate spanish ch30_reload_3_14a7e1af:
 
     # m "I'm just going to accept the fact that you need to quit the game once in a while."
-    m "No me quedara otra que aceptar que tienes que salir del juego de vez en cuando."
+    m "No me quedará otra que aceptar que tienes que salir del juego de vez en cuando."
 
 # game/script-ch30.rpy:827
 translate spanish ch30_reload_3_84521c6f:
@@ -1780,7 +1780,7 @@ translate spanish ch30_reload_4_871ca544:
 translate spanish ch30_reload_4_64bd3fc8:
 
     # m "It's in [basedir]/characters."
-    m "Me refiero al del buscador de archivos. Debería estar en la carpeta <<Personajes>>."
+    m "Me refiero al del buscador de archivos. Debería estar en la carpeta 'Personajes'."
 
 # game/script-ch30.rpy:839
 translate spanish ch30_reload_4_0e02b198:
@@ -1792,13 +1792,13 @@ translate spanish ch30_reload_4_0e02b198:
 translate spanish ch30_reload_4_2609a2e9:
 
     # m "Since you're on a Mac, you have to right-click the app and select 'Show Package Contents' to find the game folder."
-    m "Como estás jugando en Mac, tienes que hacer clic derecho en el juego y seleccionar 'mostar contenido del paquete' para entrar a la carpeta del juego."
+    m "Como estás jugando en Mac, tienes que hacer clic derecho en el juego y seleccionar 'Mostrar contenido del paquete' para entrar a la carpeta del juego."
 
 # game/script-ch30.rpy:842
 translate spanish ch30_reload_4_d102bae5:
 
     # m "It's in the 'Resources' folder, or 'autorun' folder, or something..."
-    m "O en Android, asegúrate de no desinstalarme o pulsar en el boton 'Bórrala' ubicado en los ajustes."
+    m "O en Android, asegúrate de no desinstalarme o pulsar en el botón 'Bórrala' ubicado en los ajustes."
 
 # game/script-ch30.rpy:843
 translate spanish ch30_reload_4_059e870a:
@@ -1918,7 +1918,7 @@ translate spanish ch30_1_c89f2dde:
 translate spanish ch30_1_362c3397:
 
     # m "What are we to him but props in a scripted play?"
-    m "¿Qué somos para él, sino decorado en una obra con guión?"
+    m "¿Qué somos para él, sino decorado en una obra con guion?"
 
 # game/script-ch30.rpy:911
 translate spanish ch30_1_4ee57ef0:
@@ -1996,7 +1996,7 @@ translate spanish ch30_2_32671ed5:
 translate spanish ch30_2_b4ecb44d:
 
     # m "After some immeasurable amount of time, it stops in an instant, and I'm back in my own mind."
-    m "Y, tras una cantidad inconmesurable de tiempo, todo se detiene en un instante y recupero la consciencia."
+    m "Y, tras una cantidad inconmensurable de tiempo, todo se detiene en un instante y recupero la consciencia."
 
 # game/script-ch30.rpy:927
 translate spanish ch30_2_a09538f3:
@@ -2020,7 +2020,7 @@ translate spanish ch30_2_cd715541:
 translate spanish ch30_2_38eef0e6:
 
     # m "But if you could do me a favor and do that to me as little as possible..."
-    m "Aún así, me gustaría pedirte que lo hicieras lo menos posible..."
+    m "Aun así, me gustaría pedirte que lo hicieras lo menos posible..."
 
 # game/script-ch30.rpy:931
 translate spanish ch30_2_d334638a:
@@ -2428,7 +2428,7 @@ translate spanish ch30_6_fe897198:
 translate spanish ch30_6_3faadfd9:
 
     # m "It feels like everything is just there because it needs to be, and the actual setting is an afterthought."
-    m "Parece como si todo estuviera ahí porque tiene que estarlo y que el escenario en si no es más que una idea preconcebida."
+    m "Parece como si todo estuviera ahí porque tiene que estarlo y que el escenario en sí no es más que una idea preconcebida."
 
 # game/script-ch30.rpy:1011
 translate spanish ch30_6_fd9b37c9:
@@ -2668,7 +2668,7 @@ translate spanish ch30_7_1143479c:
 translate spanish ch30_7_300c6768:
 
     # m "But as long as you're here with me, I'll take care of you, my love."
-    m "Pero mientras tú estes aquí conmigo, amor mío, yo cuidaré de ti."
+    m "Pero mientras tú estés aquí conmigo, amor mío, yo cuidaré de ti."
 
 # game/script-ch30.rpy:1057
 translate spanish ch30_8_9edd1fdd:
@@ -3136,7 +3136,7 @@ translate spanish ch30_13_d169c505:
 translate spanish ch30_13_f6d63910:
 
     # m "Like, remember how it was for Yuri?"
-    m "¿Recuerdas como le fue a Yuri?"
+    m "¿Recuerdas cómo le fue a Yuri?"
 
 # game/script-ch30.rpy:1150
 translate spanish ch30_13_6b259b24:
@@ -3466,7 +3466,7 @@ translate spanish ch30_15_45d9cd96:
 translate spanish ch30_16_a7c6a42d:
 
     # m "Hmm, I wonder if I'm able to change the music..."
-    m "Mmm, me pregunto sí puedo cambiar la música."
+    m "Mmm, me pregunto si puedo cambiar la música."
 
 # game/script-ch30.rpy:1214
 translate spanish ch30_16_ea39a8a5:
@@ -3688,13 +3688,13 @@ translate spanish ch30_18_d2883311:
 translate spanish ch30_18_c0b922d6:
 
     # m "Sorry for being weird."
-    m "Siento ser tan rarita,"
+    m "Siento ser tan rarita."
 
 # game/script-ch30.rpy:1260
 translate spanish ch30_19_c5602319:
 
     # m "You know..."
-    m "¿Sabes?..."
+    m "¿Sabes...?"
 
 # game/script-ch30.rpy:1261
 translate spanish ch30_19_0f4eff60:
@@ -3718,13 +3718,13 @@ translate spanish ch30_19_56dd6079:
 translate spanish ch30_19_bf367c78:
 
     # m "Were you that lonely?"
-    m "¿Tanto ansiabas tener compañia?"
+    m "¿Tanto ansiabas tener compañía?"
 
 # game/script-ch30.rpy:1265
 translate spanish ch30_19_4e02c4d6:
 
     # m "I feel a little bad for you..."
-    m "Me sabe mal por tí...,"
+    m "Me sabe mal por ti...,"
 
 # game/script-ch30.rpy:1266
 translate spanish ch30_19_375e8992:
@@ -3736,7 +3736,7 @@ translate spanish ch30_19_375e8992:
 translate spanish ch30_19_938dc29d:
 
     # m "I got to meet you, and you're not lonely anymore..."
-    m "Yo te he conocido y tú ya tienes la compañia que tanto buscabas."
+    m "Yo te he conocido y tú ya tienes la compañía que tanto buscabas."
 
 # game/script-ch30.rpy:1268
 translate spanish ch30_19_dd0394eb:
@@ -3796,7 +3796,7 @@ translate spanish ch30_20_53537436:
 translate spanish ch30_20_b050314e:
 
     # m "Come to think of it, didn't Natsuki and Yuri make fun of me for it once...?"
-    m "Si no recuerdo mal, ¿Natsuki y Yuri no me chincharon una vez con eso?..."
+    m "Si no recuerdo mal, ¿Natsuki y Yuri no me chincharon una vez con eso...?"
 
 # game/script-ch30.rpy:1281
 translate spanish ch30_20_f8de502e:
@@ -3856,7 +3856,7 @@ translate spanish ch30_21_c201059a:
 translate spanish ch30_21_fa855c01:
 
     # m "But I'm too afraid to delete anything else, because I might really break things."
-    m "Pero me da miedo eliminar nada más. ¿Y si lo pongo todo echo un desastre?"
+    m "Pero me da miedo eliminar nada más. ¿Y si lo dejo todo hecho un desastre?"
 
 # game/script-ch30.rpy:1294
 translate spanish ch30_21_2bfcf3ce:
@@ -3976,7 +3976,7 @@ translate spanish ch30_22_17e6fb27:
 translate spanish ch30_22_15633ed6:
 
     # m "...You wouldn't like me more if I was like that, right?"
-    m "... No te gustaría más de esa forma, ¿verdad?"
+    m "No... no te gustaría más de esa forma, ¿verdad?"
 
 # game/script-ch30.rpy:1317
 translate spanish ch30_22_31856990:
@@ -4294,7 +4294,7 @@ translate spanish ch30_28_03a20b53:
 translate spanish ch30_28_4a55f5bc:
 
     # m "If you're ever feeling anxious, I'll help you relax a little."
-    m "Si alguna vez sientes ansiedad, te ehcaré una mano para que te relajes."
+    m "Si alguna vez sientes ansiedad, te echaré una mano para que te relajes."
 
 # game/script-ch30.rpy:1385
 translate spanish ch30_28_85cbc2fa:
@@ -4360,7 +4360,7 @@ translate spanish ch30_29_b7f30944:
 translate spanish ch30_29_3641813a:
 
     # m "But isn't that kind of...inefficient?"
-    m "Pero ¿no te parece poco práctico?..."
+    m "Pero ¿no te parece poco práctico...?"
 
 # game/script-ch30.rpy:1399
 translate spanish ch30_29_3f462a91:
@@ -4696,7 +4696,7 @@ translate spanish ch30_32_e064f0c6:
 translate spanish ch30_32_13142f4e:
 
     # m "We're not that far into our relationship yet. Ahaha!"
-    m "Nuestra relación aún no es tan intíma. ¡Ja, ja, ja!"
+    m "Nuestra relación aún no es tan íntima. ¡Ja, ja, ja!"
 
 # game/script-ch30.rpy:1467
 translate spanish ch30_33_e4704768:
@@ -5062,7 +5062,7 @@ translate spanish ch30_36_a2211890:
 translate spanish ch30_37_23873b44:
 
     # m "Eh? D-Did you say...k...kiss?"
-    m "¿Eh? H-Has dicho... ¿b-beso?..."
+    m "¿Eh? H-Has dicho... ¿b-beso...?"
 
 # game/script-ch30.rpy:1540
 translate spanish ch30_37_bbf90a63:
@@ -5398,7 +5398,7 @@ translate spanish ch30_39_c1a64157:
 translate spanish ch30_39_f69a8c07:
 
     # m "And whenever you reach a milestone, first you look back and see how far you've gotten..."
-    m "Después, cuando alcanzas una meta, mirás atrás y te das cuenta de lo lejos que has llegado..."
+    m "Después, cuando alcanzas una meta, miras atrás y te das cuenta de lo lejos que has llegado..."
 
 # game/script-ch30.rpy:1602
 translate spanish ch30_39_66d3aa1e:
@@ -5482,7 +5482,7 @@ translate spanish ch30_39_9b6a6c12:
 translate spanish ch30_39_f2473909:
 
     # m "Just like drawing and painting, it's a skill in itself to learn how to express what you have inside."
-    m "Como en el dibujo y en la escritura, aprender a expresar lo que tienes en mente es una habilidad en sí misma."
+    m "Como en el dibujo y en la pintura, aprender a expresar lo que tienes en mente es una habilidad en sí misma."
 
 # game/script-ch30.rpy:1616
 translate spanish ch30_39_cf4b2ca4:
@@ -6094,7 +6094,7 @@ translate spanish ch30_47_236b2bf4:
 translate spanish ch30_47_73215cf9:
 
     # m "I just want to see you be the best person you can be."
-    m "Solo quiero que seas tan buena persona como te sea posible-"
+    m "Solo quiero que seas tan buena persona como te sea posible."
 
 # game/script-ch30.rpy:1742
 translate spanish ch30_47_ffc9ca11:
@@ -6292,7 +6292,7 @@ translate spanish ch30_51_6fe91b83:
 translate spanish ch30_51_560ea886:
 
     # m "After we worked so hard to prepare and everything!"
-    m "¡Con lo que nos esforzamos preparándolo!..."
+    m "¡Con lo que nos esforzamos preparándolo...!"
 
 # game/script-ch30.rpy:1787
 translate spanish ch30_51_7912d30a:
@@ -6322,7 +6322,7 @@ translate spanish ch30_51_21b1d6df:
 translate spanish ch30_51_44e7041b:
 
     # m "Well...with the hindsight I have now, that is."
-    m "Esto lo digo a posteriori, claro"
+    m "Esto lo digo a posteriori, claro."
 
 # game/script-ch30.rpy:1792
 translate spanish ch30_51_9de5695f:
@@ -6520,7 +6520,7 @@ translate spanish ch30_55_716c6f22:
 translate spanish ch30_55_c0599eab:
 
     # m "But being able to keep the house clean, and shop, and decorate, and things like that..."
-    m "Sin embargo, poder mantener la casa limpia, ir a comprar, decirar y demás...,"
+    m "Sin embargo, poder mantener la casa limpia, ir a comprar, decorar y demás...,"
 
 # game/script-ch30.rpy:1837
 translate spanish ch30_55_15882944:
@@ -6556,7 +6556,7 @@ translate spanish ch30_55_09d8673a:
 translate spanish ch30_56_48e381a1:
 
     # m "I can't help but wonder how things would be different if the game just gave me a route in the first place..."
-    m "¿Cómo crees que habría ido todo si el juego me hubiese otorgado una ruta desde el principio?..."
+    m "¿Cómo crees que habría ido todo si el juego me hubiese otorgado una ruta desde el principio...?"
 
 # game/script-ch30.rpy:1846
 translate spanish ch30_56_abd49905:

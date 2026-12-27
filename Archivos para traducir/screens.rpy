@@ -4,7 +4,7 @@ translate spanish strings:
 
     # game/screens.rpy:405
     old "History"
-    new "Historia"
+    new "Historial"
 
     # game/screens.rpy:406
     old "Skip"
@@ -79,7 +79,7 @@ translate spanish strings:
     new "Hecho con {a=https://www.renpy.org/}Ren'Py{/a} [renpy.version_only].\n[renpy.license!t]"
 
     # game/screens.rpy:898
-    old "{#file_time}%A, %B %d %Y, %H:%M"
+    old "{#file_time}%A, %d de %B de %Y, %H:%M"
     new "{#file_time}%A, %B %d %Y, %H:%M"
 
     # game/screens.rpy:898
@@ -100,7 +100,7 @@ translate spanish strings:
 
     # game/screens.rpy:1108
     old "Rollback Side"
-    new "Retroceder"
+    new "Lado de retroceso"
 
     # game/screens.rpy:1109
     old "Disable"
@@ -136,7 +136,7 @@ translate spanish strings:
 
     # game/screens.rpy:1143
     old "Auto-Forward Time"
-    new "Saltos de tiempo automáticos"
+    new "Tiempo de avance automático"
 
     # game/screens.rpy:1155
     old "Music Volume"
@@ -164,7 +164,7 @@ translate spanish strings:
 
     # game/screens.rpy:1432
     old "The dialogue history is empty."
-    new "La historia está vacía."
+    new "El historial de diálogo está vacío."
 
     # game/screens.rpy:1702
     old "OK"

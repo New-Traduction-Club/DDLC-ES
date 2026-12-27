@@ -10,7 +10,7 @@ translate spanish sayori_exclusive_1_ebd278f3:
 translate spanish sayori_exclusive_1_75a8ab85:
 
     # "It looks like no one wants to be bothered today."
-    "Parece que hoy nadie quiere que la moleste."
+    "Parece que hoy nadie quiere que la molesten."
 
 # game/script-exclusives-sayori.rpy:8
 translate spanish sayori_exclusive_1_a3dd5dba:
@@ -166,7 +166,7 @@ translate spanish sayori_exclusive_1_821bebf6:
 translate spanish sayori_exclusive_1_5a567997:
 
     # m "In that case, do you think food will do the trick?"
-    m "En ese caso, ¿creéis que podríamos salir al paso con comida?"
+    m "En ese caso, ¿crees que podríamos salir al paso con comida?"
 
 # game/script-exclusives-sayori.rpy:46
 translate spanish sayori_exclusive_1_4e085cf3:
@@ -298,7 +298,7 @@ translate spanish sayori_exclusive_1_1c49757d:
 translate spanish sayori_exclusive_1_54a76a80:
 
     # mc "Uwaa--!"
-    mc "¡Uaaaa!..."
+    mc "¡Uaaaa...!"
 
 # game/script-exclusives-sayori.rpy:91
 translate spanish sayori_exclusive_1_023cfb54:
@@ -1012,7 +1012,7 @@ translate spanish sayori_exclusive_1_3523f30e:
 translate spanish sayori_exclusive_1_8d0c9209:
 
     # s 1h "Aw, but I was joking that time!"
-    s 1h "Jo, ¡para una vez que lo decía de broma!..."
+    s 1h "Jo, ¡para una vez que lo decía de broma...!"
 
 # game/script-exclusives-sayori.rpy:221
 translate spanish sayori_exclusive_1_bd8edec3:
@@ -1222,7 +1222,7 @@ translate spanish sayori_exclusive_2_0af638b7:
 translate spanish sayori_exclusive_2_a4b4ac63:
 
     # "I follow behind as Sayori hums and skips around the hallway."
-    "La sigo mientras ella va tatareando y dando saltitos por el pasillo."
+    "La sigo mientras ella va tarareando y dando saltitos por el pasillo."
 
 # game/script-exclusives-sayori.rpy:279
 translate spanish sayori_exclusive_2_76811081:
@@ -1534,7 +1534,7 @@ translate spanish sayori_exclusive_2_a99c4f07:
 translate spanish sayori_exclusive_2_f3a0c4df:
 
     # mc "The mission, eh...?"
-    mc "¿La misión?..."
+    mc "¿La misión...?"
 
 # game/script-exclusives-sayori.rpy:337
 translate spanish sayori_exclusive_2_9ecaa5bb:
@@ -1726,7 +1726,7 @@ translate spanish sayori_exclusive_2_63a8816a:
 translate spanish sayori_exclusive_2_a0abe84c:
 
     # "Since Sayori is sitting on the floor, I grab her by the waist and pull her out of the closet."
-    "Como Sayori está sentada en el suelo, la cojo de la muñeca para tirar de ella y sacarla del armario."
+    "Como Sayori está sentada en el suelo, la cojo por la cintura para tirar de ella y sacarla del armario."
 
 # game/script-exclusives-sayori.rpy:379
 translate spanish sayori_exclusive_2_e46cef12:
@@ -1762,7 +1762,7 @@ translate spanish sayori_exclusive_2_2574e759:
 translate spanish sayori_exclusive_2_16b0e42e:
 
     # s "Ow--!"
-    s "¡Au!..."
+    s "¡Au...!"
 
 # game/script-exclusives-sayori.rpy:392
 translate spanish sayori_exclusive_2_4bbe5891:
@@ -1816,7 +1816,7 @@ translate spanish sayori_exclusive_2_4a820da6:
 translate spanish sayori_exclusive_2_e483a67e:
 
     # s "You don't have to--!"
-    s "¡No hace falta!..."
+    s "¡No hace falta...!"
 
 # game/script-exclusives-sayori.rpy:405
 translate spanish sayori_exclusive_2_62d43352:
@@ -2176,7 +2176,7 @@ translate spanish sayori_exclusive_2_6b862d7d:
 translate spanish sayori_exclusive_2_9f4c69bc:
 
     # s "Really...?"
-    s "¿En serio?..."
+    s "¿En serio...?"
 
 # game/script-exclusives-sayori.rpy:482
 translate spanish sayori_exclusive_2_aceff536:
@@ -2386,7 +2386,7 @@ translate spanish sayori_exclusive_2_d67d39ac:
 translate spanish sayori_exclusive_2_62a8336a:
 
     # m 1d "Eh? Sayori, your forehead..."
-    m 1d "¿Uh? Sayori, tu frente..."
+    m 1d "¿Eh? Sayori, tu frente..."
 
 # game/script-exclusives-sayori.rpy:530
 translate spanish sayori_exclusive_2_f3d25d58:
@@ -2530,7 +2530,7 @@ translate spanish sayori_exclusive_2_207bcd32:
 translate spanish sayori_exclusive_2_6234334a:
 
     # m 4b "...Okay, everyone!"
-    m 4b "¡Vale, compis!..."
+    m 4b "¡Vale, compis...!"
 
 # game/script-exclusives-sayori.rpy:572
 translate spanish sayori_exclusive_2_20dbe677:

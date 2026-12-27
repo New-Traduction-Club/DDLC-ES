@@ -88,7 +88,7 @@ translate spanish ch1_main_8ef8abd3:
 translate spanish ch1_main_e8cad960:
 
     # m "Natsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
-    m "Natsuki, que guardas tus mangas en el club. No eres quién para ponerte bravucona."
+    m "Natsuki, que guardas tus mangas en el club. No eres quien para ponerte bravucona."
 
 # game/script-ch1.rpy:29
 translate spanish ch1_main_28526ae4:
@@ -160,7 +160,7 @@ translate spanish ch1_main_f03a36de:
 translate spanish ch1_main_46619abb:
 
     # s 5 "Is that so... Ehehe..."
-    s 5 "¿Ah, sí?... Je, je..."
+    s 5 "¿Ah, sí...? Je, je..."
 
 # game/script-ch1.rpy:53
 translate spanish ch1_main_e3d60137:
@@ -268,7 +268,7 @@ translate spanish ch1_main_cb7eb154:
 translate spanish ch1_main_d9e54b67:
 
     # y "Uuuuh, what do I do..."
-    y "Ay, ¿qué hago?..."
+    y "Ay, ¿qué hago...?"
 
 # game/script-ch1.rpy:91
 translate spanish ch1_main_2224ad48:
@@ -682,7 +682,7 @@ translate spanish ch1_end_d7a2229c:
 translate spanish ch1_end_a5b7430f:
 
     # n "It's clearly about the feeling of giving up."
-    n "Es evidente que trata sobre el sentimiento de desidia."
+    n "Es evidente que trata sobre el sentimiento de rendirse."
 
 # game/script-ch1.rpy:205
 translate spanish ch1_end_0db745ab:
@@ -892,7 +892,7 @@ translate spanish ch1_end_ee52e8e3:
 translate spanish ch1_end_6d2144a0:
 
     # n "Are you that full of yourself?"
-    n "¿Tan creído te lo tienes?"
+    n "¿Tan creída te lo tienes?"
 
 # game/script-ch1.rpy:264
 translate spanish ch1_end_c1eb1e36:
@@ -910,7 +910,7 @@ translate spanish ch1_end_bfadd2bc:
 translate spanish ch1_end_8d1dcf35:
 
     # y "If I was full of myself..."
-    y "Si me lo tuviese tan creído..."
+    y "Si me lo tuviese tan creída..."
 
 # game/script-ch1.rpy:267
 translate spanish ch1_end_5e4e458d:
@@ -922,7 +922,7 @@ translate spanish ch1_end_5e4e458d:
 translate spanish ch1_end_ccdb66db:
 
     # n 1o "Uuuuuu...!"
-    n 1o "¡Uuuh!..."
+    n 1o "¡Uuuh...!"
 
 # game/script-ch1.rpy:274
 translate spanish ch1_end_7e82068e:
@@ -934,7 +934,7 @@ translate spanish ch1_end_7e82068e:
 translate spanish ch1_end_983f9fbc:
 
     # s "Is everyone okay...?"
-    s "¿Estáis todas bien?..."
+    s "¿Estáis todas bien...?"
 
 # game/script-ch1.rpy:279
 translate spanish ch1_end_f982a2f8:
@@ -970,7 +970,7 @@ translate spanish ch1_end_6f0acf5a:
 translate spanish ch1_end_13234d47:
 
     # s "I-I don't like fighting, guys...!"
-    s "¡N-No me gustan las peleas, chicas!..."
+    s "¡N-No me gustan las peleas, chicas...!"
 
 # game/script-ch1.rpy:300
 translate spanish ch1_end_92bd4b5a:
@@ -982,7 +982,7 @@ translate spanish ch1_end_92bd4b5a:
 translate spanish ch1_end_1e4f93b8:
 
     # y 2n "[player]...!"
-    y 2n "¡[player]!..."
+    y 2n "¡[player]...!"
 
 # game/script-ch1.rpy:303
 translate spanish ch1_end_470c0d03:
@@ -1066,7 +1066,7 @@ translate spanish ch1_end_1d6207cf:
 translate spanish ch1_end_949bf05b:
 
     # mc "Um...!"
-    mc "¡Ay!..."
+    mc "¡Ay...!"
 
 # game/script-ch1.rpy:324
 translate spanish ch1_end_7d732439:
@@ -1330,7 +1330,7 @@ translate spanish ch1_end_4b14d678:
 translate spanish ch1_end_4e43dbcd:
 
     # s "You know, [player]..."
-    s "¿Sabes, [player]?..."
+    s "¿Sabes, [player]...?"
 
 # game/script-ch1.rpy:400
 translate spanish ch1_end_db975472:
@@ -1408,7 +1408,7 @@ translate spanish ch1_end_87c0a22e:
 translate spanish ch1_end_59c79ef1:
 
     # "I said that more to myself than to her, but it's easy to use Sayori as an internal monologue sometimes."
-    "Lo he dicho más que para mí mismo que para ella, pero a veces es más fácil recurrir a Sayori para mis monólogos internos."
+    "Lo he dicho más para mí mismo que para ella, pero a veces es más fácil recurrir a Sayori para mis monólogos internos."
 
 # game/script-ch1.rpy:414
 translate spanish ch1_end_0e972831:
@@ -1702,7 +1702,7 @@ translate spanish ch1_end_natsuki_aae9fe8e:
 translate spanish ch1_end_natsuki_adc03d3c:
 
     # n 1g "Hey...!"
-    n 1g "¡Oye!..."
+    n 1g "¡Oye...!"
 
 # game/script-ch1.rpy:484
 translate spanish ch1_end_natsuki_4ddde058:
@@ -1774,7 +1774,7 @@ translate spanish ch1_end_natsuki_45914793:
 translate spanish ch1_end_natsuki_99ec11cf:
 
     # n "Anyway...!"
-    n "¡En fin!..."
+    n "¡En fin...!"
 
 # game/script-ch1.rpy:498
 translate spanish ch1_end_natsuki_21071d4a:
@@ -2266,7 +2266,7 @@ translate spanish ch1_end_yuri_93173112:
 translate spanish ch1_end_yuri_441f711c:
 
     # "Without warning, Natsuki snatches her own poem up from the desk and storms out."
-    "Sin previo aviso, Natsuki agarra su poema y se va echa una furia."
+    "Sin previo aviso, Natsuki agarra su poema y se va hecha una furia."
 
 # game/script-ch1.rpy:637
 translate spanish ch1_end_yuri_7cf2345f:
@@ -2518,7 +2518,7 @@ translate spanish ch1_end_sayori_2b35b6fe:
 translate spanish ch1_end_sayori_5b165481:
 
     # mc "...Sayori!"
-    mc "¡Sayori!..."
+    mc "¡Sayori...!"
 
 # game/script-ch1.rpy:696
 translate spanish ch1_end_sayori_acb5ef4d:
@@ -2572,7 +2572,7 @@ translate spanish ch1_end_sayori_766ba12b:
 translate spanish ch1_end_sayori_2ed45361:
 
     # n 4c "Yeah, unless Sayori wants to tell Yuri what a stuck-up jerk she's being."
-    n 4c "Sí, a menos de que Sayori quiera decirle a Yuri que está siendo una idiota y una estirada."
+    n 4c "Sí, a menos que Sayori quiera decirle a Yuri que está siendo una idiota y una estirada."
 
 # game/script-ch1.rpy:715
 translate spanish ch1_end_sayori_23912704:
@@ -2680,7 +2680,7 @@ translate spanish ch1_end_sayori_2ae6cad8:
 translate spanish ch1_end_sayori_fb76c44c:
 
     # s "...So why are we fighting...?"
-    s "¿Por qué estamos discutiendo?..."
+    s "¿Por qué estamos discutiendo...?"
 
 # game/script-ch1.rpy:746
 translate spanish ch1_end_sayori_c4672663:

@@ -82,7 +82,7 @@ translate spanish ch21_main_8ef8abd3:
 translate spanish ch21_main_e8cad960:
 
     # m "Natsuki, you certainly have a big mouth for someone who keeps her manga collection in the clubroom."
-    m "Natsuki, guardas tus mangas en el club. No eres quién para ponerte bravucona."
+    m "Natsuki, guardas tus mangas en el club. No eres quien para ponerte bravucona."
 
 # game/script-ch21.rpy:29
 translate spanish ch21_main_28526ae4:
@@ -214,7 +214,7 @@ translate spanish ch21_main_720ff8ea:
 translate spanish ch21_main_d39c2555:
 
     # y 3t "A-Are you sure...?"
-    y 3t "¿E-Estás seguro?..."
+    y 3t "¿E-Estás seguro...?"
 
 # game/script-ch21.rpy:58
 translate spanish ch21_main_6234a550:
@@ -688,7 +688,7 @@ translate spanish ch21_end_803d0e3c:
 translate spanish ch21_end_acc94b27:
 
     # y "You...You're just..."
-    y "Lo... Lo que pasa..."
+    y "Lo... lo que pasa..."
 
 # game/script-ch21.rpy:189
 translate spanish ch21_end_6a5c0c7b:
@@ -742,7 +742,7 @@ translate spanish ch21_end_5e4e458d:
 translate spanish ch21_end_ccdb66db:
 
     # n 1o "Uuuuuu...!"
-    n 1o "¡Uuuh!..."
+    n 1o "¡Uuuh...!"
 
 # game/script-ch21.rpy:204
 translate spanish ch21_end_daedfb90:
@@ -796,7 +796,7 @@ translate spanish ch21_end_43ed1d91:
 translate spanish ch21_end_92e2b02f:
 
     # y "Edgy...?"
-    y "¿Pretenciosa?..."
+    y "¿Pretenciosa...?"
 
 # game/script-ch21.rpy:235
 translate spanish ch21_end_0d84550c:
@@ -880,13 +880,13 @@ translate spanish ch21_end_07dadfb4:
 translate spanish ch21_end_a42a7d2b:
 
     # n "I'm sure he'll be head over heels for you after this!"
-    n "¡FIjo que acaba loquito por ti después de esto!"
+    n "¡Fijo que acaba loquito por ti después de esto!"
 
 # game/script-ch21.rpy:261
 translate spanish ch21_end_c64d04ee:
 
     # y 3n "A-Ah--!"
-    y 3n "¡A-Ah!..."
+    y 3n "¡A-Ah...!"
 
 # game/script-ch21.rpy:263
 translate spanish ch21_end_d2e9959c:
@@ -898,7 +898,7 @@ translate spanish ch21_end_d2e9959c:
 translate spanish ch21_end_1e4f93b8:
 
     # y 2n "[player]...!"
-    y 2n "¡[player]!..."
+    y 2n "¡[player]...!"
 
 # game/script-ch21.rpy:266
 translate spanish ch21_end_470c0d03:
@@ -1126,7 +1126,7 @@ translate spanish menu_click_5eb4546c:
 translate spanish menu_click_c934e5a0:
 
     # mc "Yuri...?"
-    mc "¿Yuri?..."
+    mc "¿Yuri...?"
 
 # game/script-ch21.rpy:386
 translate spanish menu_click_463d1bed:
@@ -1150,7 +1150,7 @@ translate spanish menu_click_7031a8ce:
 translate spanish menu_click_1e020a7e:
 
     # "Or did."
-    "O sí..."
+    "O qué ha hecho."
 
 # game/script-ch21.rpy:390
 translate spanish menu_click_2f37247c:

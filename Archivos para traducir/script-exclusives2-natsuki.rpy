@@ -172,7 +172,7 @@ translate spanish natsuki_exclusive2_1_e9a28cdf:
 translate spanish natsuki_exclusive2_1_6c14e515:
 
     # mc "Parfait Girls...?"
-    mc "¿Parfait Girls?..."
+    mc "¿Parfait Girls...?"
 
 # game/script-exclusives2-natsuki.rpy:108
 translate spanish natsuki_exclusive2_1_611bb932:
@@ -448,7 +448,7 @@ translate spanish natsuki_exclusive2_1_124c99bd:
 translate spanish natsuki_exclusive2_1_8114a09f:
 
     # mc "Uh..."
-    mc "¿Uh?"
+    mc "¿Eh?"
 
 # game/script-exclusives2-natsuki.rpy:165
 translate spanish natsuki_exclusive2_1_7073f2ea:
@@ -472,7 +472,7 @@ translate spanish natsuki_exclusive2_1_511a3baf:
 translate spanish natsuki_exclusive2_1_7c851bd7:
 
     # "I kind of grew out of these, since it's rare for the writing to be entertaining enough to make up for the lack of plot."
-    "Acabé hartándome de esta clase de historias porque es muy raro que los diálogos sean lo bastante divertidos como para compensar la ausencia de guión."
+    "Acabé hartándome de esta clase de historias porque es muy raro que los diálogos sean lo bastante divertidos como para compensar la ausencia de guion."
 
 # game/script-exclusives2-natsuki.rpy:174
 translate spanish natsuki_exclusive2_1_7421f499:
@@ -496,7 +496,7 @@ translate spanish natsuki_exclusive2_1_f92b8b31:
 translate spanish natsuki_exclusive2_1_8d52f3b6:
 
     # n "Well...!"
-    n "¡Bueno!..."
+    n "¡Bueno...!"
 
 # game/script-exclusives2-natsuki.rpy:178
 translate spanish natsuki_exclusive2_1_0d8d3782:
@@ -748,7 +748,7 @@ translate spanish natsuki_exclusive2_1_bb2cf764:
 translate spanish natsuki_exclusive2_1_8e4ceee1:
 
     # n "...So?"
-    n "¿Y?..."
+    n "¿Y...?"
 
 # game/script-exclusives2-natsuki.rpy:232
 translate spanish natsuki_exclusive2_1_ee7d9dbd:
@@ -844,7 +844,7 @@ translate spanish natsuki_exclusive2_1_79ffc593:
 translate spanish natsuki_exclusive2_1_501d5288:
 
     # n "Y-Yeah...?"
-    n "¿S-Sí?..."
+    n "¿S-Sí...?"
 
 # game/script-exclusives2-natsuki.rpy:256
 translate spanish natsuki_exclusive2_1_c8cc89df:
@@ -916,7 +916,7 @@ translate spanish natsuki_exclusive2_1_c692e4c0:
 translate spanish natsuki_exclusive2_1_cd3c05c0:
 
     # "She snatches the bar from the floor and immediately tears off the wrapper."
-    "Coje la barrita del suelo y le arranca el envoltorio a toda velocidad."
+    "Coge la barrita del suelo y le arranca el envoltorio a toda velocidad."
 
 # game/script-exclusives2-natsuki.rpy:295
 translate spanish natsuki_exclusive2_1_f5da6040:
@@ -958,7 +958,7 @@ translate spanish natsuki_exclusive2_1_6440edb9:
 translate spanish natsuki_exclusive2_1_6b23c85a:
 
     # m 5a "Anyway...!"
-    m 5a "¡En fin!..."
+    m 5a "¡En fin...!"
 
 # game/script-exclusives2-natsuki.rpy:306
 translate spanish natsuki_exclusive2_1_a968bb9a:

@@ -63,7 +63,7 @@ Estoy de pie donde la espuma rodea mis tobillos,
 donde mis pies se hunden en la arena.
 El aire salado es terapéutico.
 La brisa es suave, pero poderosa.
-Hundiendo los pies en el límite último, tentado por los hilos espumosos,
+Hundiendo los pies en el límite último, tentada por los hilos espumosos,
 si retrocedo, abandono mi paz para erosionarme en la orilla.
 Si avanzo, regreso a la Tierra para siempre."""
     )
@@ -223,7 +223,7 @@ Por eso no soy su amiga.
 Amy tiene muchos amigos.
 Siempre la veo hablando con la gente.
 Probablemente habla de arañas.
-¿Y si sus amigos empiezan a gustarles las arañas también?
+¿Y si a sus amigos empiezan a gustarles las arañas también?
 Por eso no soy su amiga.
 
 No importa si tiene otros pasatiempos.
@@ -311,17 +311,17 @@ Mis palabras son un poco menos vacías
 porque tú me escuchas a mí.
 
 Cuando algo está lejos, intento alcanzar las estrellas,
-pero cuando me siento pequeño, no llego a ellas.
+pero cuando me siento pequeña, no llego a ellas.
 Me sostengo un poco más alto
 porque te sientas conmigo.
 
 Creo en mí con todo mi corazón,
-pero ¿qué hago cuando estoy roto sin razón?
+pero ¿qué hago cuando estoy rota sin razón?
 Mi fe es un poco más fuerte
 porque tú confías en mí.
 
 Mi pluma siempre pone mis sentimientos a prueba,
-no soy buen escritor, pero mi mejor esfuerzo cuenta.
+no soy buena escritora, pero mi mejor esfuerzo cuenta.
 Mis poemas son un poco más valiosos
 porque piensas en mí.
 
@@ -333,13 +333,13 @@ Por ti, por ti, por ti."""
     title = "",
     text = """\
 No sé de qué otra manera sacar esto. Pero hay algo que me preocupa últimamente.
-Yuri lleva un tiempo comportándose de forma extraña. Solo llevas aquí unos días y a lo mejor no entiendes lo que digo. Pero normalmente no así. Siempre ha sido callada, educada y atenta... Esa es su personalidad.
+Yuri lleva un tiempo comportándose de forma extraña. Solo llevas aquí unos días y a lo mejor no entiendes lo que digo. Pero normalmente no es así. Siempre ha sido callada, educada y atenta... Esa es su personalidad.
 
 Vale... Esto da un poco de vergüenza, pero me obligaré a superarlo. Lo cierto es que estoy MUY preocupada por ella. Pero si intento que hablemos, se enfadará conmigo otra vez. No sé qué hacer. Creo que eres la única persona a la que escuchará. No sé por qué. Pero intenta hacer algo, por favor. Quizá puedas convencerla para que hable con un profesional.
 
 Siempre he querido hacerme más amiga de Yuri y me duele ver lo que está pasando. Sé que después me odiaré a mí misma por admitirlo, pero ahora mismo me da igual. Me siento tan inútil. Por favor, intenta ayudarla de alguna manera. No quiero que le pase nada. Te haré cupcakes si quieres. Pero haz algo, por favor.
 
-En cuando a Monika... No sé por qué, pero no deja de quitarle importancia a todo esto. Es como si quisiera que pasásemos de todo. Así que estoy enfadada con ella y por eso recurro a ti.
+En cuanto a Monika... No sé por qué, pero no deja de quitarle importancia a todo esto. Es como si quisiera que pasásemos de todo. Así que estoy enfadada con ella y por eso recurro a ti.
 
 ¡¡¡NO LE DIGAS QUE HE ESCRITO NADA DE ESTO!!! Tú haz como si te hubiera dado un poema buenísimo, ¿vale? Cuento contigo. Gracias por leer mi mensaje."""
     )
@@ -376,7 +376,7 @@ Una hermosa mañana que me obliga a despertar radiante.
 No hay nubes en el cielo.
 El fin de semana se acerca, ¡es hora de divertirse!
 
-¡Oh, buenos días, sol brillante! Te veo todos los días dondequiera que voy.
+¡Oh, buenos días, sol brillante! Te veo todos los días dondequiera que vaya.
 Haces que mis días sean mucho más divertidos cuando brillas con fuerza.
 Estás ahí, listo para correr como un soldado.
 

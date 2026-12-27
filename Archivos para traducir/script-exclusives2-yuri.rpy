@@ -238,7 +238,7 @@ translate spanish yuri_exclusive2_1_ch22_4330ddf7:
 translate spanish yuri_exclusive2_1_ch22_0c75c656:
 
     # "The book is titled \"Portrait of Markov\"."
-    "Se titula \"Retrato de Markov\"."
+    "Se titula 'Retrato de Markov'."
 
 # game/script-exclusives2-yuri.rpy:47
 translate spanish yuri_exclusive2_1_ch22_fd714eb0:
@@ -382,7 +382,7 @@ translate spanish yuri_exclusive2_1_ch22_2257168a:
 translate spanish yuri_exclusive2_1_ch22_2d6e3c72:
 
     # y 3v "I'm...I'm rambling, aren't I...?"
-    y 3v "Estoy... Estoy divagando, ¿verdad?"
+    y 3v "Estoy... estoy divagando, ¿verdad?"
 
 # game/script-exclusives2-yuri.rpy:74
 translate spanish yuri_exclusive2_1_ch22_5dac5c99:
@@ -568,7 +568,7 @@ translate spanish yuri_exclusive2_1_ch22_6ab0c7c0:
 translate spanish yuri_exclusive2_1_ch22_acedfa3b:
 
     # y 3n "Ah...!"
-    y 3n "¡Ah!..."
+    y 3n "¡Ah...!"
 
 # game/script-exclusives2-yuri.rpy:111
 translate spanish yuri_exclusive2_1_ch22_92fa2786:
@@ -994,7 +994,7 @@ translate spanish yuri_exclusive2_1_ch22_dc2668cf:
 translate spanish yuri_exclusive2_1_ch22_9d8b3104:
 
     # y "E-Eh??"
-    y "¿E-Eh?..."
+    y "¿E-Eh...?"
 
 # game/script-exclusives2-yuri.rpy:198
 translate spanish yuri_exclusive2_1_ch22_ba519416:
@@ -1012,7 +1012,7 @@ translate spanish yuri_exclusive2_1_ch22_c0929641:
 translate spanish yuri_exclusive2_1_ch22_72610a7c:
 
     # mc "Really...?"
-    mc "¿En serio?..."
+    mc "¿En serio...?"
 
 # game/script-exclusives2-yuri.rpy:201
 translate spanish yuri_exclusive2_1_ch22_e73bd860:
@@ -1048,7 +1048,7 @@ translate spanish yuri_exclusive2_1_ch22_e72103a9:
 translate spanish yuri_exclusive2_1_ch22_982ae76b:
 
     # mc "Something else...?"
-    mc "¿A otra cosa?..."
+    mc "¿A otra cosa...?"
 
 # game/script-exclusives2-yuri.rpy:213
 translate spanish yuri_exclusive2_1_ch22_1b764312:
@@ -1084,7 +1084,7 @@ translate spanish yuri_exclusive2_1_ch22_a57fba06:
 translate spanish yuri_exclusive2_1_ch22_5121d691:
 
     # y "Eh--?"
-    y "¿Uh?"
+    y "¿Eh?"
 
 # game/script-exclusives2-yuri.rpy:221
 translate spanish yuri_exclusive2_1_ch22_88f6e69b:
@@ -1624,7 +1624,7 @@ translate spanish yuri_exclusive2_2_ch22_d5819e1c:
 translate spanish yuri_exclusive2_2_ch22_c934e5a0:
 
     # mc "Yuri...?"
-    mc "¿Yuri?..."
+    mc "¿Yuri...?"
 
 # game/script-exclusives2-yuri.rpy:348
 translate spanish yuri_exclusive2_2_ch22_8bb5a442:
@@ -1636,7 +1636,7 @@ translate spanish yuri_exclusive2_2_ch22_8bb5a442:
 translate spanish yuri_exclusive2_2_ch22_d1bae097:
 
     # mc "{cps=150}Yuri...?{/cps}{nw}"
-    mc "{cps=150}¿Yuri?...{/cps}{nw}"
+    mc "{cps=150}¿Yuri...?{/cps}{nw}"
 
 # game/script-exclusives2-yuri.rpy:361
 translate spanish yuri_exclusive2_2_ch22_e6152f36:
@@ -1936,7 +1936,7 @@ translate spanish yuri_exclusive2_2_ch22_04ca9dc1:
 translate spanish yuri_exclusive2_2_ch22_7604063e:
 
     # "I don't even know if I can keep up with this...!"
-    "¡Ni siquiera sé si puedo seguir con esto!..."
+    "¡Ni siquiera sé si puedo seguir con esto...!"
 
 # game/script-exclusives2-yuri.rpy:434
 translate spanish yuri_exclusive2_2_ch22_58805ea1:
@@ -2146,7 +2146,7 @@ translate spanish yuri_exclusive2_2_ch22_73b16b02:
 translate spanish yuri_exclusive2_2_ch22_784f0af8:
 
     # "When she's being less apprehensive, it's almost more than I can handle!"
-    "¡Creo que sé llevarla mucho mejor cuando está menos inquieta!"
+    "¡Cuando está menos inquieta, casi es más de lo que puedo soportar!"
 
 # game/script-exclusives2-yuri.rpy:473
 translate spanish yuri_exclusive2_2_ch22_afd2de9d:
@@ -2242,7 +2242,7 @@ translate spanish yuri_exclusive2_2_ch22_54b4955c:
 translate spanish yuri_exclusive2_2_ch22_276afef2:
 
     # mc "Eh? Are you sure?"
-    mc "¿Uh? ¿Estás segura?"
+    mc "¿Eh? ¿Estás segura?"
 
 # game/script-exclusives2-yuri.rpy:489
 translate spanish yuri_exclusive2_2_ch22_de41a4f9:

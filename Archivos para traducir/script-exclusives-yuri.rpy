@@ -238,7 +238,7 @@ translate spanish yuri_exclusive_1_9edded30:
 translate spanish yuri_exclusive_1_0c75c656:
 
     # "The book is titled \"Portrait of Markov\"."
-    "Se titula \"Retrato de Markov\"."
+    "Se titula 'Retrato de Markov'."
 
 # game/script-exclusives-yuri.rpy:46
 translate spanish yuri_exclusive_1_fd714eb0:
@@ -262,7 +262,7 @@ translate spanish yuri_exclusive_1_3b65810b:
 translate spanish yuri_exclusive_1_2373a2f7:
 
     # y "Basically, it's about this girl in high school who moves in with her long-lost younger sister..."
-    y "Básicamente, va de una chica de instituto que se va a vivir con su hermana menor, de la que no conocía su existencia..."
+    y "Básicamente, va de una chica de instituto que se va a vivir con su hermana menor, cuya existencia desconocía..."
 
 # game/script-exclusives-yuri.rpy:50
 translate spanish yuri_exclusive_1_d564b8e1:
@@ -322,7 +322,7 @@ translate spanish yuri_exclusive_1_19716728:
 translate spanish yuri_exclusive_1_7bc89322:
 
     # y "Are you not a fan of that sort of thing, [player]?"
-    y "¿No te gustan esa clase de historias, [player]"
+    y "¿No te gustan esa clase de historias, [player]?"
 
 # game/script-exclusives-yuri.rpy:60
 translate spanish yuri_exclusive_1_ce487936:
@@ -526,7 +526,7 @@ translate spanish yuri_exclusive_1_23631788:
 translate spanish yuri_exclusive_1_92e92567:
 
     # y 3n "Y-You don't have to!"
-    y 3n "¡N-No hace falta!..."
+    y 3n "¡N-No hace falta...!"
 
 # game/script-exclusives-yuri.rpy:94
 translate spanish yuri_exclusive_1_4e8c6ca5:
@@ -574,7 +574,7 @@ translate spanish yuri_exclusive_1_6ab0c7c0:
 translate spanish yuri_exclusive_1_acedfa3b:
 
     # y 3n "Ah...!"
-    y 3n "¡Ah!..."
+    y 3n "¡Ah...!"
 
 # game/script-exclusives-yuri.rpy:102
 translate spanish yuri_exclusive_1_92fa2786:
@@ -964,7 +964,7 @@ translate spanish yuri_exclusive_1_e76a0690:
 translate spanish yuri_exclusive_1_94aeb271:
 
     # "Even so, turning each page almost feels like an intimate exchange..."
-    "Aún así, cada vez que pasamos de página es como un intercambio íntimo."
+    "Aun así, cada vez que pasamos de página es como un intercambio íntimo."
 
 # game/script-exclusives-yuri.rpy:177
 translate spanish yuri_exclusive_1_b3d1da47:
@@ -1126,7 +1126,7 @@ translate spanish yuri_exclusive_1_90de9c4d:
 translate spanish yuri_exclusive_1_85976b77:
 
     # y "...!"
-    y "¡!"
+    y "¡...!"
 
 # game/script-exclusives-yuri.rpy:211
 translate spanish yuri_exclusive_1_196d5a2a:
@@ -1210,7 +1210,7 @@ translate spanish yuri_exclusive_1_7130b630:
 translate spanish yuri_exclusive_1_22d77bf9:
 
     # y 2f "Um...!"
-    y 2f "¡Ay!..."
+    y 2f "¡Ay...!"
 
 # game/script-exclusives-yuri.rpy:234
 translate spanish yuri_exclusive_1_e52646df:
@@ -1528,7 +1528,7 @@ translate spanish yuri_exclusive_2_ch3_539f0f4f:
 translate spanish yuri_exclusive_2_ch3_61f737dd:
 
     # m 1g "E-Eh...?"
-    m 1g "¿E-Eh?..."
+    m 1g "¿E-Eh...?"
 
 # game/script-exclusives-yuri.rpy:313
 translate spanish yuri_exclusive_2_ch3_55feb8f4:
@@ -1672,7 +1672,7 @@ translate spanish yuri_exclusive_2_ch3_a9e81cda:
 translate spanish yuri_exclusive_2_ch3_e4481ad0:
 
     # mc "Because."
-    mc "Ya lo verás."
+    mc "Porque sí."
 
 # game/script-exclusives-yuri.rpy:346
 translate spanish yuri_exclusive_2_ch3_584c210f:
@@ -1804,7 +1804,7 @@ translate spanish yuri_exclusive_2_ch3_931b6e65:
 translate spanish yuri_exclusive_2_ch3_1b9ad4e3:
 
     # mc "Anyway...!"
-    mc "¡En fin!..."
+    mc "¡En fin...!"
 
 # game/script-exclusives-yuri.rpy:368
 translate spanish yuri_exclusive_2_ch3_fc553608:
@@ -2020,7 +2020,7 @@ translate spanish yuri_exclusive_2_ch3_04ca9dc1:
 translate spanish yuri_exclusive_2_ch3_7604063e:
 
     # "I don't even know if I can keep up with this...!"
-    "¡Ni siquiera sé si puedo seguir con esto!..."
+    "¡Ni siquiera sé si puedo seguir con esto...!"
 
 # game/script-exclusives-yuri.rpy:413
 translate spanish yuri_exclusive_2_ch3_58805ea1:
@@ -2182,7 +2182,7 @@ translate spanish yuri_exclusive_2_ch3_d9a2ecee:
 translate spanish yuri_exclusive_2_ch3_ad740ef3:
 
     # "As if in sync, we assume the same reading position as last time, each holding one half of the book."
-    "Como si estuviésemos sincronizados, adoptamos la misma posición de lectura de la última vez, en la que cada uno cogemos una mitad del libro."
+    "Como si estuviésemos sincronizados, adoptamos la misma posición de lectura de la última vez, en la que cada uno coge una mitad del libro."
 
 # game/script-exclusives-yuri.rpy:442
 translate spanish yuri_exclusive_2_ch3_308596e5:
@@ -2230,7 +2230,7 @@ translate spanish yuri_exclusive_2_ch3_73b16b02:
 translate spanish yuri_exclusive_2_ch3_784f0af8:
 
     # "When she's being less apprehensive, it's almost more than I can handle!"
-    "¡Creo que sé llevarla mucho mejor cuando está menos inquieta!"
+    "¡Cuando está menos inquieta, casi es más de lo que puedo soportar!"
 
 # game/script-exclusives-yuri.rpy:452
 translate spanish yuri_exclusive_2_ch3_afd2de9d:
@@ -2326,7 +2326,7 @@ translate spanish yuri_exclusive_2_ch3_54b4955c:
 translate spanish yuri_exclusive_2_ch3_276afef2:
 
     # mc "Eh? Are you sure?"
-    mc "¿Uh? ¿Estás segura?"
+    mc "¿Eh? ¿Estás segura?"
 
 # game/script-exclusives-yuri.rpy:468
 translate spanish yuri_exclusive_2_ch3_de41a4f9:
@@ -2542,7 +2542,7 @@ translate spanish yuri_exclusive_2_ch3_032ecbde:
 translate spanish yuri_exclusive_2_ch3_f4da81f6:
 
     # y "...Right?"
-    y "... ¿Verdad?"
+    y "¿Verdad...?"
 
 # game/script-exclusives-yuri.rpy:522
 translate spanish yuri_exclusive_2_ch3_7136c946:
@@ -2782,5 +2782,5 @@ translate spanish yuri_exclusive_2_ch3_34290ea1:
 translate spanish yuri_exclusive_2_ch3_5c8a9cca:
 
     # "I get the feeling this is something neither of us will have the courage to bring up..."
-    "Tengo la sensación de que ninguno de los dos tenemos el valor de comentarlo en voz alta..."
+    "Tengo la sensación de que ninguno de los dos tiene el valor de comentarlo en voz alta..."
 

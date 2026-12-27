@@ -156,7 +156,7 @@ translate spanish strings:
 
     # renpy/common/00action_file.rpy:258
     old "%b %d, %H:%M"
-    new "%b %d, %H:%M"
+    new "%d %b, %H:%M"
 
     # renpy/common/00action_file.rpy:395
     old "Save slot %s: [text]"
@@ -180,7 +180,7 @@ translate spanish strings:
 
     # renpy/common/00action_file.rpy:617
     old "File page [text]"
-    new "Nombre del archivo [text]"
+    new "Página de guardado [text]"
 
     # renpy/common/00action_file.rpy:675
     old "Page {}"
@@ -200,7 +200,7 @@ translate spanish strings:
 
     # renpy/common/00action_file.rpy:888
     old "Previous file page."
-    new "Página anterior"
+    new "Página anterior."
 
     # renpy/common/00action_file.rpy:949
     old "Quick save complete."
@@ -224,7 +224,7 @@ translate spanish strings:
 
     # renpy/common/00director.rpy:712
     old "The interactive director is not enabled here."
-    new "The interactive director is not enabled here."
+    new "El director interactivo no está activado aquí."
 
     # renpy/common/00director.rpy:1512
     old "⬆"
@@ -240,35 +240,35 @@ translate spanish strings:
 
     # renpy/common/00director.rpy:1592
     old "(statement)"
-    new "(statement)"
+    new "(instrucción)"
 
     # renpy/common/00director.rpy:1593
     old "(tag)"
-    new "(tag)"
+    new "(etiqueta)"
 
     # renpy/common/00director.rpy:1594
     old "(attributes)"
-    new "(attributes)"
+    new "(atributos)"
 
     # renpy/common/00director.rpy:1595
     old "(transform)"
-    new "(transform)"
+    new "(transformación)"
 
     # renpy/common/00director.rpy:1620
     old "(transition)"
-    new "(transition)"
+    new "(transición)"
 
     # renpy/common/00director.rpy:1632
     old "(channel)"
-    new "(channel)"
+    new "(canal)"
 
     # renpy/common/00director.rpy:1633
     old "(filename)"
-    new "(filename)"
+    new "(nombre de archivo)"
 
     # renpy/common/00director.rpy:1662
     old "Change"
-    new "cambiar"
+    new "Cambiar"
 
     # renpy/common/00director.rpy:1664
     old "Add"
@@ -284,63 +284,63 @@ translate spanish strings:
 
     # renpy/common/00director.rpy:1705
     old "Statement:"
-    new "Statement:"
+    new "Instrucción:"
 
     # renpy/common/00director.rpy:1726
     old "Tag:"
-    new "Tag:"
+    new "Etiqueta:"
 
     # renpy/common/00director.rpy:1742
     old "Attributes:"
-    new "Attributes:"
+    new "Atributos:"
 
     # renpy/common/00director.rpy:1753
     old "Click to toggle attribute, right click to toggle negative attribute."
-    new "Click to toggle attribute, right click to toggle negative attribute."
+    new "Haz clic para activar o desactivar el atributo; clic derecho para el atributo negativo."
 
     # renpy/common/00director.rpy:1765
     old "Transforms:"
-    new "Transforms:"
+    new "Transformaciones:"
 
     # renpy/common/00director.rpy:1776
     old "Click to set transform, right click to add to transform list."
-    new "Click to set transform, right click to add to transform list."
+    new "Haz clic para establecer la transformación; clic derecho para añadirla a la lista."
 
     # renpy/common/00director.rpy:1777
     old "Customize director.transforms to add more transforms."
-    new "Customize director.transforms to add more transforms."
+    new "Personaliza director.transforms para añadir más transformaciones."
 
     # renpy/common/00director.rpy:1789
     old "Behind:"
-    new "Behind:"
+    new "Detrás:"
 
     # renpy/common/00director.rpy:1800
     old "Click to set, right click to add to behind list."
-    new "Click to set, right click to add to behind list."
+    new "Haz clic para establecerlo; clic derecho para añadirlo a la lista de elementos detrás."
 
     # renpy/common/00director.rpy:1812
     old "Transition:"
-    new "Transition:"
+    new "Transición:"
 
     # renpy/common/00director.rpy:1822
     old "Click to set."
-    new "Click to set."
+    new "Haz clic para establecerla."
 
     # renpy/common/00director.rpy:1823
     old "Customize director.transitions to add more transitions."
-    new "Customize director.transitions to add more transitions."
+    new "Personaliza director.transitions para añadir más transiciones."
 
     # renpy/common/00director.rpy:1835
     old "Channel:"
-    new "Channel:"
+    new "Canal:"
 
     # renpy/common/00director.rpy:1846
     old "Customize director.audio_channels to add more channels."
-    new "Customize director.audio_channels to add more channels."
+    new "Personaliza director.audio_channels para añadir más canales."
 
     # renpy/common/00director.rpy:1858
     old "Audio Filename:"
-    new "Audio Filename:"
+    new "Nombre del archivo de audio:"
 
     # renpy/common/00gui.rpy:448
     old "Are you sure?"
@@ -388,7 +388,7 @@ translate spanish strings:
 
     # renpy/common/00gui.rpy:459
     old "This save was created on a different device. Maliciously constructed save files can harm your computer. Do you trust this save's creator and everyone who could have changed the file?"
-    new "¿Confías en el dispositivo en el que se creó la partida? Solo debes elegir sí si eres el único usuario del dispositivo. ¿Confías en el creador de la partida y en todos los que pudieron haber cambiado el archivo?"
+    new "Esta partida se creó en otro dispositivo. Los archivos de guardado creados con mala intención pueden dañar tu ordenador. ¿Confías en el creador de esta partida y en cualquiera que haya podido modificar el archivo?"
 
     # renpy/common/00gui.rpy:460
     old "Do you trust the device the save was created on? You should only choose yes if you are the device's sole user."
@@ -404,7 +404,7 @@ translate spanish strings:
 
     # renpy/common/00library.rpy:251
     old "Skip Mode"
-    new "Modo de skip"
+    new "Modo de omisión"
 
     # renpy/common/00library.rpy:338
     old "This program contains free software under a number of licenses, including the MIT License and GNU Lesser General Public License. A complete list of software, including links to full source code, can be found {a=https://www.renpy.org/l/license}here{/a}."
@@ -908,9 +908,9 @@ translate spanish strings:
 
     # renpy/common/_errorhandling.rpym:774
     old "Quits the game."
-    new "Quita el juego."
+    new "Sale del juego."
 
     # renpy/common/_errorhandling.rpym:796
     old "Parsing the script failed."
-    new "La compilación del script falló."
+    new "Error al analizar el script."
 
