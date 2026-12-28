@@ -1558,7 +1558,7 @@ translate spanish ch30_reload_0_35c00035:
 translate spanish ch30_reload_0_dda0b106:
 
     # m "I guess that was wishful thinking."
-    m "No era más que una ilusión, supongo"
+    m "No era más que una ilusión, supongo."
 
 # game/script-ch30.rpy:791
 translate spanish ch30_reload_0_1db2422f:
@@ -6322,7 +6322,7 @@ translate spanish ch30_51_21b1d6df:
 translate spanish ch30_51_44e7041b:
 
     # m "Well...with the hindsight I have now, that is."
-    m "Esto lo digo a posteriori, claro"
+    m "Esto lo digo a posteriori, claro."
 
 # game/script-ch30.rpy:1792
 translate spanish ch30_51_9de5695f:

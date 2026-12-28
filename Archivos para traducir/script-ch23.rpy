@@ -682,7 +682,7 @@ translate spanish ch23_end_90de9c4d:
 translate spanish ch23_end_0993759e:
 
     # m "It's time to figure out the festival preparations."
-    m "Ya va siendo hora de que empecemos a preparar el festival!"
+    m "¡Ya va siendo hora de que empecemos a preparar el festival!"
 
 # game/script-ch23.rpy:268
 translate spanish ch23_end_772ec4c7:

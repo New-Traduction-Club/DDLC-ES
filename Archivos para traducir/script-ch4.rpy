@@ -3724,7 +3724,7 @@ translate spanish ch4_exclusive_yuri_52db6abd:
 translate spanish ch4_exclusive_yuri_c0ef2670:
 
     # mc "You always could have texted me."
-    mc "Haberme enviado un mensaje."
+    mc "Podías haberme enviado un mensaje."
 
 # game/script-ch4.rpy:710
 translate spanish ch4_exclusive_yuri_b7a0fdec:
@@ -4120,7 +4120,7 @@ translate spanish ch4_exclusive_yuri_6d7bbfcd:
 translate spanish ch4_exclusive_yuri_66eaf3e1:
 
     # mc "Oh yeah? Like what?"
-    mc "¿Ah, sí? ¿Cómo qué?"
+    mc "¿Ah, sí? ¿Como qué?"
 
 # game/script-ch4.rpy:780
 translate spanish ch4_exclusive_yuri_4d80474c:
@@ -6124,7 +6124,7 @@ translate spanish ch4_exclusive_yuri_d6c08456:
 translate spanish ch4_exclusive_yuri_86ced03c:
 
     # y "I shouldn't be disappointed...or anything."
-    y "No te sientas decepcionado ni nada..."
+    y "No debería sentirme decepcionada ni nada..."
 
 # game/script-ch4.rpy:1140
 translate spanish ch4_exclusive_yuri_8208851f:
@@ -6802,7 +6802,7 @@ translate spanish ch4_end_0bd652ae:
 translate spanish ch4_end_d2730f55:
 
     # mc "Even if you don't understand all of your own feelings..."
-    mc "Incluso si no entiendo del todo cómo te sientes...,"
+    mc "Incluso si no entiendes del todo cómo te sientes...,"
 
 # game/script-ch4.rpy:1283
 translate spanish ch4_end_da690006:

@@ -8255,7 +8255,7 @@ translate spanish ch1_y_shared_d0549eec:
 translate spanish ch1_y_shared_b82469fb:
 
     # y 1i "I think the most noticeable thing I recognize in new writers is that they try to make their style very deliberate."
-    y 1i "Creo que lo más destacable que le veo a los nuevos escritores es que intentan marcar mucho su estilo."
+    y 1i "Creo que lo más destacable que les veo a los nuevos escritores es que intentan marcar mucho su estilo."
 
 # game/script-poemresponses.rpy:1806
 translate spanish ch1_y_shared_de867a0a:
