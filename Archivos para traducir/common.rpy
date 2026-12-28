@@ -352,7 +352,7 @@ translate spanish strings:
 
     # renpy/common/00gui.rpy:450
     old "Are you sure you want to overwrite your save?"
-    new "¿Estás seguro de sobreescribir tu partida?"
+    new "¿Estás seguro de sobrescribir tu partida?"
 
     # renpy/common/00gui.rpy:451
     old "Loading will lose unsaved progress.\nAre you sure you want to do this?"

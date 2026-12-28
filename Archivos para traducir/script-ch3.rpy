@@ -3700,7 +3700,7 @@ translate spanish ch3_end_natsuki_e33d864d:
 translate spanish ch3_end_natsuki_ad06b27f:
 
     # mc "Wait, really??"
-    mc "¿Cómo? ¡¿En serio!?"
+    mc "¿Cómo? ¡¿En serio?!"
 
 # game/script-ch3.rpy:971
 translate spanish ch3_end_natsuki_a25aae4f:
