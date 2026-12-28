@@ -1421,7 +1421,7 @@ translate spanish ch2_n_end_83e5c791:
 translate spanish ch2_n_end_b5672bed:
 
     # n 2c "Of course. It's about how everyone thinks my--"
-    n 2c "Pues claro. Es lo que piensa todo el mundo sobre mi..."
+    n 2c "Pues claro. Es lo que piensa todo el mundo sobre mí..."
 
 # game/script-poemresponses.rpy:395
 translate spanish ch2_n_end_c7bb1f66:
@@ -9551,7 +9551,7 @@ translate spanish ch3_y_bad12_shared_2609bfc0:
 translate spanish ch3_y_bad12_shared_1ebce6f7:
 
     # y "When it should have been clear to me that you prefer a different writing style."
-    y "y debería haberme dado cuenta antes de que prefieres un estilo de escritura diferente. "
+    y "y debería haberme dado cuenta antes de que prefieres un estilo de escritura diferente."
 
 # game/script-poemresponses.rpy:2068
 translate spanish ch3_y_bad12_shared_c4055878:

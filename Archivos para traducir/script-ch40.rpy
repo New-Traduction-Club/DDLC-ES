@@ -340,7 +340,7 @@ translate spanish ch40_main_2c8e7b36:
 translate spanish ch40_main_63c29fe1:
 
     # s "[player]...?!"
-    s "¿¡[player]?!..."
+    s "¿¡[player]!?..."
 
 # game/script-ch40.rpy:111
 translate spanish ch40_main_671df9a9:

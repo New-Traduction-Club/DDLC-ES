@@ -2848,7 +2848,7 @@ translate spanish ch4_exclusive_natsuki_07a6ed2d:
 translate spanish ch4_exclusive_natsuki_e4ee7df8:
 
     # "Natsuki hands me some plastic bags."
-    "Natsuki me entrega unas bolsas de plástico (Nota del traductor: también se conocen como 'mangas pasteleras' o 'brazos pasteleros' y son bolsas de plástico pequeñas donde va el glaseado apretado y, con unas boquillas que se colocan en la punta, se pueden decorar los pasteles con libertad). "
+    "Natsuki me entrega unas bolsas de plástico (Nota del traductor: también se conocen como 'mangas pasteleras' o 'brazos pasteleros' y son bolsas de plástico pequeñas donde va el glaseado apretado y, con unas boquillas que se colocan en la punta, se pueden decorar los pasteles con libertad)."
 
 # game/script-ch4.rpy:536
 translate spanish ch4_exclusive_natsuki_a55e0e4c:
